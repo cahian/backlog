@@ -98,3 +98,34 @@ button:hover { border-color: var(--acento); }
   .contagem-votos { font-size: 0.8rem; }
   .confianca .barra { display: none; }
 }
+
+.painel { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0.8rem 1rem; align-items: start; max-height: 64vh; overflow-y: auto; padding-block: 0.45rem 1rem; }
+.painel > label { display: grid; gap: 0.25rem; color: var(--suave); font-size: 0.85rem; }
+.painel input, .painel select { width: 100%; min-width: 0; font-size: 1rem; }
+.faceta { border: 1px solid #54685f; border-radius: 0.35rem; }
+.faceta summary { padding: 0.6rem; }
+.opcoes { max-height: 13rem; overflow: auto; padding: 0.2rem 0.45rem; }
+.opcoes label { display: flex; align-items: center; gap: 0.45rem; padding: 0.25rem; font-size: 0.87rem; }
+.opcoes input { width: 1rem; min-height: 1rem; flex: none; accent-color: var(--acento); }
+.opcoes small { margin-left: auto; color: var(--suave); font-variant-numeric: tabular-nums; }
+.opcoes label:has(:disabled) { color: var(--suave); }
+.dica { grid-column: 1/-1; margin: 0; color: var(--suave); font-size: 0.8rem; }
+#ver-resultados { justify-self: start; }
+#ativos { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 0.6rem; }
+#ativos button { min-height: 2rem; padding: 0.2rem 0.65rem; font-size: 0.83rem; }
+.resumo { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+#limpar { margin: 0; border: 0; background: transparent; color: var(--acento); text-decoration: underline; font-size: 0.85rem; }
+.metadados { color: var(--suave); font-size: 0.8rem; }
+.metadados summary { width: fit-content; padding: 0.19rem 0; }
+.metadados dl { margin: 0.35rem 0; }
+.metadados dt { font-weight: 600; color: var(--texto); }
+.metadados dd { margin: 0 0 0.3rem; overflow-wrap: anywhere; }
+#alternar[aria-expanded="true"] { border-color: var(--acento); color: var(--acento); }
+@media (max-width: 640px) {
+  .controles { display: grid; grid-template-columns: 1fr auto; gap: 0.4rem; }
+  .busca { grid-column: 1/-1; }
+  .controle-ordem select { width: 100%; }
+  .painel { grid-template-columns: repeat(2, minmax(0, 1fr)); max-height: min(52vh, 24rem); }
+  .jogo, .jogo:has(.edicoes:not([hidden])) { grid-template-columns: 2.45rem 2.75rem minmax(0,1fr) auto; }
+  .titulo { scroll-margin-top: 8rem; }
+}

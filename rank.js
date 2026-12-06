@@ -8,9 +8,10 @@
     return ordem.length % 2 ? ordem[meio] : (ordem[meio - 1] + ordem[meio]) / 2;
   }
 
-  function preparar(lista) {
+  function preparar(lista, limite) {
     const ordenados = agrupar(lista)
-      .sort((a, b) => b.nota - a.nota || alfabeto.compare(a.titulo, b.titulo) || a.pos - b.pos);
+      .sort((a, b) => b.nota - a.nota || alfabeto.compare(a.titulo, b.titulo) || a.pos - b.pos)
+      .slice(0, limite);
     const jogos = ordenados.map((jogo, i) => {
       const antes = ordenados.slice(Math.max(0, i - JANELA), i);
       const depois = ordenados.slice(i + 1, i + JANELA + 1);

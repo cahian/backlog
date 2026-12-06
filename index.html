@@ -3,26 +3,30 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Explore os jogos mais bem avaliados do Backloggd por nota, edição e volume relativo de votos.">
+  <meta name="description" content="Explore mil jogos do Backloggd por nota, gênero, plataforma, estúdio, ano e volume de votos.">
   <meta name="theme-color" content="#111716">
   <title>Top Backloggd · Ranking de jogos</title>
   <link rel="preconnect" href="https://images.igdb.com">
-  <link rel="stylesheet" href="style.css?v=8">
-  <script src="rank.js?v=8" defer></script>
-  <script src="app.js?v=8" defer></script>
+  <link rel="stylesheet" href="style.css?v=9">
+  <script src="rank.js?v=9" defer></script>
+  <script src="catalogo.js?v=9" defer></script>
+  <script src="filtros.js?v=9" defer></script>
+  <script src="app.js?v=9" defer></script>
 </head>
 <body id="inicio">
   <a class="pular" href="#ranking">Pular para o ranking</a>
   <header class="wrap">
     <p class="fonte" id="fonte" hidden>Dados de <span id="mes"></span> · <a id="origem">Backloggd</a></p>
     <h1>Top Backloggd</h1>
-    <p class="intro">Jogos por nota da comunidade. Cada edição contribui de acordo com o número de votos que recebeu.</p>
+    <p class="intro">Os <span id="total-principal">1.000</span> jogos mais bem avaliados do recorte. Cada edição contribui de acordo com o número de votos que recebeu.</p>
     <details class="metodo">
       <summary>Como o ranking funciona</summary>
       <p id="escopo"></p>
       <p>Somamos os votos das fichas independentes. Quando o Backloggd já inclui uma edição na ficha principal, usamos esse total uma única vez. Multiplicamos a nota de cada ficha pelos seus votos e dividimos a soma pelo total de votos do jogo. Uma pessoa pode avaliar mais de uma ficha. A ficha mais votada fornece o título e a capa.</p>
-      <p>Ordenamos pela média com toda a precisão disponível e usamos a ordem alfabética em empates exatos. Exibimos a nota com duas casas decimais. Remakes que recriam o jogo têm ficha própria. Ports e remasterizações entram com o original. DLCs, mods e coletâneas de jogos distintos ficam de fora.</p>
-      <p>A confiança mede o volume relativo de votos. Comparamos cada jogo com a mediana de até dez vizinhos acima e dez abaixo na classificação completa. Abra o percentual do jogo para ver a comparação.</p>
+      <p>Ordenamos pela média com toda a precisão disponível e usamos a ordem alfabética em empates exatos. Exibimos a nota com duas casas decimais. Remakes que recriam o jogo têm ficha própria. Ports e remasterizações entram com o original. DLCs, mods, ferramentas e coletâneas de jogos distintos ficam de fora.</p>
+      <p>A confiança mede o volume relativo de votos. Comparamos cada jogo com a mediana de até dez vizinhos acima e dez abaixo no Top 1.000. A posição ao lado da capa é sempre a classificação geral por nota, inclusive ao filtrar ou ordenar.</p>
+      <p>Gêneros, plataformas e empresas reúnem os dados das edições incluídas. O ano usado nos filtros e na ordenação é o da edição mais antiga encontrada para o jogo.</p>
+      <p id="cobertura"></p>
       <dl class="escala">
         <div><dt>0%</dt><dd>Zero votos</dd></div>
         <div><dt>25%</dt><dd>Metade da mediana dos vizinhos</dd></div>
@@ -37,26 +41,41 @@
     <div class="filtros" id="filtros" hidden>
       <div class="wrap controles" role="search" aria-label="Buscar no ranking">
         <label class="busca">
-          <span class="sr">Buscar em todos os jogos e edições</span>
-          <input id="busca" type="search" placeholder="Buscar jogo ou edição" autocomplete="off" maxlength="180" aria-controls="lista">
+          <span class="sr">Buscar por jogo, edição, gênero, plataforma ou empresa</span>
+          <input id="busca" type="search" placeholder="Buscar jogo, edição ou estúdio" autocomplete="off" maxlength="180" aria-controls="lista">
         </label>
-        <label class="controle-top"><span class="sr">Tamanho da lista</span>
-          <select id="top" aria-controls="lista">
-            <option value="50">Top 50</option>
-            <option value="100">Top 100</option>
-            <option value="200">Top 200</option>
-            <option value="tudo" selected>Todos</option>
+        <label class="controle-ordem"><span class="sr">Ordenar por</span>
+          <select id="ordem" aria-controls="lista">
+            <option value="nota">Maior nota</option><option value="votos">Mais votos</option>
+            <option value="recente">Mais recentes</option><option value="antigo">Mais antigos</option>
+            <option value="nome">Título A–Z</option><option value="confianca">Maior confiança</option>
           </select>
         </label>
+        <button id="alternar" type="button" aria-controls="painel" aria-expanded="false">Filtros</button>
       </div>
+      <section id="painel" class="wrap painel" aria-label="Filtros do ranking" hidden>
+        <details class="faceta"><summary id="res-genero">Gêneros</summary><div class="opcoes" id="genero"></div></details>
+        <details class="faceta"><summary id="res-plataforma">Plataformas</summary><div class="opcoes" id="plataforma"></div></details>
+        <label>Estúdio ou empresa<input type="search" id="empresa" list="empresas" maxlength="120" placeholder="Qualquer empresa"><datalist id="empresas"></datalist></label>
+        <label>Posição geral<select id="top"><option value="">Top 1.000</option><option value="500">Top 500</option><option value="200">Top 200</option><option value="100">Top 100</option><option value="50">Top 50</option></select></label>
+        <label>Ano inicial<input id="de" type="number" min="1900" max="2100" step="1" placeholder="De"></label>
+        <label>Ano final<input id="ate" type="number" min="1900" max="2100" step="1" placeholder="Até"></label>
+        <label>Nota mínima<input id="nota" type="number" min="0" max="5" step="any" placeholder="0 a 5"></label>
+        <label>Votos mínimos<input id="votos" type="number" min="0" step="1" placeholder="Qualquer volume"></label>
+        <label>Confiança mínima (%)<input id="confianca" type="number" min="0" max="100" step="any" placeholder="0 a 100"></label>
+        <label>Tipo de ficha<select id="tipo"><option value="">Qualquer ficha</option><option value="edicoes">Edições reunidas</option><option value="remake">Remakes</option></select></label>
+        <p class="dica">Dentro de gênero ou plataforma, basta uma opção corresponder. Os demais filtros se combinam.</p>
+        <button id="ver-resultados" type="button">Ver resultados</button>
+      </section>
     </div>
     <div class="wrap">
-      <p id="cont" role="status">Carregando ranking…</p>
+      <div class="resumo"><p id="cont" role="status">Carregando ranking…</p>
+        <button id="limpar" type="button" hidden>Limpar seleção</button></div>
+      <div id="ativos" aria-label="Filtros aplicados" role="group" hidden></div>
       <noscript>Ative o JavaScript para abrir o ranking.</noscript>
       <ol id="lista" aria-label="Ranking de jogos" role="list"></ol>
-      <button id="limpar" type="button" hidden>Limpar busca</button>
       <div id="fim" hidden>
-        <button id="mais" type="button" hidden></button>
+        <button id="mais" type="button" hidden>Carregar mais jogos</button>
         <a href="#inicio">Voltar ao topo ↑</a>
       </div>
       <footer class="creditos">Capas do <a href="https://www.igdb.com/">IGDB</a>.</footer>
@@ -69,6 +88,7 @@
       <div class="descricao">
         <div class="ano"></div>
         <h2><a class="titulo"></a></h2>
+        <details class="metadados" hidden><summary>Ficha técnica</summary><dl></dl></details>
       </div>
       <div class="amostra">
         <div class="contagem-votos"></div>

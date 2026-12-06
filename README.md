@@ -4,12 +4,18 @@ Ranking independente com notas, votos e capas da comunidade. [Abrir o ranking](h
 
 ## Dados e classificação
 
-O recorte de 6 de dezembro de 2026 parte das primeiras 360 fichas da lista pública Mais bem avaliados. Inclui fichas complementares de jogos candidatos quando a fonte informa uma relação de edição ou a equivalência foi revisada. A cobertura se limita às edições identificadas neste recorte. [Ranking da fonte](https://backloggd.com/games/lib/rating/)
+A coleta de 6 de dezembro de 2026 identificou 1.795 fichas distintas nas primeiras 30 páginas da lista pública Mais bem avaliados e consultou 109 fichas complementares de edições relacionadas. Reunimos as edições e ordenamos as médias ponderadas antes de selecionar os 1.000 jogos. A cobertura se limita às fichas identificadas no recorte. [Ranking da fonte](https://backloggd.com/games/lib/rating/)
 
 - Cada ficha independente contribui uma vez com a sua média e seu número de avaliações. O jogo unificado recebe a soma dos votos e a média ponderada, calculada antes do arredondamento. Uma edição cujos votos a fonte já inclui na ficha principal aparece identificada nos detalhes e pode ser encontrada pela busca. Uma pessoa pode avaliar mais de uma ficha independente.
-- Ports, remasters e edições expandidas entram com o original. Remakes substanciais e capítulos com conteúdo distinto têm fichas próprias. DLCs avulsos, mods, atualizações avulsas e coletâneas de jogos distintos ficam fora. [Equivalências revisadas](scripts/edicoes.json)
-- A classificação usa a nota ponderada e a ordem alfabética em empates exatos. A confiança mede o volume de votos relativo à mediana de até dez vizinhos de cada lado. Cresce linearmente de 0% a 50% até a mediana e logaritmicamente até 100% na maior proporção observada. A busca e o tamanho da lista preservam as posições e os índices globais.
-- A busca percorre todos os jogos, títulos de edições e anos. O endereço preserva a consulta. As capas são exibidas a partir do [IGDB](https://www.igdb.com/).
+- Ports, remasters e edições expandidas entram com o original. Remakes substanciais e capítulos com conteúdo distinto têm fichas próprias. DLCs avulsos, mods, ferramentas, atualizações avulsas e coletâneas de jogos distintos ficam fora. [Equivalências revisadas](scripts/edicoes.json)
+- A classificação usa a nota ponderada e a ordem alfabética em empates exatos. A confiança mede o volume de votos relativo à mediana de até dez vizinhos de cada lado no Top 1.000. Cresce linearmente de 0% a 50% até a mediana e logaritmicamente até 100% na maior proporção observada. A busca e o tamanho da lista preservam as posições e os índices globais.
+- Gêneros, plataformas e estúdios ou empresas vêm das fichas das edições. O filtro de ano e a ordenação por lançamento usam o primeiro ano conhecido entre as edições incluídas. As capas são exibidas a partir do [IGDB](https://www.igdb.com/).
+
+## Explorar o Top 1.000
+
+A busca aceita títulos, edições, anos, gêneros, empresas e nomes ou siglas de plataformas. Os filtros permitem combinar gênero, plataforma, empresa, intervalo de anos, nota, votos, confiança, tipo de ficha e posição geral. Dentro de uma mesma lista de gêneros ou plataformas, qualquer opção marcada é suficiente. A contagem ao lado de cada opção considera os outros filtros ativos.
+
+A ordenação pode seguir a nota, o volume de votos, a confiança, o ano ou o título. A posição ao lado da capa mostra a classificação geral por nota em todas as visualizações. O endereço preserva a seleção. [Exemplo com aventuras de PlayStation 2 ordenadas por votos](https://cahian.github.io/backlog/?genero=Adventure&plataforma=PlayStation+2&ordem=votos)
 
 ## Reproduzir o ranking
 
@@ -17,5 +23,6 @@ O arquivo de origem contém as fichas da lista, fichas complementares e as ediç
 
 ```sh
 python3 scripts/importar.py dados/recorte.json
-node --test rank.test.js
+node --test
+python3 -B -m unittest discover -s scripts
 ```

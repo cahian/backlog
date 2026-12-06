@@ -4,6 +4,7 @@
 import argparse
 import csv
 import json
+from collections import defaultdict
 from pathlib import Path
 import re
 from urllib.parse import urljoin
@@ -19,51 +20,104 @@ EXTRA = re.compile(r"\b(expansion|dlc|mod|fork|add-on|addon|update)\b", re.I)
 COLETANEAS = {
     "ace-attorney-investigations-collection",
     "anthology-of-the-killer",
+    "apollo-justice-ace-attorney-trilogy",
+    "assassins-creed-ezio-trilogy",
+    "assassins-creed-the-ezio-collection",
     "batman-arkham-collection",
+    "batman-arkham-trilogy",
     "bioshock-the-collection",
+    "borderlands-the-handsome-collection",
+    "capcom-fighting-collection",
+    "capcom-fighting-collection-2",
+    "castlevania-advance-collection",
     "castlevania-dominus-collection",
     "castlevania-requiem-symphony-of-the-night-and-rondo-of-blood",
+    "cube-escape-collection",
     "dark-souls-trilogy",
-    "hitman-trilogy--1",
-    "hitman-world-of-assassination",
+    "devil-may-cry-hd-collection",
+    "doom-plus-doom-ii",
+    "final-fantasy-pixel-remaster-collection",
+    "final-fantasy-x-slash-x-2-hd-remaster",
+    "god-of-war-collection",
+    "grand-theft-auto-episodes-from-liberty-city",
+    "halo-the-master-chief-collection",
     "higurashi-when-they-cry",
     "higurashi-when-they-cry-kai",
+    "hitman-trilogy--1",
+    "hitman-world-of-assassination",
+    "hotline-miami-collection",
+    "jak-and-daxter-collection",
+    "kingdom-hearts-all-in-one-package",
     "kingdom-hearts-hd-1-dot-5-plus-2-dot-5-remix",
     "kingdom-hearts-hd-2-dot-5-remix",
     "kingdom-hearts-the-story-so-far",
-    "kingdom-hearts-all-in-one-package",
+    "kirbys-dream-collection-special-edition",
+    "lisa-definitive-edition",
     "marvel-vs-capcom-fighting-collection-arcade-classics",
     "mass-effect-legendary-edition",
     "mass-effect-trilogy",
+    "mega-man-battle-network-legacy-collection",
+    "mega-man-star-force-legacy-collection",
+    "mega-man-x-collection",
+    "mega-man-x-legacy-collection",
+    "mega-man-zero-collection",
+    "mega-man-zero-slash-zx-legacy-collection",
     "metal-gear-solid-hd-collection",
     "metal-gear-solid-hd-edition-2-and-3",
+    "metal-gear-solid-master-collection-volume-1",
+    "metal-gear-solid-master-collection-volume-2--1",
     "metal-gear-solid-the-legacy-collection",
+    "metal-gear-solid-v-ground-zeroes-plus-the-phantom-pain",
+    "metal-gear-solid-v-the-definitive-experience",
+    "metal-slug-anthology",
+    "metro-redux",
     "metroid-prime-trilogy",
     "phoenix-wright-ace-attorney-trilogy",
     "phoenix-wright-ace-attorney-trilogy-hd",
+    "pikmin-1-plus-2-bundle",
     "portal-companion-collection",
+    "rare-replay",
+    "ratchet-and-clank-collection",
+    "sonic-mega-collection",
+    "sonic-mega-collection-plus",
+    "sonic-x-shadow-generations",
+    "starcraft-ii-trilogy",
+    "suikoden-i-and-ii-hd-remaster-gate-rune-and-dunan-unification-wars",
+    "super-mario-all-stars",
     "super-mario-all-stars-plus-super-mario-world",
     "super-mario-galaxy-plus-super-mario-galaxy-2",
-    "sonic-x-shadow-generations",
+    "super-monkey-ball-deluxe",
+    "super-nes-classic-edition",
     "the-great-ace-attorney-chronicles",
     "the-ico-and-shadow-of-the-colossus-collection",
     "the-legend-of-zelda-collectors-edition",
     "the-orange-box",
+    "the-sly-collection",
     "the-walking-dead-the-telltale-definitive-series",
-    "uncharted-legacy-of-thieves-collection",
+    "the-walking-dead-the-telltale-series-collection--1",
+    "the-yakuza-remastered-collection",
+    "tony-hawks-pro-skater-1-plus-2",
     "umineko-no-naku-koro-ni",
     "umineko-no-naku-koro-ni-chiru",
     "umineko-when-they-cry-answer-arcs",
     "umineko-when-they-cry-question-arcs",
+    "uncharted-legacy-of-thieves-collection",
+    "uncharted-the-nathan-drake-collection",
+    "wii-sports-plus-wii-sports-resort",
 }
 COMPLEMENTOS_AVULSOS = {
     "alan-wake-ii-deluxe-upgrade", "alan-wake-2-deluxe-upgrade",
     "cyberpunk-2077-2-dot-0-update", "the-witcher-3-wild-hunt-free-next-gen-update",
 }
+FERRAMENTAS = {"archipelago--6", "flipnote-studio"}
 # A relação de origem destas fichas aponta para outro capítulo ou para a obra completa.
 RELACOES_DISTINTAS = {
+    ("gran-turismo-4", "gran-turismo-4-prologue"),
+    ("unreal-tournament-2004", "unreal-tournament-2003"),
     ("street-fighter-iii-3rd-strike", "street-fighter-iii-2nd-impact-giant-attack"),
     ("fate-slash-stay-night-realta-nua-heavens-feel", "fate-slash-stay-night-realta-nua"),
+    ("fate-slash-stay-night-realta-nua-unlimited-blade-works", "fate-slash-stay-night-realta-nua"),
+    ("fate-slash-stay-night-realta-nua-fate", "fate-slash-stay-night-realta-nua"),
 }
 
 
@@ -109,6 +163,30 @@ def slug_do_jogo(url):
     return match[1]
 
 
+def relacoes_de_edicao(registros):
+    for jogo in registros:
+        for relacao in jogo["relations"]:
+            if EDICAO.search(relacao["tipo"] or "") and len(relacao["urls"]) == 1:
+                par = slug_do_jogo(jogo["url"]), slug_do_jogo(relacao["urls"][0])
+                if par not in RELACOES_DISTINTAS:
+                    yield par
+
+
+def fichas_excluidas(registros):
+    excluidas = COLETANEAS | COMPLEMENTOS_AVULSOS | FERRAMENTAS | {
+        slug_do_jogo(j["url"]) for j in registros if any(EXTRA.search(r["tipo"] or "") for r in j["relations"])
+    }
+    derivadas = defaultdict(set)
+    for edicao, base in relacoes_de_edicao(registros):
+        derivadas[base].add(edicao)
+    pendentes = list(excluidas)
+    while pendentes:
+        novas = derivadas.get(pendentes.pop(), set()) - excluidas
+        excluidas.update(novas)
+        pendentes.extend(novas)
+    return excluidas
+
+
 def agrupar_edicoes(grupos, registros):
     representantes = {}
 
@@ -125,12 +203,8 @@ def agrupar_edicoes(grupos, registros):
     for grupo, slugs in grupos.items():
         for slug in slugs:
             unir(slug, grupo)
-    for jogo in registros:
-        for relacao in jogo["relations"]:
-            if EDICAO.search(relacao["tipo"] or "") and len(relacao["urls"]) == 1:
-                par = slug_do_jogo(jogo["url"]), slug_do_jogo(relacao["urls"][0])
-                if par not in RELACOES_DISTINTAS:
-                    unir(*par)
+    for edicao, base in relacoes_de_edicao(registros):
+        unir(edicao, base)
 
     return {slug: raiz(slug) for slug in representantes.keys() | representantes.values()}
 
@@ -142,18 +216,22 @@ def ler_recorte(arquivo):
     if total != len(registros):
         raise ValueError(f"Recorte incompleto: {len(registros)} de {total} entradas")
     registros = [*registros, *recorte.get("complementares", [])]
+    excluidas = fichas_excluidas(registros)
     jogos = []
     slugs = set()
+    aliases = list(recorte.get("edicoesIncluidas", []))
     for i, registro in enumerate(registros):
         slug = slug_do_jogo(registro["url"])
+        if registro.get("edicaoDe"):
+            aliases.append({"titulo": registro["titulo"], "url": registro["url"], "base": registro["edicaoDe"]})
+            continue
         nota, votos, capa = (registro[chave] for chave in ("nota", "votos", "capa"))
         if slug in slugs or not 0.5 <= nota <= 5 or not isinstance(votos, int) or votos <= 0:
             raise ValueError(f"Nota, votos ou endereço inválidos: {slug}")
         if not CAPA_IGDB.fullmatch(capa or ""):
             raise ValueError(f"Capa inválida: {slug}")
         slugs.add(slug)
-        extra = any(EXTRA.search(relacao["tipo"] or "") for relacao in registro["relations"])
-        if extra or slug in COLETANEAS or slug in COMPLEMENTOS_AVULSOS:
+        if slug in excluidas:
             continue
         jogos.append({
             "titulo": registro["titulo"],
@@ -163,10 +241,11 @@ def ler_recorte(arquivo):
             "url": urljoin(ORIGEM, registro["url"]),
             "capa": capa,
             "posFonte": i + 1 if i < total else None,
+            **{k: registro[k] for k in ("generos", "plataformas", "empresas") if registro.get(k)},
             **({"remake": True} if any(r["tipo"] == "A remake of" for r in registro["relations"]) else {}),
         })
     por_slug = {slug_do_jogo(j["url"]): j for j in jogos}
-    for edicao in recorte.get("edicoesIncluidas", []):
+    for edicao in aliases:
         base = por_slug.get(slug_do_jogo(edicao["base"]))
         alias = slug_do_jogo(edicao["url"])
         if alias in slugs:
@@ -174,36 +253,48 @@ def ler_recorte(arquivo):
         slugs.add(alias)
         if base:
             base.setdefault("incluidas", []).append({"titulo": edicao["titulo"], "url": urljoin(ORIGEM, edicao["url"])})
-    return jogos, registros, {"titulo": "Backloggd", "url": f"{ORIGEM}/games/lib/rating/", "data": recorte["data"]}, total
+    return jogos, registros, {"titulo": "Backloggd", "url": f"{ORIGEM}/games/lib/rating/", "data": recorte["data"]}, total, recorte.get("limite")
 
 
 def importar(arquivo, top):
     grupos = json.loads((PROJETO / "scripts" / "edicoes.json").read_text(encoding="utf-8"))
     if arquivo.suffix == ".json":
-        jogos, registros, fonte, total = ler_recorte(arquivo)
+        jogos, registros, fonte, total, limite = ler_recorte(arquivo)
     else:
         jogos = ler_jogos(arquivo)
         registros = []
         fonte = {"titulo": "Nycia PF · Kaggle", "url": FONTE, "mes": "novembro de 2025"}
         total = len(jogos)
+        limite = None
     por_slug = agrupar_edicoes(grupos, registros)
 
     jogos.sort(key=lambda j: (-j["nota"], j["titulo"].casefold(), j["url"]))
     if registros:
         candidatos = [j for j in jogos if j["posFonte"] is not None][:top]
-        familias = {por_slug.get(slug_do_jogo(j["url"])) for j in candidatos} - {None}
-        adicionais = [j for j in jogos if j["posFonte"] is None and por_slug.get(slug_do_jogo(j["url"])) in familias]
+        def familia(url):
+            slug = slug_do_jogo(url)
+            return por_slug.get(slug, slug)
+
+        familias = {familia(j["url"]) for j in candidatos}
+        if top is None:
+            familias.update(familia(j["edicaoDe"]) for j in registros[:total] if j.get("edicaoDe"))
+        adicionais = [j for j in jogos if j["posFonte"] is None and familia(j["url"]) in familias]
         recorte = candidatos + adicionais
     else:
-        recorte = jogos[:top]
+        recorte = jogos[:top if top is not None else 400]
     for posicao, jogo in enumerate(recorte, 1):
         jogo["pos"] = posicao
         slug = URL_JOGO.fullmatch(jogo["url"])[1]
         if slug in por_slug:
             jogo["grupo"] = por_slug[slug]
+    if limite and top is None:
+        distintos = len({j.get("grupo", j["url"]) for j in recorte})
+        if distintos < limite:
+            raise ValueError(f"O recorte produziu {distintos} jogos distintos para um Top {limite}.")
     return {
         "fonte": fonte,
         "totalFonte": total,
+        **({"limite": limite} if limite else {}),
         "jogos": recorte,
     }
 
@@ -211,10 +302,10 @@ def importar(arquivo, top):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("arquivo", type=Path)
-    parser.add_argument("--top", type=int, default=400)
+    parser.add_argument("--top", type=int)
     parser.add_argument("--saida", type=Path, default=PROJETO / "data.json")
     args = parser.parse_args()
-    if args.top <= 0:
+    if args.top is not None and args.top <= 0:
         parser.error("--top deve ser maior que zero")
     try:
         dados = importar(args.arquivo, args.top)

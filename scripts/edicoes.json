@@ -219,7 +219,9 @@
   ],
   "devil-may-cry-5-special-edition": [
     "devil-may-cry-5-special-edition",
-    "devil-may-cry-5-plus-vergil"
+    "devil-may-cry-5-plus-vergil",
+    "devil-may-cry-5",
+    "devil-may-cry-5-deluxe-edition-plus-vergil"
   ],
   "fate-slash-stay-night-realta-nua": [
     "fate-slash-stay-night-realta-nua",
@@ -274,7 +276,9 @@
   ],
   "batman-arkham-city-game-of-the-year-edition": [
     "batman-arkham-city-game-of-the-year-edition",
-    "batman-return-to-arkham-arkham-city"
+    "batman-return-to-arkham-arkham-city",
+    "batman-arkham-city",
+    "batman-arkham-city-armored-edition"
   ],
   "final-fantasy-tactics": [
     "final-fantasy-tactics",
@@ -377,5 +381,144 @@
   "umineko-no-naku-koro-ni-chiru-episode-7-requiem-of-the-golden-witch": [
     "umineko-no-naku-koro-ni-chiru-episode-7-requiem-of-the-golden-witch",
     "umineko-no-naku-koro-ni-episode-7-requiem-of-the-golden-witch"
+  ],
+  "monster-hunter-rise": [
+    "monster-hunter-rise",
+    "monster-hunter-rise-plus-sunbreak"
+  ],
+  "resident-evil-7-biohazard": [
+    "resident-evil-7-biohazard",
+    "resident-evil-7-biohazard-gold-edition"
+  ],
+  "resident-evil-village": [
+    "resident-evil-village",
+    "resident-evil-village-gold-edition"
+  ],
+  "marvels-spider-man": [
+    "marvels-spider-man",
+    "marvels-spider-man-game-of-the-year-edition",
+    "marvels-spider-man-remastered"
+  ],
+  "horizon-forbidden-west": [
+    "horizon-forbidden-west",
+    "horizon-forbidden-west-complete-edition"
+  ],
+  "bioshock-infinite": [
+    "bioshock-infinite",
+    "bioshock-infinite-the-complete-edition"
+  ],
+  "nioh-2": [
+    "nioh-2",
+    "nioh-2-the-complete-edition",
+    "nioh-2-remastered-the-complete-edition"
+  ],
+  "borderlands-2": [
+    "borderlands-2",
+    "borderlands-2-game-of-the-year-edition"
+  ],
+  "la-noire": [
+    "la-noire",
+    "la-noire-the-complete-edition"
+  ],
+  "ghost-of-yotei": [
+    "ghost-of-yotei",
+    "ghost-of-yotei-complete-edition"
+  ],
+  "risk-of-rain-2": [
+    "risk-of-rain-2",
+    "risk-of-rain-2-plus-survivors-of-the-void"
+  ],
+  "dishonored": [
+    "dishonored",
+    "dishonored-definitive-edition"
+  ],
+  "kingdom-come-deliverance": [
+    "kingdom-come-deliverance",
+    "kingdom-come-deliverance-royal-edition"
+  ],
+  "xcom-2": [
+    "xcom-2",
+    "xcom-2-collection"
+  ],
+  "super-mario-bros-wonder": [
+    "super-mario-bros-wonder",
+    "super-mario-bros-wonder-nintendo-switch-2-edition-plus-meetup-in-bellabel-park"
+  ],
+  "spiritfarer": [
+    "spiritfarer",
+    "spiritfarer-farewell-edition"
+  ],
+  "pokemon-white-version": [
+    "pokemon-white-version",
+    "pokemon-black-version"
+  ],
+  "pokemon-sapphire-version": [
+    "pokemon-sapphire-version",
+    "pokemon-ruby-version",
+    "pokemon-emerald-version"
+  ],
+  "pokemon-gold-version": [
+    "pokemon-gold-version",
+    "pokemon-silver-version",
+    "pokemon-crystal-version"
+  ],
+  "pokemon-omega-ruby": [
+    "pokemon-omega-ruby",
+    "pokemon-alpha-sapphire"
+  ],
+  "pokemon-firered-version": [
+    "pokemon-firered-version",
+    "pokemon-leafgreen-version"
+  ],
+  "suikoden-ii": [
+    "suikoden-ii",
+    "suikoden-ii-hd-remaster-dunan-unification-war"
+  ],
+  "kirby-and-the-forgotten-land": [
+    "kirby-and-the-forgotten-land",
+    "kirby-and-the-forgotten-land-nintendo-switch-2-edition-plus-star-crossed-world"
+  ],
+  "little-nightmares": [
+    "little-nightmares",
+    "little-nightmares-complete-edition"
+  ],
+  "sonic-generations": [
+    "sonic-generations",
+    "sonic-generations-collection"
+  ],
+  "pokemon-platinum-version": [
+    "pokemon-platinum-version",
+    "pokemon-diamond-version",
+    "pokemon-pearl-version"
+  ],
+  "mega-man-battle-network-6-cybeast-gregar": [
+    "mega-man-battle-network-6-cybeast-gregar",
+    "mega-man-battle-network-6-cybeast-falzar"
+  ],
+  "red-dead-redemption": [
+    "red-dead-redemption",
+    "red-dead-redemption--2"
+  ],
+  "umineko-no-naku-koro-ni-episode-4-alliance-of-the-golden-witch": [
+    "umineko-no-naku-koro-ni-episode-4-alliance-of-the-golden-witch",
+    "umineko-no-naku-koro-ni-episode-4-alliance-of-the-golden-witch--1"
+  ],
+  "grand-theft-auto-v": [
+    "grand-theft-auto-v",
+    "grand-theft-auto-v--1",
+    "grand-theft-auto-v-enhanced--2"
+  ],
+  "super-mario-world": [
+    "super-mario-world",
+    "super-mario-world--1"
+  ],
+  "super-mario-advance-4-super-mario-bros-3": [
+    "super-mario-advance-4-super-mario-bros-3",
+    "super-mario-advance-4-super-mario-bros-3--1"
+  ],
+  "super-mario-64": [
+    "super-mario-64",
+    "super-mario-64--2",
+    "super-mario-64-shindou-pak-taiou-version"
   ]
 }

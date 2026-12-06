@@ -4,14 +4,6 @@ const percentual = new Intl.NumberFormat('pt-BR', { style: 'percent', maximumFra
 const fator = new Intl.NumberFormat('pt-BR', { maximumFractionDigits: 2 });
 const decimal = new Intl.NumberFormat('pt-BR', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
 
-function normalizar(texto) {
-  return texto.normalize('NFD').replace(/\p{M}/gu, '').replace(/['’]/g, '').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
-}
-
-function nomes(versao) {
-  return [normalizar(versao.titulo + ' ' + versao.ano), ...(versao.incluidas || []).map(e => normalizar(e.titulo))];
-}
-
 function linkPara(edicao) {
   const link = document.createElement('a');
   link.href = edicao.url;
@@ -28,7 +20,7 @@ function mostrarEdicoes(detalhes, versoes, abrir) {
   for (const versao of versoes) {
     const li = document.createElement('li');
     const dados = document.createElement('small');
-    const origem = versao.posFonte ? ' · nº ' + versao.posFonte + ' na fonte' : '';
+    const origem = versao.posFonte ? ' · nº ' + versao.posFonte + ' na coleta' : '';
     dados.textContent = [versao.ano, 'nota ' + decimal.format(versao.nota), inteiro.format(versao.votos) + ' votos'].filter(Boolean).join(' · ') + origem;
     li.append(linkPara(versao), dados);
     if (versao.incluidas?.length) {
@@ -46,7 +38,8 @@ function mostrarEdicoes(detalhes, versoes, abrir) {
   detalhes.open = abrir;
 }
 
-function linha(jogo, abrir) {
+function linha(ficha, abrir) {
+  const { jogo, generos, plataformas, empresas, anoInicial, anoFinal } = ficha;
   const item = el('linha').content.cloneNode(true);
   item.querySelector('li').value = jogo.colocacao;
   item.querySelector('.posicao').textContent = jogo.colocacao;
@@ -64,7 +57,23 @@ function linha(jogo, abrir) {
     capa.src = jogo.capa;
     capa.hidden = false;
   }
-  item.querySelector('.ano').textContent = [jogo.ano, jogo.remake ? 'Remake' : ''].filter(Boolean).join(' · ');
+  const periodo = anoInicial === anoFinal ? anoInicial : anoInicial + '–' + anoFinal;
+  item.querySelector('.ano').textContent = [periodo, jogo.remake ? 'Remake' : ''].filter(Boolean).join(' · ');
+  const tecnica = item.querySelector('.metadados');
+  if (generos.length) tecnica.querySelector('summary').textContent = 'Ficha técnica · ' + generos.slice(0, 2).map(Catalogo.generoPt).join(', ');
+  const dl = tecnica.querySelector('dl');
+  const campos = [
+    ['Primeiro ano no recorte', anoInicial], ['Gêneros', generos.map(Catalogo.generoPt).join(', ')],
+    ['Plataformas', plataformas.join(', ')], ['Estúdios e empresas', empresas.join(', ')],
+  ];
+  for (const [nome, valor] of campos) {
+    if (!valor) continue;
+    const dt = document.createElement('dt'), dd = document.createElement('dd');
+    dt.textContent = nome;
+    dd.textContent = valor;
+    dl.append(dt, dd);
+  }
+  tecnica.hidden = !dl.children.length;
   mostrarEdicoes(item.querySelector('.edicoes'), jogo.edicoes.length ? jogo.edicoes : [jogo], abrir);
   item.querySelector('.contagem-votos').textContent = inteiro.format(jogo.votos) + ' votos';
   item.querySelector('.percentual').textContent = percentual.format(jogo.conf);
@@ -75,75 +84,92 @@ function linha(jogo, abrir) {
 }
 
 function iniciar(dados) {
-  const jogos = Rank.preparar(dados.jogos);
-  const catalogo = jogos.map(jogo => ({
-    jogo, principal: normalizar(jogo.titulo + ' ' + jogo.ano),
-    nomes: (jogo.edicoes.length ? jogo.edicoes : [jogo]).flatMap(nomes),
-  }));
+  const jogos = Rank.preparar(dados.jogos, dados.limite);
+  const catalogo = Catalogo.indexar(jogos);
+  el('total-principal').textContent = inteiro.format(jogos.length);
+  const comDados = campo => inteiro.format(catalogo.filter(item => item[campo].length > 0).length);
+  el('cobertura').textContent = 'Há informação de gênero em ' + comDados('generos') + ' jogos, de plataforma em ' + comDados('plataformas') + ' e de estúdio ou empresa em ' + comDados('empresas') + '.';
   el('mes').textContent = dados.fonte.data || dados.fonte.mes;
   el('origem').href = dados.fonte.url;
   el('origem').textContent = dados.fonte.titulo;
   el('fonte').hidden = false;
   const adicionais = dados.jogos.filter(j => j.posFonte === null).length;
-  el('escopo').textContent = 'Partimos das primeiras ' + inteiro.format(dados.totalFonte) + ' fichas da fonte. Acrescentamos ' + adicionais + ' fichas de edições vinculadas aos jogos selecionados. O recorte reúne ' + jogos.length + ' jogos.';
+  el('escopo').textContent = 'Partimos das primeiras ' + inteiro.format(dados.totalFonte) + ' fichas distintas da lista Mais bem avaliados. Acrescentamos ' + adicionais + ' fichas vinculadas. Após reunir as edições, selecionamos os ' + inteiro.format(jogos.length) + ' jogos com maior nota ponderada.';
   const maior = jogos.find(j => j.conf === 1);
   if (maior) {
     el('conf75').textContent = 'Cerca de ' + fator.format(Math.sqrt(maior.razao)) + ' vezes a mediana dos vizinhos';
     el('conf100').textContent = fator.format(maior.razao) + ' vezes a mediana, proporção alcançada por ' + maior.titulo;
   }
 
-  const busca = el('busca'), top = el('top'), lista = el('lista');
-  const parametros = new URLSearchParams(location.search);
-  const tamanhos = [...top.options].map(o => o.value);
-  let tamanho = tamanhos.includes(parametros.get('top')) ? parametros.get('top') : 'tudo';
-  busca.value = (parametros.get('q') || '').slice(0, busca.maxLength);
+  const lista = el('lista'), painel = el('painel'), alternar = el('alternar');
+  let resultados = [], exibidos = 0, consulta = '';
+  const lote = 50;
+  Filtros.montar(catalogo);
 
-  function atualizar(endereco = true) {
-    const texto = busca.value.trim();
-    const termos = normalizar(texto).split(' ').filter(Boolean);
-    const procurando = texto.length > 0;
-    const contem = nome => termos.length > 0 && termos.every(t => nome.includes(t));
-    const resultados = procurando ? catalogo.filter(c => c.nomes.some(contem)) : catalogo;
-    const limite = procurando || tamanho === 'tudo' ? jogos.length : Number(tamanho);
-    const exibidos = resultados.slice(0, limite);
-    const numero = exibidos.length;
-    top.value = procurando ? 'tudo' : tamanho;
-    top.disabled = procurando;
-    el('cont').textContent = procurando
-      ? (numero ? numero + (numero === 1 ? ' resultado' : ' resultados') + ' em ' + jogos.length + ' jogos' : 'Nenhum jogo ou edição encontrado para “' + texto + '”.')
-      : 'Exibindo ' + numero + ' de ' + jogos.length + ' jogos';
-    lista.replaceChildren(...exibidos.map(c => linha(c.jogo, procurando && !contem(c.principal))));
-    el('limpar').hidden = !procurando;
-    el('fim').hidden = !numero;
-    el('mais').hidden = procurando || numero >= jogos.length;
-    if (!el('mais').hidden) el('mais').textContent = 'Ver mais jogos';
-    if (endereco) {
-      const url = new URL(location.href);
-      if (texto) url.searchParams.set('q', texto); else url.searchParams.delete('q');
-      if (tamanho === 'tudo') url.searchParams.delete('top'); else url.searchParams.set('top', tamanho);
-      history.replaceState(null, '', url);
-    }
+  function anexar() {
+    const proximo = resultados.slice(exibidos, exibidos + lote);
+    lista.append(...proximo.map(item => linha(item, Catalogo.abrirEdicoes(item, consulta))));
+    exibidos += proximo.length;
+    el('mais').hidden = exibidos >= resultados.length;
   }
 
-  function mudarVista() {
-    const barraFixa = el('ranking').getBoundingClientRect().top < 0;
+  function atualizar(gravar = true) {
+    const f = Filtros.ler();
+    consulta = f.q;
+    const erro = Filtros.mensagemDeErro(f);
+    resultados = erro ? [] : Catalogo.selecionar(catalogo, f);
+    exibidos = 0;
+    lista.replaceChildren();
+    anexar();
+    el('cont').textContent = erro || (resultados.length
+      ? inteiro.format(resultados.length) + (resultados.length === 1 ? ' jogo' : ' jogos') + (resultados.length === jogos.length ? ' no ranking' : ' de ' + inteiro.format(jogos.length))
+      : 'Nenhum jogo corresponde à seleção.');
+    el('fim').hidden = !resultados.length;
+    Filtros.mostrarAtivos(f);
+    if (!painel.hidden) Filtros.mostrarContagens(catalogo, f);
+    if (gravar) Filtros.gravar(f);
+  }
+
+  el('filtros').addEventListener('input', () => {
+    const estavaRolado = el('ranking').getBoundingClientRect().top < 0;
     atualizar();
-    if (barraFixa) el('ranking').scrollIntoView({ block: 'start' });
+    if (estavaRolado) el('ranking').scrollIntoView({ block: 'start' });
+  });
+  alternar.addEventListener('click', () => {
+    painel.hidden = !painel.hidden;
+    alternar.setAttribute('aria-expanded', String(!painel.hidden));
+    if (!painel.hidden) Filtros.mostrarContagens(catalogo, Filtros.ler());
+  });
+  function fecharPainel() {
+    painel.hidden = true;
+    alternar.setAttribute('aria-expanded', 'false');
+    alternar.focus();
   }
-  busca.addEventListener('input', mudarVista);
-  top.addEventListener('change', () => { tamanho = top.value; mudarVista(); });
-  el('limpar').addEventListener('click', () => { busca.value = ''; atualizar(); busca.focus(); });
+  el('ver-resultados').addEventListener('click', fecharPainel);
+  el('filtros').addEventListener('keydown', evento => {
+    if (evento.key === 'Escape' && !painel.hidden) fecharPainel();
+  });
+  el('limpar').addEventListener('click', () => {
+    Filtros.restaurar(new URLSearchParams());
+    atualizar();
+    el('busca').focus();
+  });
   el('mais').addEventListener('click', () => {
-    const anterior = lista.children.length;
-    tamanho = tamanhos[tamanhos.indexOf(tamanho) + 1] || 'tudo';
-    atualizar();
+    const anterior = exibidos;
+    anexar();
     lista.children[anterior]?.querySelector('.titulo').focus();
   });
+  if ('IntersectionObserver' in window) {
+    const rolagem = new IntersectionObserver(entradas => {
+      if (entradas.some(e => e.isIntersecting) && exibidos < resultados.length) anexar();
+    }, { rootMargin: '300px' });
+    rolagem.observe(el('mais'));
+  }
   el('filtros').hidden = false;
   atualizar(false);
 }
 
-fetch('data.json?v=8')
+fetch('data.json?v=9')
   .then(resposta => {
     if (!resposta.ok) throw new Error('HTTP ' + resposta.status);
     return resposta.json();

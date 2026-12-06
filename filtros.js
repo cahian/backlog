@@ -1,0 +1,119 @@
+const Filtros = (() => {
+  const id = nome => document.getElementById(nome);
+  const simples = ['q', 'ordem', 'empresa', 'top', 'de', 'ate', 'nota', 'votos', 'confianca', 'tipo'];
+  const multiplos = { genero: 'Gêneros', plataforma: 'Plataformas' };
+  const controle = nome => id(nome === 'q' ? 'busca' : nome);
+  const inicial = nome => nome === 'ordem' ? 'nota' : '';
+  const selecionados = nome => [...id(nome).querySelectorAll('input:checked')].map(e => e.value);
+
+  function faceta(nome, itens, rotulo) {
+    const opcoes = [...new Set(itens)].sort((a, b) => rotulo(a).localeCompare(rotulo(b), 'pt-BR'));
+    for (const valor of opcoes) {
+      const label = document.createElement('label');
+      const campo = document.createElement('input');
+      campo.type = 'checkbox';
+      campo.value = valor;
+      campo.dataset.rotulo = rotulo(valor);
+      const contador = document.createElement('small');
+      label.append(campo, campo.dataset.rotulo, contador);
+      id(nome).append(label);
+    }
+  }
+
+  function montar(catalogo) {
+    faceta('genero', catalogo.flatMap(i => i.generos), Catalogo.generoPt);
+    faceta('plataforma', catalogo.flatMap(i => i.plataformas), p => p);
+    const empresas = [...new Set(catalogo.flatMap(i => i.empresas))].sort((a, b) => a.localeCompare(b, 'pt-BR'));
+    id('empresas').replaceChildren(...empresas.map(e => new Option(e, e)));
+    restaurar(new URLSearchParams(location.search));
+  }
+
+  function restaurar(parametros) {
+    for (const nome of simples) {
+      const campo = controle(nome);
+      const valor = parametros.get(nome) || inicial(nome);
+      campo.value = campo.maxLength > 0 ? valor.slice(0, campo.maxLength) : valor;
+      if (!campo.value) campo.value = inicial(nome);
+    }
+    for (const nome of Object.keys(multiplos)) {
+      const valores = new Set(parametros.getAll(nome));
+      id(nome).querySelectorAll('input').forEach(e => { e.checked = valores.has(e.value); });
+    }
+  }
+
+  function ler() {
+    const f = Object.fromEntries(simples.map(nome => [nome, controle(nome).value.trim()]));
+    let ativos = simples.filter(nome => nome !== 'ordem' && nome !== 'q' && f[nome] !== inicial(nome)).length;
+    for (const [nome, titulo] of Object.entries(multiplos)) {
+      f[nome] = selecionados(nome);
+      ativos += f[nome].length;
+      id('res-' + nome).textContent = f[nome].length ? titulo + ' (' + f[nome].length + ')' : titulo;
+    }
+    id('alternar').textContent = ativos ? 'Filtros (' + ativos + ')' : 'Filtros';
+    id('limpar').hidden = !ativos && !f.q && f.ordem === 'nota';
+    return f;
+  }
+
+  function mensagemDeErro(f) {
+    for (const nome of ['de', 'ate', 'nota', 'votos', 'confianca']) {
+      const campo = id(nome);
+      if (!campo.validity.valid) return 'Confira o valor em “' + campo.labels[0].textContent.trim() + '”.';
+    }
+    return f.de && f.ate && Number(f.de) > Number(f.ate) ? 'O ano final deve ser igual ou posterior ao ano inicial.' : '';
+  }
+
+  function mostrarAtivos(f) {
+    const itens = [];
+    function opcao(texto, remover) {
+      const botao = document.createElement('button');
+      botao.type = 'button';
+      botao.textContent = texto + ' ×';
+      botao.setAttribute('aria-label', 'Remover filtro ' + texto);
+      botao.addEventListener('click', () => {
+        const campo = remover();
+        campo.dispatchEvent(new Event('input', { bubbles: true }));
+        (id('ativos').firstElementChild || id('alternar')).focus();
+      });
+      itens.push(botao);
+    }
+    for (const nome of Object.keys(multiplos)) {
+      for (const campo of id(nome).querySelectorAll('input:checked')) {
+        opcao(campo.dataset.rotulo, () => { campo.checked = false; return campo; });
+      }
+    }
+    const textos = { empresa: f.empresa, de: 'A partir de ' + f.de, ate: 'Até ' + f.ate,
+      nota: 'Nota ≥ ' + f.nota.replace('.', ','), votos: 'Votos ≥ ' + Number(f.votos).toLocaleString('pt-BR'),
+      confianca: 'Confiança ≥ ' + f.confianca.replace('.', ',') + '%', top: id('top').selectedOptions[0].textContent,
+      tipo: id('tipo').selectedOptions[0].textContent };
+    for (const [nome, texto] of Object.entries(textos)) {
+      if (f[nome]) opcao(texto, () => { const campo = id(nome); campo.value = ''; return campo; });
+    }
+    id('ativos').replaceChildren(...itens);
+    id('ativos').hidden = !itens.length;
+  }
+
+  function mostrarContagens(catalogo, f) {
+    for (const nome of Object.keys(multiplos)) {
+      const contagens = Catalogo.contagens(catalogo, f, nome);
+      for (const campo of id(nome).querySelectorAll('input')) {
+        const n = contagens.get(campo.value) || 0;
+        campo.disabled = !campo.checked && !n;
+        campo.parentElement.querySelector('small').textContent = n.toLocaleString('pt-BR');
+      }
+    }
+  }
+
+  function gravar(f) {
+    const url = new URL(location.href);
+    for (const nome of simples) {
+      if (f[nome] !== inicial(nome)) url.searchParams.set(nome, f[nome]);
+      else url.searchParams.delete(nome);
+    }
+    for (const nome of Object.keys(multiplos)) {
+      url.searchParams.delete(nome);
+      f[nome].forEach(v => url.searchParams.append(nome, v));
+    }
+    history.replaceState(null, '', url);
+  }
+  return { montar, restaurar, ler, gravar, mensagemDeErro, mostrarAtivos, mostrarContagens };
+})();

@@ -1,6 +1,7 @@
 const el = id => document.getElementById(id);
 const inteiro = new Intl.NumberFormat('pt-BR');
 const percentual = new Intl.NumberFormat('pt-BR', { style: 'percent', maximumFractionDigits: 1 });
+const fator = new Intl.NumberFormat('pt-BR', { maximumFractionDigits: 1 });
 const decimal = new Intl.NumberFormat('pt-BR', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
 
 function linha(jogo, i) {
@@ -56,6 +57,11 @@ function iniciar(dados) {
   el('origem').textContent = dados.fonte.titulo;
   el('fonte').hidden = false;
   el('escopo').textContent = `O recorte parte de ${inteiro.format(dados.totalFonte)} entradas da lista Mais bem avaliados do Backloggd. A média bruta ordena os jogos, e o agrupamento deixa ${inteiro.format(jogos.length)} entradas.`;
+  const maior = jogos.find(jogo => jogo.conf === 1);
+  if (maior) {
+    el('conf75').textContent = `Cerca de ${fator.format(Math.sqrt(maior.razao))} vezes os votos da mediana`;
+    el('conf100').textContent = `${fator.format(maior.razao)} vezes a mediana, o maior valor do recorte, de ${maior.titulo}`;
+  }
   el('filtros').hidden = false;
 
   function renderizar() {

@@ -23,6 +23,10 @@ h1 { margin: 0; color: var(--acento); font-size: clamp(2.8rem, 9vw, 5.05rem); li
 .metodo { max-width: 68ch; color: var(--suave); font-size: 0.9rem; }
 summary { cursor: pointer; }
 .metodo summary { color: var(--texto); }
+.escala { margin-block: 0.7rem; }
+.escala div { display: grid; grid-template-columns: 3.5rem minmax(0, 1fr); gap: 0.5rem; padding-block: 0.12rem; }
+.escala dt { color: var(--texto); font-weight: 600; font-variant-numeric: tabular-nums; }
+.escala dd { margin: 0; }
 
 .filtros {
   position: sticky;

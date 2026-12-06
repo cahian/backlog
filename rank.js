@@ -8,19 +8,21 @@
   }
 
   function preparar(lista) {
-    const jogos = agrupar([...lista].sort((a, b) => a.pos - b.pos));
-    return jogos.map((jogo, i) => {
-      const antes = jogos.slice(Math.max(0, i - JANELA), i);
-      const depois = jogos.slice(i + 1, i + JANELA + 1);
+    const ordenados = agrupar([...lista].sort((a, b) => a.pos - b.pos));
+    const jogos = ordenados.map((jogo, i) => {
+      const antes = ordenados.slice(Math.max(0, i - JANELA), i);
+      const depois = ordenados.slice(i + 1, i + JANELA + 1);
       const vizinhos = [...antes, ...depois].map(j => j.votos);
       const referencia = vizinhos.length ? mediana(vizinhos) : jogo.votos;
-      const total = jogo.votos + referencia;
-      return {
-        ...jogo,
-        mediana: referencia,
-        conf: total ? jogo.votos / total : 0.5,
-      };
+      const razao = referencia ? jogo.votos / referencia : 0;
+      return { ...jogo, mediana: referencia, razao };
     });
+
+    const logMaximo = Math.log(Math.max(1, ...jogos.map(j => j.razao)));
+    return jogos.map(jogo => ({
+      ...jogo,
+      conf: jogo.razao <= 1 ? jogo.razao / 2 : (1 + Math.log(jogo.razao) / logMaximo) / 2,
+    }));
   }
 
   function agrupar(jogos) {

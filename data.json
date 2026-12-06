@@ -1,0 +1,3369 @@
+{
+  "fonte": {
+    "titulo": "Nycia PF · Kaggle",
+    "url": "https://www.kaggle.com/datasets/nyciapf/10-000-backloggd-games-112025",
+    "mes": "novembro de 2025"
+  },
+  "totalFonte": 10301,
+  "jogos": [
+    {
+      "titulo": "Bloodborne: The Old Hunters Edition",
+      "nota": 4.7454,
+      "votos": 216,
+      "ano": "2015",
+      "url": "https://backloggd.com/games/bloodborne-the-old-hunters-edition/",
+      "pos": 1,
+      "grupo": "bloodborne-game-of-the-year-edition"
+    },
+    {
+      "titulo": "Metal Gear Solid: The Legacy Collection",
+      "nota": 4.7203,
+      "votos": 261,
+      "ano": "2013",
+      "url": "https://backloggd.com/games/metal-gear-solid-the-legacy-collection/",
+      "pos": 2
+    },
+    {
+      "titulo": "Bloodborne: Complete Edition Bundle",
+      "nota": 4.7092,
+      "votos": 251,
+      "ano": "2015",
+      "url": "https://backloggd.com/games/bloodborne-complete-edition-bundle/",
+      "pos": 3,
+      "grupo": "bloodborne-game-of-the-year-edition"
+    },
+    {
+      "titulo": "Outer Wilds: Archaeologist Edition",
+      "nota": 4.7065,
+      "votos": 758,
+      "ano": "2021",
+      "url": "https://backloggd.com/games/outer-wilds-archaeologist-edition/",
+      "pos": 4,
+      "grupo": "outer-wilds-archaeologist-edition"
+    },
+    {
+      "titulo": "Bloodborne: The Old Hunters",
+      "nota": 4.6935,
+      "votos": 11474,
+      "ano": "2015",
+      "url": "https://backloggd.com/games/bloodborne-the-old-hunters--1/",
+      "pos": 5
+    },
+    {
+      "titulo": "The Witcher 3: Wild Hunt - Blood and Wine",
+      "nota": 4.6918,
+      "votos": 10961,
+      "ano": "2016",
+      "url": "https://backloggd.com/games/the-witcher-3-wild-hunt-blood-and-wine/",
+      "pos": 6
+    },
+    {
+      "titulo": "Dark Souls Trilogy",
+      "nota": 4.678,
+      "votos": 191,
+      "ano": "2018",
+      "url": "https://backloggd.com/games/dark-souls-trilogy/",
+      "pos": 7
+    },
+    {
+      "titulo": "Red Dead Redemption II: Ultimate Edition",
+      "nota": 4.6683,
+      "votos": 312,
+      "ano": "2018",
+      "url": "https://backloggd.com/games/red-dead-redemption-ii-ultimate-edition/",
+      "pos": 8,
+      "grupo": "red-dead-redemption-ii-ultimate-edition"
+    },
+    {
+      "titulo": "Bloodborne: Game of the Year Edition",
+      "nota": 4.6625,
+      "votos": 3256,
+      "ano": "2015",
+      "url": "https://backloggd.com/games/bloodborne-game-of-the-year-edition/",
+      "pos": 9,
+      "grupo": "bloodborne-game-of-the-year-edition"
+    },
+    {
+      "titulo": "Clair Obscur: Expedition 33",
+      "nota": 4.6571,
+      "votos": 36270,
+      "ano": "2025",
+      "url": "https://backloggd.com/games/clair-obscur-expedition-33/",
+      "pos": 10
+    },
+    {
+      "titulo": "Metal Gear Solid 3: Subsistence",
+      "nota": 4.6537,
+      "votos": 7093,
+      "ano": "2005",
+      "url": "https://backloggd.com/games/metal-gear-solid-3-subsistence/",
+      "pos": 11,
+      "grupo": "metal-gear-solid-3-subsistence"
+    },
+    {
+      "titulo": "Final Fantasy XIV: Reflections in Crystal",
+      "nota": 4.6524,
+      "votos": 187,
+      "ano": "2020",
+      "url": "https://backloggd.com/games/final-fantasy-xiv-reflections-in-crystal/",
+      "pos": 12
+    },
+    {
+      "titulo": "Ship of Harkinian",
+      "nota": 4.6472,
+      "votos": 231,
+      "ano": "2022",
+      "url": "https://backloggd.com/games/ship-of-harkinian/",
+      "pos": 13
+    },
+    {
+      "titulo": "Cyberpunk 2077 & Phantom Liberty Bundle",
+      "nota": 4.6457,
+      "votos": 302,
+      "ano": "2023",
+      "url": "https://backloggd.com/games/cyberpunk-2077-and-phantom-liberty-bundle/",
+      "pos": 14,
+      "grupo": "cyberpunk-2077-and-phantom-liberty-bundle"
+    },
+    {
+      "titulo": "Final Fantasy XIV: Shadowbringers",
+      "nota": 4.6395,
+      "votos": 6021,
+      "ano": "2019",
+      "url": "https://backloggd.com/games/final-fantasy-xiv-shadowbringers/",
+      "pos": 15
+    },
+    {
+      "titulo": "Baldur's Gate III",
+      "nota": 4.6293,
+      "votos": 42490,
+      "ano": "2023",
+      "url": "https://backloggd.com/games/baldurs-gate-iii/",
+      "pos": 16
+    },
+    {
+      "titulo": "Metal Gear Solid 3: Snake Eater - HD Edition",
+      "nota": 4.6279,
+      "votos": 6595,
+      "ano": "2011",
+      "url": "https://backloggd.com/games/metal-gear-solid-3-snake-eater-hd-edition/",
+      "pos": 17,
+      "grupo": "metal-gear-solid-3-subsistence"
+    },
+    {
+      "titulo": "OpenRCT2",
+      "nota": 4.625,
+      "votos": 196,
+      "ano": "2014",
+      "url": "https://backloggd.com/games/openrct2/",
+      "pos": 18
+    },
+    {
+      "titulo": "Factorio: Space Age",
+      "nota": 4.6242,
+      "votos": 298,
+      "ano": "2024",
+      "url": "https://backloggd.com/games/factorio-space-age/",
+      "pos": 19
+    },
+    {
+      "titulo": "Silent Hill 2: Enhanced Edition",
+      "nota": 4.6218,
+      "votos": 1995,
+      "ano": "2017",
+      "url": "https://backloggd.com/games/silent-hill-2-enhanced-edition/",
+      "pos": 20,
+      "grupo": "silent-hill-2"
+    },
+    {
+      "titulo": "Metal Gear Solid HD Edition: 2 & 3",
+      "nota": 4.6206,
+      "votos": 170,
+      "ano": "2011",
+      "url": "https://backloggd.com/games/metal-gear-solid-hd-edition-2-and-3/",
+      "pos": 21,
+      "grupo": "metal-gear-solid-hd-collection"
+    },
+    {
+      "titulo": "Sekiro: Shadows Die Twice - Game of the Year Edition",
+      "nota": 4.6195,
+      "votos": 9766,
+      "ano": "2020",
+      "url": "https://backloggd.com/games/sekiro-shadows-die-twice-game-of-the-year-edition/",
+      "pos": 22,
+      "grupo": "sekiro-shadows-die-twice-game-of-the-year-edition"
+    },
+    {
+      "titulo": "Deltarune: Chapter 4",
+      "nota": 4.619,
+      "votos": 4840,
+      "ano": "2025",
+      "url": "https://backloggd.com/games/deltarune-chapter-4/",
+      "pos": 23
+    },
+    {
+      "titulo": "Umineko no Naku Koro ni Chiru",
+      "nota": 4.6149,
+      "votos": 3260,
+      "ano": "2011",
+      "url": "https://backloggd.com/games/umineko-no-naku-koro-ni-chiru/",
+      "pos": 24
+    },
+    {
+      "titulo": "Metal Gear Solid 3 Snake Eater",
+      "nota": 4.6081,
+      "votos": 19405,
+      "ano": "2004",
+      "url": "https://backloggd.com/games/metal-gear-solid-3-snake-eater/",
+      "pos": 25,
+      "grupo": "metal-gear-solid-3-subsistence"
+    },
+    {
+      "titulo": "Disco Elysium: The Final Cut",
+      "nota": 4.6067,
+      "votos": 23547,
+      "ano": "2021",
+      "url": "https://backloggd.com/games/disco-elysium-the-final-cut/",
+      "pos": 26,
+      "grupo": "disco-elysium-the-final-cut"
+    },
+    {
+      "titulo": "Silent Hill 2",
+      "nota": 4.6047,
+      "votos": 24108,
+      "ano": "2001",
+      "url": "https://backloggd.com/games/silent-hill-2/",
+      "pos": 27,
+      "grupo": "silent-hill-2"
+    },
+    {
+      "titulo": "Alan Wake II: Deluxe Edition",
+      "nota": 4.6023,
+      "votos": 215,
+      "ano": "2023",
+      "url": "https://backloggd.com/games/alan-wake-ii-deluxe-edition/",
+      "pos": 28,
+      "grupo": "alan-wake-ii-deluxe-edition"
+    },
+    {
+      "titulo": "Red Dead Redemption 2",
+      "nota": 4.5995,
+      "votos": 81776,
+      "ano": "2018",
+      "url": "https://backloggd.com/games/red-dead-redemption-2/",
+      "pos": 29,
+      "grupo": "red-dead-redemption-ii-ultimate-edition"
+    },
+    {
+      "titulo": "The Legend of Zelda: Breath of the Wild - Nintendo Switch 2 Edition",
+      "nota": 4.5901,
+      "votos": 433,
+      "ano": "2025",
+      "url": "https://backloggd.com/games/the-legend-of-zelda-breath-of-the-wild-nintendo-switch-2-edition/",
+      "pos": 30,
+      "grupo": "the-legend-of-zelda-breath-of-the-wild-nintendo-switch-2-edition"
+    },
+    {
+      "titulo": "Kingdom Hearts II Final Mix",
+      "nota": 4.5887,
+      "votos": 5909,
+      "ano": "2007",
+      "url": "https://backloggd.com/games/kingdom-hearts-ii-final-mix/",
+      "pos": 31,
+      "grupo": "kingdom-hearts-ii-final-mix"
+    },
+    {
+      "titulo": "Persona 5 Royal: Phantom Thieves Edition",
+      "nota": 4.5882,
+      "votos": 187,
+      "ano": "2020",
+      "url": "https://backloggd.com/games/persona-5-royal-phantom-thieves-edition/",
+      "pos": 32,
+      "grupo": "persona-5-royal-phantom-thieves-edition"
+    },
+    {
+      "titulo": "Outer Wilds: Echoes of the Eye",
+      "nota": 4.5878,
+      "votos": 6745,
+      "ano": "2021",
+      "url": "https://backloggd.com/games/outer-wilds-echoes-of-the-eye/",
+      "pos": 33
+    },
+    {
+      "titulo": "Outer Wilds",
+      "nota": 4.5821,
+      "votos": 29349,
+      "ano": "2019",
+      "url": "https://backloggd.com/games/outer-wilds/",
+      "pos": 34,
+      "grupo": "outer-wilds-archaeologist-edition"
+    },
+    {
+      "titulo": "Kingdom Hearts II Final Mix",
+      "nota": 4.5809,
+      "votos": 3646,
+      "ano": "2014",
+      "url": "https://backloggd.com/games/kingdom-hearts-ii-final-mix--1/",
+      "pos": 35,
+      "grupo": "kingdom-hearts-ii-final-mix"
+    },
+    {
+      "titulo": "Elden Ring: Shadow of the Erdtree Edition",
+      "nota": 4.5803,
+      "votos": 517,
+      "ano": "2024",
+      "url": "https://backloggd.com/games/elden-ring-shadow-of-the-erdtree-edition/",
+      "pos": 36,
+      "grupo": "elden-ring-shadow-of-the-erdtree-edition"
+    },
+    {
+      "titulo": "The Witcher 3: Wild Hunt - Complete Edition",
+      "nota": 4.5777,
+      "votos": 5452,
+      "ano": "2016",
+      "url": "https://backloggd.com/games/the-witcher-3-wild-hunt-complete-edition--1/",
+      "pos": 37,
+      "grupo": "the-witcher-3-wild-hunt-complete-edition--1"
+    },
+    {
+      "titulo": "Disco Elysium",
+      "nota": 4.5729,
+      "votos": 11955,
+      "ano": "2019",
+      "url": "https://backloggd.com/games/disco-elysium/",
+      "pos": 38,
+      "grupo": "disco-elysium-the-final-cut"
+    },
+    {
+      "titulo": "Mario Kart 8 Deluxe + Booster Course Pass",
+      "nota": 4.5657,
+      "votos": 175,
+      "ano": "2023",
+      "url": "https://backloggd.com/games/mario-kart-8-deluxe-plus-booster-course-pass/",
+      "pos": 39
+    },
+    {
+      "titulo": "Ace Attorney Investigations 2: Prosecutor's Gambit",
+      "nota": 4.562,
+      "votos": 928,
+      "ano": "2024",
+      "url": "https://backloggd.com/games/ace-attorney-investigations-2-prosecutors-gambit/",
+      "pos": 40,
+      "grupo": "ace-attorney-investigations-2-prosecutors-gambit"
+    },
+    {
+      "titulo": "Mass Effect Legendary Edition",
+      "nota": 4.5618,
+      "votos": 8409,
+      "ano": "2021",
+      "url": "https://backloggd.com/games/mass-effect-legendary-edition/",
+      "pos": 41
+    },
+    {
+      "titulo": "Mother 3",
+      "nota": 4.5559,
+      "votos": 9632,
+      "ano": "2006",
+      "url": "https://backloggd.com/games/mother-3/",
+      "pos": 42
+    },
+    {
+      "titulo": "Celeste: Farewell",
+      "nota": 4.5536,
+      "votos": 2414,
+      "ano": "2019",
+      "url": "https://backloggd.com/games/celeste-farewell/",
+      "pos": 43
+    },
+    {
+      "titulo": "Super Mario Galaxy 2",
+      "nota": 4.5497,
+      "votos": 312,
+      "ano": "2025",
+      "url": "https://backloggd.com/games/super-mario-galaxy-2--1/",
+      "pos": 44,
+      "grupo": "super-mario-galaxy-2--1"
+    },
+    {
+      "titulo": "The Great Ace Attorney 2 Resolve",
+      "nota": 4.5488,
+      "votos": 2417,
+      "ano": "2017",
+      "url": "https://backloggd.com/games/the-great-ace-attorney-2-resolve/",
+      "pos": 45
+    },
+    {
+      "titulo": "Cyberpunk 2077: Phantom Liberty",
+      "nota": 4.5465,
+      "votos": 14724,
+      "ano": "2023",
+      "url": "https://backloggd.com/games/cyberpunk-2077-phantom-liberty/",
+      "pos": 46
+    },
+    {
+      "titulo": "The Legend of Zelda: Tears of the Kingdom - Nintendo Switch 2 Edition",
+      "nota": 4.5462,
+      "votos": 357,
+      "ano": "2025",
+      "url": "https://backloggd.com/games/the-legend-of-zelda-tears-of-the-kingdom-nintendo-switch-2-edition/",
+      "pos": 47,
+      "grupo": "the-legend-of-zelda-tears-of-the-kingdom-nintendo-switch-2-edition"
+    },
+    {
+      "titulo": "Fallout: New Vegas - Ultimate Edition",
+      "nota": 4.5461,
+      "votos": 5141,
+      "ano": "2012",
+      "url": "https://backloggd.com/games/fallout-new-vegas-ultimate-edition/",
+      "pos": 48,
+      "grupo": "fallout-new-vegas-ultimate-edition"
+    },
+    {
+      "titulo": "Cyberpunk 2077: Ultimate Edition",
+      "nota": 4.5443,
+      "votos": 3196,
+      "ano": "2023",
+      "url": "https://backloggd.com/games/cyberpunk-2077-ultimate-edition/",
+      "pos": 49,
+      "grupo": "cyberpunk-2077-and-phantom-liberty-bundle"
+    },
+    {
+      "titulo": "Umineko When They Cry: Answer Arcs",
+      "nota": 4.5411,
+      "votos": 316,
+      "ano": "2017",
+      "url": "https://backloggd.com/games/umineko-when-they-cry-answer-arcs/",
+      "pos": 50
+    },
+    {
+      "titulo": "Mass Effect Trilogy",
+      "nota": 4.54,
+      "votos": 175,
+      "ano": "2012",
+      "url": "https://backloggd.com/games/mass-effect-trilogy/",
+      "pos": 51
+    },
+    {
+      "titulo": "Hollow Knight: Silksong",
+      "nota": 4.5399,
+      "votos": 17922,
+      "ano": "2025",
+      "url": "https://backloggd.com/games/hollow-knight-silksong/",
+      "pos": 52
+    },
+    {
+      "titulo": "The House in Fata Morgana: Dreams of the Revenants Edition",
+      "nota": 4.5388,
+      "votos": 941,
+      "ano": "2019",
+      "url": "https://backloggd.com/games/the-house-in-fata-morgana-dreams-of-the-revenants-edition/",
+      "pos": 53,
+      "grupo": "the-house-in-fata-morgana-dreams-of-the-revenants-edition"
+    },
+    {
+      "titulo": "Half-Life Alyx",
+      "nota": 4.5369,
+      "votos": 5423,
+      "ano": "2020",
+      "url": "https://backloggd.com/games/half-life-alyx/",
+      "pos": 54
+    },
+    {
+      "titulo": "Astro Bot",
+      "nota": 4.5367,
+      "votos": 15950,
+      "ano": "2024",
+      "url": "https://backloggd.com/games/astro-bot/",
+      "pos": 55
+    },
+    {
+      "titulo": "Metroid Prime: Trilogy",
+      "nota": 4.5366,
+      "votos": 1475,
+      "ano": "2009",
+      "url": "https://backloggd.com/games/metroid-prime-trilogy/",
+      "pos": 56
+    },
+    {
+      "titulo": "Alan Wake 2: Deluxe Upgrade",
+      "nota": 4.5361,
+      "votos": 346,
+      "ano": "2023",
+      "url": "https://backloggd.com/games/alan-wake-2-deluxe-upgrade/",
+      "pos": 57,
+      "grupo": "alan-wake-ii-deluxe-edition"
+    },
+    {
+      "titulo": "Kingdom Hearts II Final Mix+",
+      "nota": 4.5355,
+      "votos": 1041,
+      "ano": "2007",
+      "url": "https://backloggd.com/games/kingdom-hearts-ii-final-mix-plus/",
+      "pos": 58,
+      "grupo": "kingdom-hearts-ii-final-mix"
+    },
+    {
+      "titulo": "The Binding of Isaac: Repentance+",
+      "nota": 4.5352,
+      "votos": 483,
+      "ano": "2024",
+      "url": "https://backloggd.com/games/the-binding-of-isaac-repentance-plus/",
+      "pos": 59,
+      "grupo": "the-binding-of-isaac-repentance-plus"
+    },
+    {
+      "titulo": "Chrono Trigger",
+      "nota": 4.535,
+      "votos": 4343,
+      "ano": "2008",
+      "url": "https://backloggd.com/games/chrono-trigger--1/",
+      "pos": 60,
+      "grupo": "chrono-trigger"
+    },
+    {
+      "titulo": "Bloodborne",
+      "nota": 4.5338,
+      "votos": 47453,
+      "ano": "2015",
+      "url": "https://backloggd.com/games/bloodborne/",
+      "pos": 61,
+      "grupo": "bloodborne-game-of-the-year-edition"
+    },
+    {
+      "titulo": "The Witcher 3: Wild Hunt - Free Next-Gen Update",
+      "nota": 4.5338,
+      "votos": 533,
+      "ano": "2022",
+      "url": "https://backloggd.com/games/the-witcher-3-wild-hunt-free-next-gen-update/",
+      "pos": 62,
+      "grupo": "the-witcher-3-wild-hunt-complete-edition--1"
+    },
+    {
+      "titulo": "Xenoblade Chronicles 3: Future Redeemed",
+      "nota": 4.5323,
+      "votos": 4871,
+      "ano": "2023",
+      "url": "https://backloggd.com/games/xenoblade-chronicles-3-future-redeemed/",
+      "pos": 63
+    },
+    {
+      "titulo": "The Orange Box",
+      "nota": 4.532,
+      "votos": 2487,
+      "ano": "2007",
+      "url": "https://backloggd.com/games/the-orange-box/",
+      "pos": 64
+    },
+    {
+      "titulo": "Metal Gear Solid 2: Substance",
+      "nota": 4.5301,
+      "votos": 4881,
+      "ano": "2002",
+      "url": "https://backloggd.com/games/metal-gear-solid-2-substance/",
+      "pos": 65,
+      "grupo": "metal-gear-solid-2-sons-of-liberty"
+    },
+    {
+      "titulo": "Umineko no Naku Koro ni Chiru: Episode 7 - Requiem of the Golden Witch",
+      "nota": 4.5275,
+      "votos": 528,
+      "ano": "2010",
+      "url": "https://backloggd.com/games/umineko-no-naku-koro-ni-chiru-episode-7-requiem-of-the-golden-witch/",
+      "pos": 66
+    },
+    {
+      "titulo": "Castlevania: Symphony of the Night",
+      "nota": 4.527,
+      "votos": 852,
+      "ano": "2018",
+      "url": "https://backloggd.com/games/castlevania-symphony-of-the-night--3/",
+      "pos": 67,
+      "grupo": "castlevania-symphony-of-the-night--2"
+    },
+    {
+      "titulo": "Celeste Strawberry Jam",
+      "nota": 4.526,
+      "votos": 231,
+      "ano": "2023",
+      "url": "https://backloggd.com/games/celeste-strawberry-jam/",
+      "pos": 68
+    },
+    {
+      "titulo": "Deltarune",
+      "nota": 4.5254,
+      "votos": 9864,
+      "ano": "2025",
+      "url": "https://backloggd.com/games/deltarune/",
+      "pos": 69
+    },
+    {
+      "titulo": "The Binding of Isaac: Repentance",
+      "nota": 4.5253,
+      "votos": 316,
+      "ano": "2021",
+      "url": "https://backloggd.com/games/the-binding-of-isaac-repentance--1/",
+      "pos": 70,
+      "grupo": "the-binding-of-isaac-repentance-plus"
+    },
+    {
+      "titulo": "tModLoader",
+      "nota": 4.5251,
+      "votos": 1672,
+      "ano": "2020",
+      "url": "https://backloggd.com/games/tmodloader/",
+      "pos": 71
+    },
+    {
+      "titulo": "Elden Ring",
+      "nota": 4.5251,
+      "votos": 88215,
+      "ano": "2022",
+      "url": "https://backloggd.com/games/elden-ring/",
+      "pos": 72,
+      "grupo": "elden-ring-shadow-of-the-erdtree-edition"
+    },
+    {
+      "titulo": "The Walking Dead: Season One - Episode 5: No Time Left",
+      "nota": 4.5236,
+      "votos": 212,
+      "ano": "2012",
+      "url": "https://backloggd.com/games/the-walking-dead-season-one-episode-5-no-time-left/",
+      "pos": 73
+    },
+    {
+      "titulo": "The Binding of Isaac: Repentance",
+      "nota": 4.5227,
+      "votos": 8933,
+      "ano": "2021",
+      "url": "https://backloggd.com/games/the-binding-of-isaac-repentance/",
+      "pos": 74,
+      "grupo": "the-binding-of-isaac-repentance-plus"
+    },
+    {
+      "titulo": "Kingdom Come: Deliverance II",
+      "nota": 4.522,
+      "votos": 4505,
+      "ano": "2025",
+      "url": "https://backloggd.com/games/kingdom-come-deliverance-ii/",
+      "pos": 75
+    },
+    {
+      "titulo": "The Witcher 3: Wild Hunt - Game of the Year Edition",
+      "nota": 4.5218,
+      "votos": 11093,
+      "ano": "2016",
+      "url": "https://backloggd.com/games/the-witcher-3-wild-hunt-game-of-the-year-edition/",
+      "pos": 76,
+      "grupo": "the-witcher-3-wild-hunt-complete-edition--1"
+    },
+    {
+      "titulo": "Metal Gear Solid 2: Sons of Liberty - HD Edition",
+      "nota": 4.5185,
+      "votos": 5111,
+      "ano": "2011",
+      "url": "https://backloggd.com/games/metal-gear-solid-2-sons-of-liberty-hd-edition/",
+      "pos": 77,
+      "grupo": "metal-gear-solid-2-sons-of-liberty"
+    },
+    {
+      "titulo": "The Legend of Heroes: Trails to Azure",
+      "nota": 4.5149,
+      "votos": 3330,
+      "ano": "2023",
+      "url": "https://backloggd.com/games/the-legend-of-heroes-trails-to-azure/",
+      "pos": 78
+    },
+    {
+      "titulo": "Devil May Cry 5: Playable Character - Vergil",
+      "nota": 4.5139,
+      "votos": 432,
+      "ano": "2020",
+      "url": "https://backloggd.com/games/devil-may-cry-5-playable-character-vergil/",
+      "pos": 79
+    },
+    {
+      "titulo": "Metal Gear Solid HD Collection",
+      "nota": 4.5126,
+      "votos": 1267,
+      "ano": "2011",
+      "url": "https://backloggd.com/games/metal-gear-solid-hd-collection/",
+      "pos": 80,
+      "grupo": "metal-gear-solid-hd-collection"
+    },
+    {
+      "titulo": "Chrono Trigger",
+      "nota": 4.5114,
+      "votos": 15330,
+      "ano": "1995",
+      "url": "https://backloggd.com/games/chrono-trigger/",
+      "pos": 81,
+      "grupo": "chrono-trigger"
+    },
+    {
+      "titulo": "Yakuza 0: Digital Deluxe Edition",
+      "nota": 4.5105,
+      "votos": 191,
+      "ano": "2017",
+      "url": "https://backloggd.com/games/yakuza-0-digital-deluxe-edition/",
+      "pos": 82,
+      "grupo": "yakuza-0-digital-deluxe-edition"
+    },
+    {
+      "titulo": "Castlevania: Symphony of the Night",
+      "nota": 4.5103,
+      "votos": 971,
+      "ano": "2007",
+      "url": "https://backloggd.com/games/castlevania-symphony-of-the-night--2/",
+      "pos": 83,
+      "grupo": "castlevania-symphony-of-the-night--2"
+    },
+    {
+      "titulo": "Silent Hill 2",
+      "nota": 4.5093,
+      "votos": 910,
+      "ano": "2012",
+      "url": "https://backloggd.com/games/silent-hill-2--2/",
+      "pos": 84,
+      "grupo": "silent-hill-2"
+    },
+    {
+      "titulo": "The Last of Us Part I",
+      "nota": 4.5067,
+      "votos": 23171,
+      "ano": "2022",
+      "url": "https://backloggd.com/games/the-last-of-us-part-i/",
+      "pos": 85,
+      "grupo": "the-last-of-us-part-i"
+    },
+    {
+      "titulo": "Black Souls II",
+      "nota": 4.5016,
+      "votos": 311,
+      "ano": "2020",
+      "url": "https://backloggd.com/games/black-souls-ii--50/",
+      "pos": 86
+    },
+    {
+      "titulo": "Resident Evil 4: Deluxe Edition",
+      "nota": 4.5,
+      "votos": 293,
+      "ano": "2023",
+      "url": "https://backloggd.com/games/resident-evil-4-deluxe-edition/",
+      "pos": 87,
+      "grupo": "resident-evil-4--1"
+    },
+    {
+      "titulo": "Gothic II: Gold Edition",
+      "nota": 4.498,
+      "votos": 256,
+      "ano": "2005",
+      "url": "https://backloggd.com/games/gothic-ii-gold-edition/",
+      "pos": 88,
+      "grupo": "gothic-ii-the-night-of-the-raven--1"
+    },
+    {
+      "titulo": "Dark Souls III: Deluxe Edition",
+      "nota": 4.4969,
+      "votos": 956,
+      "ano": "2016",
+      "url": "https://backloggd.com/games/dark-souls-iii-deluxe-edition/",
+      "pos": 89,
+      "grupo": "dark-souls-iii-the-fire-fades-edition"
+    },
+    {
+      "titulo": "Kingdom Hearts: The Story So Far",
+      "nota": 4.4967,
+      "votos": 303,
+      "ano": "2018",
+      "url": "https://backloggd.com/games/kingdom-hearts-the-story-so-far/",
+      "pos": 90
+    },
+    {
+      "titulo": "THUG Pro",
+      "nota": 4.4941,
+      "votos": 254,
+      "ano": "2013",
+      "url": "https://backloggd.com/games/thug-pro/",
+      "pos": 91
+    },
+    {
+      "titulo": "Sekiro: Shadows Die Twice",
+      "nota": 4.49,
+      "votos": 43285,
+      "ano": "2019",
+      "url": "https://backloggd.com/games/sekiro-shadows-die-twice/",
+      "pos": 92,
+      "grupo": "sekiro-shadows-die-twice-game-of-the-year-edition"
+    },
+    {
+      "titulo": "Metal Gear Solid 2: Sons of Liberty",
+      "nota": 4.4894,
+      "votos": 21165,
+      "ano": "2001",
+      "url": "https://backloggd.com/games/metal-gear-solid-2-sons-of-liberty/",
+      "pos": 93,
+      "grupo": "metal-gear-solid-2-sons-of-liberty"
+    },
+    {
+      "titulo": "Resident Evil 4: Ultimate HD Edition",
+      "nota": 4.4872,
+      "votos": 2997,
+      "ano": "2014",
+      "url": "https://backloggd.com/games/resident-evil-4-ultimate-hd-edition/",
+      "pos": 94,
+      "grupo": "resident-evil-4-ultimate-hd-edition"
+    },
+    {
+      "titulo": "Cuphead & The Delicious Last Course",
+      "nota": 4.4871,
+      "votos": 1314,
+      "ano": "2022",
+      "url": "https://backloggd.com/games/cuphead-and-the-delicious-last-course/",
+      "pos": 95
+    },
+    {
+      "titulo": "Sonic 3: Angel Island Revisited",
+      "nota": 4.4869,
+      "votos": 1335,
+      "ano": "2019",
+      "url": "https://backloggd.com/games/sonic-3-angel-island-revisited/",
+      "pos": 96
+    },
+    {
+      "titulo": "Resident Evil 4",
+      "nota": 4.4865,
+      "votos": 43438,
+      "ano": "2023",
+      "url": "https://backloggd.com/games/resident-evil-4--1/",
+      "pos": 97,
+      "grupo": "resident-evil-4--1"
+    },
+    {
+      "titulo": "Stardew Valley Expanded",
+      "nota": 4.4863,
+      "votos": 292,
+      "ano": "2019",
+      "url": "https://backloggd.com/games/stardew-valley-expanded/",
+      "pos": 98
+    },
+    {
+      "titulo": "Resident Evil 4",
+      "nota": 4.4842,
+      "votos": 380,
+      "ano": "2005",
+      "url": "https://backloggd.com/games/resident-evil-4--4/",
+      "pos": 99,
+      "grupo": "resident-evil-4-ultimate-hd-edition"
+    },
+    {
+      "titulo": "Higurashi When They Cry Kai",
+      "nota": 4.4835,
+      "votos": 967,
+      "ano": "2010",
+      "url": "https://backloggd.com/games/higurashi-when-they-cry-kai/",
+      "pos": 100
+    },
+    {
+      "titulo": "Final Fantasy IX",
+      "nota": 4.482,
+      "votos": 389,
+      "ano": "2016",
+      "url": "https://backloggd.com/games/final-fantasy-ix--3/",
+      "pos": 101,
+      "grupo": "final-fantasy-ix--3"
+    },
+    {
+      "titulo": "Utawarerumono: Mask of Truth",
+      "nota": 4.482,
+      "votos": 888,
+      "ano": "2016",
+      "url": "https://backloggd.com/games/utawarerumono-mask-of-truth/",
+      "pos": 102
+    },
+    {
+      "titulo": "Nier: Automata - The End of Yorha Edition",
+      "nota": 4.4802,
+      "votos": 1866,
+      "ano": "2022",
+      "url": "https://backloggd.com/games/nier-automata-the-end-of-yorha-edition/",
+      "pos": 103,
+      "grupo": "nier-automata-the-end-of-yorha-edition"
+    },
+    {
+      "titulo": "Silent Hill 2: Restless Dreams",
+      "nota": 4.479,
+      "votos": 1287,
+      "ano": "2001",
+      "url": "https://backloggd.com/games/silent-hill-2-restless-dreams--1/",
+      "pos": 104,
+      "grupo": "silent-hill-2"
+    },
+    {
+      "titulo": "The Great Ace Attorney Chronicles",
+      "nota": 4.479,
+      "votos": 4693,
+      "ano": "2021",
+      "url": "https://backloggd.com/games/the-great-ace-attorney-chronicles/",
+      "pos": 105
+    },
+    {
+      "titulo": "Persona 5 Royal: Launch Edition",
+      "nota": 4.4766,
+      "votos": 214,
+      "ano": "2020",
+      "url": "https://backloggd.com/games/persona-5-royal-launch-edition/",
+      "pos": 106,
+      "grupo": "persona-5-royal-phantom-thieves-edition"
+    },
+    {
+      "titulo": "Phoenix Wright: Ace Attorney - Trials and Tribulations",
+      "nota": 4.4765,
+      "votos": 1106,
+      "ano": "2013",
+      "url": "https://backloggd.com/games/phoenix-wright-ace-attorney-trials-and-tribulations--1/",
+      "pos": 107,
+      "grupo": "phoenix-wright-ace-attorney-trials-and-tribulations"
+    },
+    {
+      "titulo": "CrossCode: A New Home",
+      "nota": 4.476,
+      "votos": 312,
+      "ano": "2021",
+      "url": "https://backloggd.com/games/crosscode-a-new-home/",
+      "pos": 108
+    },
+    {
+      "titulo": "Portal 2",
+      "nota": 4.4752,
+      "votos": 76349,
+      "ano": "2011",
+      "url": "https://backloggd.com/games/portal-2/",
+      "pos": 109
+    },
+    {
+      "titulo": "Persona 5 Royal",
+      "nota": 4.473,
+      "votos": 44249,
+      "ano": "2019",
+      "url": "https://backloggd.com/games/persona-5-royal/",
+      "pos": 110,
+      "grupo": "persona-5-royal-phantom-thieves-edition"
+    },
+    {
+      "titulo": "Umineko no Naku Koro ni",
+      "nota": 4.4729,
+      "votos": 4114,
+      "ano": "2010",
+      "url": "https://backloggd.com/games/umineko-no-naku-koro-ni/",
+      "pos": 111
+    },
+    {
+      "titulo": "Rain World: Downpour",
+      "nota": 4.4718,
+      "votos": 567,
+      "ano": "2023",
+      "url": "https://backloggd.com/games/rain-world-downpour/",
+      "pos": 112
+    },
+    {
+      "titulo": "Nier: Automata - Become as Gods Edition",
+      "nota": 4.4718,
+      "votos": 1204,
+      "ano": "2018",
+      "url": "https://backloggd.com/games/nier-automata-become-as-gods-edition/",
+      "pos": 113,
+      "grupo": "nier-automata-the-end-of-yorha-edition"
+    },
+    {
+      "titulo": "Dark Souls III: The Fire Fades Edition",
+      "nota": 4.4715,
+      "votos": 3246,
+      "ano": "2017",
+      "url": "https://backloggd.com/games/dark-souls-iii-the-fire-fades-edition/",
+      "pos": 114,
+      "grupo": "dark-souls-iii-the-fire-fades-edition"
+    },
+    {
+      "titulo": "Boku no Natsuyasumi 2: Umi no Bouken-hen",
+      "nota": 4.4699,
+      "votos": 465,
+      "ano": "2002",
+      "url": "https://backloggd.com/games/boku-no-natsuyasumi-2-umi-no-bouken-hen/",
+      "pos": 115
+    },
+    {
+      "titulo": "Higurashi When They Cry Hou: Ch.6 Tsumihoroboshi",
+      "nota": 4.4692,
+      "votos": 1167,
+      "ano": "2018",
+      "url": "https://backloggd.com/games/higurashi-when-they-cry-hou-ch-dot-6-tsumihoroboshi/",
+      "pos": 116
+    },
+    {
+      "titulo": "Umineko: When the Seagulls Cry",
+      "nota": 4.469,
+      "votos": 355,
+      "ano": "2007",
+      "url": "https://backloggd.com/games/umineko-when-the-seagulls-cry/",
+      "pos": 117
+    },
+    {
+      "titulo": "Diablo II: Lord of Destruction",
+      "nota": 4.4689,
+      "votos": 1863,
+      "ano": "2001",
+      "url": "https://backloggd.com/games/diablo-ii-lord-of-destruction/",
+      "pos": 118
+    },
+    {
+      "titulo": "Dark Souls: Prepare to Die Edition",
+      "nota": 4.4681,
+      "votos": 6230,
+      "ano": "2012",
+      "url": "https://backloggd.com/games/dark-souls-prepare-to-die-edition/",
+      "pos": 119,
+      "grupo": "dark-souls-prepare-to-die-edition"
+    },
+    {
+      "titulo": "Alan Wake II",
+      "nota": 4.4676,
+      "votos": 16594,
+      "ano": "2023",
+      "url": "https://backloggd.com/games/alan-wake-ii/",
+      "pos": 120,
+      "grupo": "alan-wake-ii-deluxe-edition"
+    },
+    {
+      "titulo": "The Last of Us Part II Remastered",
+      "nota": 4.4666,
+      "votos": 8792,
+      "ano": "2024",
+      "url": "https://backloggd.com/games/the-last-of-us-part-ii-remastered/",
+      "pos": 121
+    },
+    {
+      "titulo": "Gothic II: The Night of the Raven",
+      "nota": 4.4644,
+      "votos": 393,
+      "ano": "2003",
+      "url": "https://backloggd.com/games/gothic-ii-the-night-of-the-raven--1/",
+      "pos": 122,
+      "grupo": "gothic-ii-the-night-of-the-raven--1"
+    },
+    {
+      "titulo": "Death Stranding 2: On The Beach",
+      "nota": 4.4631,
+      "votos": 6043,
+      "ano": "2025",
+      "url": "https://backloggd.com/games/death-stranding-2-on-the-beach/",
+      "pos": 123
+    },
+    {
+      "titulo": "Final Fantasy XIV: Endwalker",
+      "nota": 4.4612,
+      "votos": 5417,
+      "ano": "2021",
+      "url": "https://backloggd.com/games/final-fantasy-xiv-endwalker/",
+      "pos": 124
+    },
+    {
+      "titulo": "Chrono Trigger",
+      "nota": 4.4609,
+      "votos": 307,
+      "ano": "1999",
+      "url": "https://backloggd.com/games/chrono-trigger--4/",
+      "pos": 125,
+      "grupo": "chrono-trigger"
+    },
+    {
+      "titulo": "Hollow Knight: The Grimm Troupe",
+      "nota": 4.4597,
+      "votos": 1376,
+      "ano": "2017",
+      "url": "https://backloggd.com/games/hollow-knight-the-grimm-troupe/",
+      "pos": 126
+    },
+    {
+      "titulo": "Monster Hunter World: Iceborne Master Edition",
+      "nota": 4.4591,
+      "votos": 257,
+      "ano": "2019",
+      "url": "https://backloggd.com/games/monster-hunter-world-iceborne-master-edition/",
+      "pos": 127
+    },
+    {
+      "titulo": "Phoenix Wright: Ace Attorney - Trials and Tribulations",
+      "nota": 4.4583,
+      "votos": 9958,
+      "ano": "2007",
+      "url": "https://backloggd.com/games/phoenix-wright-ace-attorney-trials-and-tribulations/",
+      "pos": 128,
+      "grupo": "phoenix-wright-ace-attorney-trials-and-tribulations"
+    },
+    {
+      "titulo": "Vampire Survivors: Ode to Castlevania",
+      "nota": 4.4574,
+      "votos": 364,
+      "ano": "2024",
+      "url": "https://backloggd.com/games/vampire-survivors-ode-to-castlevania/",
+      "pos": 129
+    },
+    {
+      "titulo": "Mass Effect 3: Citadel",
+      "nota": 4.4574,
+      "votos": 1056,
+      "ano": "2013",
+      "url": "https://backloggd.com/games/mass-effect-3-citadel/",
+      "pos": 130
+    },
+    {
+      "titulo": "Ghost Trick: Phantom Detective",
+      "nota": 4.4564,
+      "votos": 5853,
+      "ano": "2010",
+      "url": "https://backloggd.com/games/ghost-trick-phantom-detective/",
+      "pos": 131,
+      "grupo": "ghost-trick-phantom-detective"
+    },
+    {
+      "titulo": "Mass Effect 2",
+      "nota": 4.4561,
+      "votos": 1789,
+      "ano": "2021",
+      "url": "https://backloggd.com/games/mass-effect-2--1/",
+      "pos": 132,
+      "grupo": "mass-effect-2--1"
+    },
+    {
+      "titulo": "The Witcher 3: Wild Hunt - Hearts of Stone",
+      "nota": 4.4544,
+      "votos": 10537,
+      "ano": "2015",
+      "url": "https://backloggd.com/games/the-witcher-3-wild-hunt-hearts-of-stone/",
+      "pos": 133
+    },
+    {
+      "titulo": "The Legend of Zelda: Majora's Mask",
+      "nota": 4.4538,
+      "votos": 23905,
+      "ano": "2000",
+      "url": "https://backloggd.com/games/the-legend-of-zelda-majora-s-mask/",
+      "pos": 134
+    },
+    {
+      "titulo": "Super Mario Galaxy",
+      "nota": 4.4525,
+      "votos": 326,
+      "ano": "2025",
+      "url": "https://backloggd.com/games/super-mario-galaxy--3/",
+      "pos": 135,
+      "grupo": "super-mario-galaxy--3"
+    },
+    {
+      "titulo": "Doom: Eternal - Deluxe Edition",
+      "nota": 4.449,
+      "votos": 304,
+      "ano": "2020",
+      "url": "https://backloggd.com/games/doom-eternal-deluxe-edition/",
+      "pos": 136
+    },
+    {
+      "titulo": "Gyakuten Kenji 2",
+      "nota": 4.4486,
+      "votos": 2645,
+      "ano": "2011",
+      "url": "https://backloggd.com/games/ace-attorney-investigations-2/",
+      "pos": 137,
+      "grupo": "ace-attorney-investigations-2-prosecutors-gambit"
+    },
+    {
+      "titulo": "Umineko no Naku Koro ni Chiru: Episode 8 - Twilight of the Golden Witch",
+      "nota": 4.4473,
+      "votos": 493,
+      "ano": "2010",
+      "url": "https://backloggd.com/games/umineko-no-naku-koro-ni-chiru-episode-8-twilight-of-the-golden-witch/",
+      "pos": 138
+    },
+    {
+      "titulo": "Shadow of the Colossus",
+      "nota": 4.4465,
+      "votos": 2665,
+      "ano": "2012",
+      "url": "https://backloggd.com/games/shadow-of-the-colossus--2/",
+      "pos": 139,
+      "grupo": "shadow-of-the-colossus"
+    },
+    {
+      "titulo": "Resident Evil 2: Deluxe Edition",
+      "nota": 4.4463,
+      "votos": 577,
+      "ano": "2019",
+      "url": "https://backloggd.com/games/resident-evil-2-deluxe-edition/",
+      "pos": 140,
+      "grupo": "resident-evil-2-deluxe-edition"
+    },
+    {
+      "titulo": "Chrono Trigger",
+      "nota": 4.446,
+      "votos": 1770,
+      "ano": "2018",
+      "url": "https://backloggd.com/games/chrono-trigger--3/",
+      "pos": 141,
+      "grupo": "chrono-trigger"
+    },
+    {
+      "titulo": "Hollow Knight",
+      "nota": 4.4452,
+      "votos": 76706,
+      "ano": "2017",
+      "url": "https://backloggd.com/games/hollow-knight/",
+      "pos": 142
+    },
+    {
+      "titulo": "Shadow of the Colossus",
+      "nota": 4.4445,
+      "votos": 20211,
+      "ano": "2005",
+      "url": "https://backloggd.com/games/shadow-of-the-colossus/",
+      "pos": 143,
+      "grupo": "shadow-of-the-colossus"
+    },
+    {
+      "titulo": "Resident Evil 4",
+      "nota": 4.4432,
+      "votos": 10916,
+      "ano": "2005",
+      "url": "https://backloggd.com/games/resident-evil-4--2/",
+      "pos": 144,
+      "grupo": "resident-evil-4-ultimate-hd-edition"
+    },
+    {
+      "titulo": "The Ico & Shadow of the Colossus Collection",
+      "nota": 4.4414,
+      "votos": 333,
+      "ano": "2011",
+      "url": "https://backloggd.com/games/the-ico-and-shadow-of-the-colossus-collection/",
+      "pos": 145
+    },
+    {
+      "titulo": "Nier: Automata - Game of the Yorha Edition",
+      "nota": 4.4389,
+      "votos": 6125,
+      "ano": "2019",
+      "url": "https://backloggd.com/games/nier-automata-game-of-the-yorha-edition/",
+      "pos": 146,
+      "grupo": "nier-automata-the-end-of-yorha-edition"
+    },
+    {
+      "titulo": "Heroes of Might and Magic III: Complete",
+      "nota": 4.4379,
+      "votos": 1481,
+      "ano": "2000",
+      "url": "https://backloggd.com/games/heroes-of-might-and-magic-iii-complete/",
+      "pos": 147,
+      "grupo": "heroes-of-might-and-magic-iii-complete"
+    },
+    {
+      "titulo": "Super Mario All-Stars + Super Mario World",
+      "nota": 4.4363,
+      "votos": 800,
+      "ano": "1994",
+      "url": "https://backloggd.com/games/super-mario-all-stars-plus-super-mario-world/",
+      "pos": 148
+    },
+    {
+      "titulo": "Fate/Stay Night Remastered",
+      "nota": 4.4359,
+      "votos": 616,
+      "ano": "2024",
+      "url": "https://backloggd.com/games/fate-slash-stay-night-remastered/",
+      "pos": 149,
+      "grupo": "fate-slash-stay-night-realta-nua"
+    },
+    {
+      "titulo": "Castlevania: Symphony of the Night",
+      "nota": 4.4357,
+      "votos": 17769,
+      "ano": "1997",
+      "url": "https://backloggd.com/games/castlevania-symphony-of-the-night/",
+      "pos": 150,
+      "grupo": "castlevania-symphony-of-the-night--2"
+    },
+    {
+      "titulo": "Donkey Kong Bananza",
+      "nota": 4.4357,
+      "votos": 8306,
+      "ano": "2025",
+      "url": "https://backloggd.com/games/donkey-kong-bananza/",
+      "pos": 151
+    },
+    {
+      "titulo": "The Legend of Zelda: Breath of the Wild",
+      "nota": 4.4355,
+      "votos": 83511,
+      "ano": "2017",
+      "url": "https://backloggd.com/games/the-legend-of-zelda-breath-of-the-wild/",
+      "pos": 152,
+      "grupo": "the-legend-of-zelda-breath-of-the-wild-nintendo-switch-2-edition"
+    },
+    {
+      "titulo": "Planescape: Torment - Enhanced Edition",
+      "nota": 4.4349,
+      "votos": 845,
+      "ano": "2017",
+      "url": "https://backloggd.com/games/planescape-torment-enhanced-edition/",
+      "pos": 153,
+      "grupo": "planescape-torment"
+    },
+    {
+      "titulo": "StarCraft: Brood War",
+      "nota": 4.4344,
+      "votos": 1616,
+      "ano": "1998",
+      "url": "https://backloggd.com/games/starcraft-brood-war/",
+      "pos": 154
+    },
+    {
+      "titulo": "Terraria: Calamity Mod",
+      "nota": 4.4331,
+      "votos": 2715,
+      "ano": "2016",
+      "url": "https://backloggd.com/games/terraria-calamity-mod/",
+      "pos": 155
+    },
+    {
+      "titulo": "Ghost Trick: Phantom Detective",
+      "nota": 4.4297,
+      "votos": 3209,
+      "ano": "2023",
+      "url": "https://backloggd.com/games/ghost-trick-phantom-detective--1/",
+      "pos": 156,
+      "grupo": "ghost-trick-phantom-detective"
+    },
+    {
+      "titulo": "Resident Evil 4: Wii Edition",
+      "nota": 4.4296,
+      "votos": 1810,
+      "ano": "2007",
+      "url": "https://backloggd.com/games/resident-evil-4-wii-edition/",
+      "pos": 157,
+      "grupo": "resident-evil-4-ultimate-hd-edition"
+    },
+    {
+      "titulo": "Dark Souls III: The Ringed City",
+      "nota": 4.4295,
+      "votos": 9991,
+      "ano": "2017",
+      "url": "https://backloggd.com/games/dark-souls-iii-the-ringed-city/",
+      "pos": 158
+    },
+    {
+      "titulo": "Paper Mario: The Thousand-Year Door",
+      "nota": 4.4274,
+      "votos": 10572,
+      "ano": "2004",
+      "url": "https://backloggd.com/games/paper-mario-the-thousand-year-door/",
+      "pos": 159
+    },
+    {
+      "titulo": "Batman: Arkham Collection",
+      "nota": 4.4273,
+      "votos": 220,
+      "ano": "2018",
+      "url": "https://backloggd.com/games/batman-arkham-collection/",
+      "pos": 160
+    },
+    {
+      "titulo": "Yakuza 0",
+      "nota": 4.4265,
+      "votos": 35833,
+      "ano": "2015",
+      "url": "https://backloggd.com/games/yakuza-0/",
+      "pos": 161,
+      "grupo": "yakuza-0-digital-deluxe-edition"
+    },
+    {
+      "titulo": "The Legend of Heroes: Trails in the Sky SC",
+      "nota": 4.4257,
+      "votos": 4728,
+      "ano": "2006",
+      "url": "https://backloggd.com/games/the-legend-of-heroes-trails-in-the-sky-sc/",
+      "pos": 162
+    },
+    {
+      "titulo": "Anthology of the Killer",
+      "nota": 4.4255,
+      "votos": 577,
+      "ano": "2024",
+      "url": "https://backloggd.com/games/anthology-of-the-killer/",
+      "pos": 163
+    },
+    {
+      "titulo": "Devil May Cry 3: Dante's Awakening - Special Edition",
+      "nota": 4.4237,
+      "votos": 1095,
+      "ano": "2020",
+      "url": "https://backloggd.com/games/devil-may-cry-3-dantes-awakening-special-edition--1/",
+      "pos": 164,
+      "grupo": "devil-may-cry-3-dantes-awakening-special-edition"
+    },
+    {
+      "titulo": "Hollow Knight: Godmaster",
+      "nota": 4.4229,
+      "votos": 1089,
+      "ano": "2018",
+      "url": "https://backloggd.com/games/hollow-knight-godmaster/",
+      "pos": 165
+    },
+    {
+      "titulo": "The House in Fata Morgana",
+      "nota": 4.4214,
+      "votos": 3682,
+      "ano": "2012",
+      "url": "https://backloggd.com/games/the-house-in-fata-morgana/",
+      "pos": 166,
+      "grupo": "the-house-in-fata-morgana-dreams-of-the-revenants-edition"
+    },
+    {
+      "titulo": "Library of Ruina",
+      "nota": 4.4209,
+      "votos": 2143,
+      "ano": "2021",
+      "url": "https://backloggd.com/games/library-of-ruina/",
+      "pos": 167
+    },
+    {
+      "titulo": "The Last of Us Remastered",
+      "nota": 4.418,
+      "votos": 26932,
+      "ano": "2014",
+      "url": "https://backloggd.com/games/the-last-of-us-remastered/",
+      "pos": 168,
+      "grupo": "the-last-of-us-part-i"
+    },
+    {
+      "titulo": "Devil May Cry 5: Special Edition",
+      "nota": 4.4177,
+      "votos": 3303,
+      "ano": "2020",
+      "url": "https://backloggd.com/games/devil-may-cry-5-special-edition/",
+      "pos": 169,
+      "grupo": "devil-may-cry-5-special-edition"
+    },
+    {
+      "titulo": "Devil May Cry 3: Dante's Awakening - Special Edition",
+      "nota": 4.4174,
+      "votos": 4633,
+      "ano": "2012",
+      "url": "https://backloggd.com/games/devil-may-cry-3-dantes-awakening-special-edition--2/",
+      "pos": 170,
+      "grupo": "devil-may-cry-3-dantes-awakening-special-edition"
+    },
+    {
+      "titulo": "HellSinker",
+      "nota": 4.4174,
+      "votos": 224,
+      "ano": "2007",
+      "url": "https://backloggd.com/games/hellsinker/",
+      "pos": 171
+    },
+    {
+      "titulo": "Final Fantasy VI",
+      "nota": 4.4171,
+      "votos": 217,
+      "ano": "1999",
+      "url": "https://backloggd.com/games/final-fantasy-vi--4/",
+      "pos": 172,
+      "grupo": "final-fantasy-vi--2"
+    },
+    {
+      "titulo": "Mass Effect 2",
+      "nota": 4.4169,
+      "votos": 19443,
+      "ano": "2010",
+      "url": "https://backloggd.com/games/mass-effect-2/",
+      "pos": 173,
+      "grupo": "mass-effect-2--1"
+    },
+    {
+      "titulo": "Tsukihime: A Piece of Blue Glass Moon",
+      "nota": 4.4168,
+      "votos": 1190,
+      "ano": "2021",
+      "url": "https://backloggd.com/games/tsukihime-a-piece-of-blue-glass-moon/",
+      "pos": 174
+    },
+    {
+      "titulo": "Elden Ring: Shadow of the Erdtree",
+      "nota": 4.4146,
+      "votos": 24777,
+      "ano": "2024",
+      "url": "https://backloggd.com/games/elden-ring-shadow-of-the-erdtree/",
+      "pos": 175
+    },
+    {
+      "titulo": "Final Fantasy VI",
+      "nota": 4.413,
+      "votos": 2955,
+      "ano": "2022",
+      "url": "https://backloggd.com/games/final-fantasy-vi--2/",
+      "pos": 176,
+      "grupo": "final-fantasy-vi--2"
+    },
+    {
+      "titulo": "The Walking Dead: The Telltale Definitive Series",
+      "nota": 4.4125,
+      "votos": 3047,
+      "ano": "2019",
+      "url": "https://backloggd.com/games/the-walking-dead-the-telltale-definitive-series/",
+      "pos": 177
+    },
+    {
+      "titulo": "Resident Evil 4",
+      "nota": 4.4122,
+      "votos": 23980,
+      "ano": "2005",
+      "url": "https://backloggd.com/games/resident-evil-4/",
+      "pos": 178,
+      "grupo": "resident-evil-4-ultimate-hd-edition"
+    },
+    {
+      "titulo": "Resident Evil 2: Dual Shock Ver.",
+      "nota": 4.4121,
+      "votos": 381,
+      "ano": "1998",
+      "url": "https://backloggd.com/games/resident-evil-2-dual-shock-ver/",
+      "pos": 179,
+      "grupo": "resident-evil-2-dual-shock-ver"
+    },
+    {
+      "titulo": "Lies of P: Overture",
+      "nota": 4.4113,
+      "votos": 2649,
+      "ano": "2025",
+      "url": "https://backloggd.com/games/lies-of-p-overture/",
+      "pos": 180
+    },
+    {
+      "titulo": "Hitman World of Assassination",
+      "nota": 4.4113,
+      "votos": 4091,
+      "ano": "2023",
+      "url": "https://backloggd.com/games/hitman-world-of-assassination/",
+      "pos": 181
+    },
+    {
+      "titulo": "Scarlet Hollow",
+      "nota": 4.4095,
+      "votos": 326,
+      "ano": "2021",
+      "url": "https://backloggd.com/games/scarlet-hollow/",
+      "pos": 182
+    },
+    {
+      "titulo": "The Legend of Zelda: Ocarina of Time",
+      "nota": 4.4094,
+      "votos": 35471,
+      "ano": "1998",
+      "url": "https://backloggd.com/games/the-legend-of-zelda-ocarina-of-time/",
+      "pos": 183
+    },
+    {
+      "titulo": "Deus Ex",
+      "nota": 4.4093,
+      "votos": 6414,
+      "ano": "2000",
+      "url": "https://backloggd.com/games/deus-ex/",
+      "pos": 184,
+      "grupo": "deus-ex"
+    },
+    {
+      "titulo": "Need for Speed: Most Wanted - Black Edition",
+      "nota": 4.4091,
+      "votos": 264,
+      "ano": "2005",
+      "url": "https://backloggd.com/games/need-for-speed-most-wanted-black-edition/",
+      "pos": 185
+    },
+    {
+      "titulo": "Devil May Cry 5 + Vergil",
+      "nota": 4.4081,
+      "votos": 370,
+      "ano": "2021",
+      "url": "https://backloggd.com/games/devil-may-cry-5-plus-vergil/",
+      "pos": 186,
+      "grupo": "devil-may-cry-5-special-edition"
+    },
+    {
+      "titulo": "Final Fantasy X International",
+      "nota": 4.4078,
+      "votos": 179,
+      "ano": "2002",
+      "url": "https://backloggd.com/games/final-fantasy-x-international/",
+      "pos": 187,
+      "grupo": "final-fantasy-x-international"
+    },
+    {
+      "titulo": "Dark Souls: Artorias of the Abyss",
+      "nota": 4.4078,
+      "votos": 4399,
+      "ano": "2012",
+      "url": "https://backloggd.com/games/dark-souls-artorias-of-the-abyss/",
+      "pos": 188
+    },
+    {
+      "titulo": "Resident Evil 4 VR",
+      "nota": 4.4075,
+      "votos": 811,
+      "ano": "2021",
+      "url": "https://backloggd.com/games/resident-evil-4-vr/",
+      "pos": 189,
+      "grupo": "resident-evil-4-ultimate-hd-edition"
+    },
+    {
+      "titulo": "Umineko no Naku Koro ni Chiru: Episode 5 - End of the Golden Witch",
+      "nota": 4.407,
+      "votos": 532,
+      "ano": "2009",
+      "url": "https://backloggd.com/games/umineko-no-naku-koro-ni-chiru-episode-5-end-of-the-golden-witch/",
+      "pos": 190
+    },
+    {
+      "titulo": "Warcraft III: The Frozen Throne",
+      "nota": 4.4065,
+      "votos": 5066,
+      "ano": "2003",
+      "url": "https://backloggd.com/games/warcraft-iii-the-frozen-throne/",
+      "pos": 191
+    },
+    {
+      "titulo": "Return of the Obra Dinn",
+      "nota": 4.4063,
+      "votos": 13157,
+      "ano": "2018",
+      "url": "https://backloggd.com/games/return-of-the-obra-dinn/",
+      "pos": 192
+    },
+    {
+      "titulo": "Devil May Cry 3: Dante's Awakening - Special Edition",
+      "nota": 4.406,
+      "votos": 12159,
+      "ano": "2006",
+      "url": "https://backloggd.com/games/devil-may-cry-3-dantes-awakening-special-edition/",
+      "pos": 193,
+      "grupo": "devil-may-cry-3-dantes-awakening-special-edition"
+    },
+    {
+      "titulo": "Super Mario Galaxy",
+      "nota": 4.4059,
+      "votos": 42787,
+      "ano": "2007",
+      "url": "https://backloggd.com/games/super-mario-galaxy/",
+      "pos": 194,
+      "grupo": "super-mario-galaxy--3"
+    },
+    {
+      "titulo": "The Legend of Zelda Ocarina of Time 3D: First Edition",
+      "nota": 4.4057,
+      "votos": 334,
+      "ano": "2011",
+      "url": "https://backloggd.com/games/the-legend-of-zelda-ocarina-of-time-3d-first-edition/",
+      "pos": 195,
+      "grupo": "the-legend-of-zelda-ocarina-of-time-3d"
+    },
+    {
+      "titulo": "Suikoden II",
+      "nota": 4.4023,
+      "votos": 1792,
+      "ano": "1998",
+      "url": "https://backloggd.com/games/suikoden-ii/",
+      "pos": 196
+    },
+    {
+      "titulo": "Super Mario Galaxy",
+      "nota": 4.4017,
+      "votos": 5689,
+      "ano": "2020",
+      "url": "https://backloggd.com/games/super-mario-galaxy--2/",
+      "pos": 197,
+      "grupo": "super-mario-galaxy--3"
+    },
+    {
+      "titulo": "Call of Duty: Black Ops III - Zombies Chronicles",
+      "nota": 4.4016,
+      "votos": 630,
+      "ano": "2017",
+      "url": "https://backloggd.com/games/call-of-duty-black-ops-iii-zombies-chronicles/",
+      "pos": 198
+    },
+    {
+      "titulo": "Witch on the Holy Night",
+      "nota": 4.4009,
+      "votos": 1498,
+      "ano": "2022",
+      "url": "https://backloggd.com/games/witch-on-the-holy-night/",
+      "pos": 199,
+      "grupo": "witch-on-the-holy-night"
+    },
+    {
+      "titulo": "Mahoutsukai no Yoru",
+      "nota": 4.3994,
+      "votos": 527,
+      "ano": "2012",
+      "url": "https://backloggd.com/games/mahoutsukai-no-yoru/",
+      "pos": 200,
+      "grupo": "witch-on-the-holy-night"
+    },
+    {
+      "titulo": "Final Fantasy III",
+      "nota": 4.3991,
+      "votos": 10087,
+      "ano": "1994",
+      "url": "https://backloggd.com/games/final-fantasy-iii--7/",
+      "pos": 201
+    },
+    {
+      "titulo": "Paper Mario: The Thousand-Year Door",
+      "nota": 4.3989,
+      "votos": 5774,
+      "ano": "2024",
+      "url": "https://backloggd.com/games/paper-mario-the-thousand-year-door--1/",
+      "pos": 202
+    },
+    {
+      "titulo": "Castlevania Dominus Collection",
+      "nota": 4.3982,
+      "votos": 442,
+      "ano": "2024",
+      "url": "https://backloggd.com/games/castlevania-dominus-collection/",
+      "pos": 203
+    },
+    {
+      "titulo": "Project+",
+      "nota": 4.3976,
+      "votos": 591,
+      "ano": "2020",
+      "url": "https://backloggd.com/games/project-plus/",
+      "pos": 204
+    },
+    {
+      "titulo": "Ace Attorney Investigations Collection",
+      "nota": 4.3955,
+      "votos": 775,
+      "ano": "2024",
+      "url": "https://backloggd.com/games/ace-attorney-investigations-collection/",
+      "pos": 205
+    },
+    {
+      "titulo": "Kingdom Hearts HD 2.5 Remix",
+      "nota": 4.3952,
+      "votos": 1474,
+      "ano": "2014",
+      "url": "https://backloggd.com/games/kingdom-hearts-hd-2-dot-5-remix/",
+      "pos": 206
+    },
+    {
+      "titulo": "Resident Evil 4",
+      "nota": 4.3942,
+      "votos": 11771,
+      "ano": "2011",
+      "url": "https://backloggd.com/games/resident-evil-4--3/",
+      "pos": 207,
+      "grupo": "resident-evil-4-ultimate-hd-edition"
+    },
+    {
+      "titulo": "XCOM 2: War of the Chosen",
+      "nota": 4.3942,
+      "votos": 1413,
+      "ano": "2017",
+      "url": "https://backloggd.com/games/xcom-2-war-of-the-chosen/",
+      "pos": 208
+    },
+    {
+      "titulo": "Hitman Trilogy",
+      "nota": 4.3916,
+      "votos": 332,
+      "ano": "2022",
+      "url": "https://backloggd.com/games/hitman-trilogy--1/",
+      "pos": 209
+    },
+    {
+      "titulo": "Dragon Quest V: Tenkuu no Hanayome",
+      "nota": 4.3915,
+      "votos": 281,
+      "ano": "2004",
+      "url": "https://backloggd.com/games/dragon-quest-v-tenkuu-no-hanayome--1/",
+      "pos": 210,
+      "grupo": "dragon-quest-v-tenkuu-no-hanayome--1"
+    },
+    {
+      "titulo": "Cyberpunk 2077: 2.0 Update",
+      "nota": 4.3913,
+      "votos": 869,
+      "ano": "2023",
+      "url": "https://backloggd.com/games/cyberpunk-2077-2-dot-0-update/",
+      "pos": 211,
+      "grupo": "cyberpunk-2077-and-phantom-liberty-bundle"
+    },
+    {
+      "titulo": "Splatoon 2: Octo Expansion",
+      "nota": 4.3908,
+      "votos": 4442,
+      "ano": "2018",
+      "url": "https://backloggd.com/games/splatoon-2-octo-expansion/",
+      "pos": 212
+    },
+    {
+      "titulo": "Phoenix Wright: Ace Attorney Trilogy HD",
+      "nota": 4.3892,
+      "votos": 176,
+      "ano": "2012",
+      "url": "https://backloggd.com/games/phoenix-wright-ace-attorney-trilogy-hd/",
+      "pos": 213,
+      "grupo": "phoenix-wright-ace-attorney-trilogy"
+    },
+    {
+      "titulo": "Trails in the Sky 1st Chapter",
+      "nota": 4.3881,
+      "votos": 876,
+      "ano": "2025",
+      "url": "https://backloggd.com/games/trails-in-the-sky-1st-chapter/",
+      "pos": 214
+    },
+    {
+      "titulo": "The Legend of Heroes: Trails Beyond the Horizon",
+      "nota": 4.388,
+      "votos": 366,
+      "ano": "2024",
+      "url": "https://backloggd.com/games/the-legend-of-heroes-trails-beyond-the-horizon--1/",
+      "pos": 215
+    },
+    {
+      "titulo": "Rhythm Heaven Fever",
+      "nota": 4.386,
+      "votos": 3838,
+      "ano": "2011",
+      "url": "https://backloggd.com/games/rhythm-heaven-fever/",
+      "pos": 216
+    },
+    {
+      "titulo": "Pokémon Mystery Dungeon: Explorers of Sky",
+      "nota": 4.3858,
+      "votos": 6997,
+      "ano": "2009",
+      "url": "https://backloggd.com/games/pokemon-mystery-dungeon-explorers-of-sky/",
+      "pos": 217
+    },
+    {
+      "titulo": "Asura's Wrath: Part IV Nirvana",
+      "nota": 4.3849,
+      "votos": 265,
+      "ano": "2012",
+      "url": "https://backloggd.com/games/asuras-wrath-part-iv-nirvana/",
+      "pos": 218
+    },
+    {
+      "titulo": "Of the Devil",
+      "nota": 4.3846,
+      "votos": 260,
+      "ano": "2025",
+      "url": "https://backloggd.com/games/of-the-devil/",
+      "pos": 219
+    },
+    {
+      "titulo": "Kingdom Hearts II",
+      "nota": 4.3844,
+      "votos": 16912,
+      "ano": "2005",
+      "url": "https://backloggd.com/games/kingdom-hearts-ii/",
+      "pos": 220,
+      "grupo": "kingdom-hearts-ii-final-mix"
+    },
+    {
+      "titulo": "Super Mario Galaxy 2",
+      "nota": 4.384,
+      "votos": 26559,
+      "ano": "2010",
+      "url": "https://backloggd.com/games/super-mario-galaxy-2/",
+      "pos": 221,
+      "grupo": "super-mario-galaxy-2--1"
+    },
+    {
+      "titulo": "Final Fantasy VI Advance",
+      "nota": 4.3834,
+      "votos": 1321,
+      "ano": "2006",
+      "url": "https://backloggd.com/games/final-fantasy-vi-advance/",
+      "pos": 222,
+      "grupo": "final-fantasy-vi--2"
+    },
+    {
+      "titulo": "Xenosaga Episode III: Also sprach Zarathustra",
+      "nota": 4.383,
+      "votos": 1444,
+      "ano": "2006",
+      "url": "https://backloggd.com/games/xenosaga-episode-iii-also-sprach-zarathustra/",
+      "pos": 223
+    },
+    {
+      "titulo": "Silent Hill 2",
+      "nota": 4.3809,
+      "votos": 17514,
+      "ano": "2024",
+      "url": "https://backloggd.com/games/silent-hill-2--1/",
+      "pos": 224
+    },
+    {
+      "titulo": "Fate/Stay Night: Réalta Nua",
+      "nota": 4.3796,
+      "votos": 627,
+      "ano": "2007",
+      "url": "https://backloggd.com/games/fate-slash-stay-night-realta-nua/",
+      "pos": 225,
+      "grupo": "fate-slash-stay-night-realta-nua"
+    },
+    {
+      "titulo": "The Legend of Zelda: Ocarina of Time + The Legend of Zelda: Ocarina of Time - Master Quest: Two-game Bonus Disc!",
+      "nota": 4.3795,
+      "votos": 220,
+      "ano": "2002",
+      "url": "https://backloggd.com/games/the-legend-of-zelda-ocarina-of-time-plus-the-legend-of-zelda-ocarina-of-time-master-quest-two-game-bonus-disc/",
+      "pos": 226
+    },
+    {
+      "titulo": "Monster Hunter: World - Iceborne",
+      "nota": 4.3781,
+      "votos": 7668,
+      "ano": "2019",
+      "url": "https://backloggd.com/games/monster-hunter-world-iceborne/",
+      "pos": 227
+    },
+    {
+      "titulo": "Fear & Hunger 2: Termina",
+      "nota": 4.3768,
+      "votos": 2910,
+      "ano": "2022",
+      "url": "https://backloggd.com/games/fear-and-hunger-2-termina/",
+      "pos": 228
+    },
+    {
+      "titulo": "Full Metal Daemon Muramasa",
+      "nota": 4.3766,
+      "votos": 1236,
+      "ano": "2021",
+      "url": "https://backloggd.com/games/full-metal-daemon-muramasa/",
+      "pos": 229
+    },
+    {
+      "titulo": "Persona 4 Golden",
+      "nota": 4.3763,
+      "votos": 14958,
+      "ano": "2020",
+      "url": "https://backloggd.com/games/persona-4-golden--1/",
+      "pos": 230,
+      "grupo": "persona-4-golden--1"
+    },
+    {
+      "titulo": "Minecraft: Java & Bedrock Edition",
+      "nota": 4.3742,
+      "votos": 608,
+      "ano": "2022",
+      "url": "https://backloggd.com/games/minecraft-java-and-bedrock-edition/",
+      "pos": 231
+    },
+    {
+      "titulo": "We Love Katamari",
+      "nota": 4.3712,
+      "votos": 2648,
+      "ano": "2005",
+      "url": "https://backloggd.com/games/we-love-katamari/",
+      "pos": 232
+    },
+    {
+      "titulo": "The 25th Ward: The Silver Case",
+      "nota": 4.3701,
+      "votos": 1401,
+      "ano": "2018",
+      "url": "https://backloggd.com/games/the-25th-ward-the-silver-case/",
+      "pos": 233
+    },
+    {
+      "titulo": "Until Then",
+      "nota": 4.3679,
+      "votos": 2066,
+      "ano": "2024",
+      "url": "https://backloggd.com/games/until-then/",
+      "pos": 234
+    },
+    {
+      "titulo": "Deus Ex: Game of the Year Edition",
+      "nota": 4.3678,
+      "votos": 768,
+      "ano": "2001",
+      "url": "https://backloggd.com/games/deus-ex-game-of-the-year-edition/",
+      "pos": 235,
+      "grupo": "deus-ex"
+    },
+    {
+      "titulo": "Umineko When They Cry: Question Arcs",
+      "nota": 4.3677,
+      "votos": 446,
+      "ano": "2016",
+      "url": "https://backloggd.com/games/umineko-when-they-cry-question-arcs/",
+      "pos": 236
+    },
+    {
+      "titulo": "Persona 3 Reload",
+      "nota": 4.3674,
+      "votos": 27086,
+      "ano": "2024",
+      "url": "https://backloggd.com/games/persona-3-reload/",
+      "pos": 237
+    },
+    {
+      "titulo": "Mega Man Star Force 3: Black Ace",
+      "nota": 4.3671,
+      "votos": 459,
+      "ano": "2008",
+      "url": "https://backloggd.com/games/mega-man-star-force-3-black-ace/",
+      "pos": 238
+    },
+    {
+      "titulo": "Kichikuou Rance",
+      "nota": 4.366,
+      "votos": 347,
+      "ano": "1996",
+      "url": "https://backloggd.com/games/kichikuou-rance/",
+      "pos": 239
+    },
+    {
+      "titulo": "The Legend of Zelda: Ocarina of Time 3D",
+      "nota": 4.3648,
+      "votos": 19082,
+      "ano": "2011",
+      "url": "https://backloggd.com/games/the-legend-of-zelda-ocarina-of-time-3d/",
+      "pos": 240,
+      "grupo": "the-legend-of-zelda-ocarina-of-time-3d"
+    },
+    {
+      "titulo": "Lisa: The Painful - Definitive Edition",
+      "nota": 4.3644,
+      "votos": 649,
+      "ano": "2023",
+      "url": "https://backloggd.com/games/lisa-the-painful-definitive-edition/",
+      "pos": 241,
+      "grupo": "lisa-the-painful"
+    },
+    {
+      "titulo": "Planescape: Torment",
+      "nota": 4.364,
+      "votos": 1941,
+      "ano": "1999",
+      "url": "https://backloggd.com/games/planescape-torment/",
+      "pos": 242,
+      "grupo": "planescape-torment"
+    },
+    {
+      "titulo": "OneShot: World Machine Edition",
+      "nota": 4.3638,
+      "votos": 503,
+      "ano": "2022",
+      "url": "https://backloggd.com/games/oneshot-world-machine-edition/",
+      "pos": 243
+    },
+    {
+      "titulo": "Call of Duty: Black Ops III Zombies Chronicles",
+      "nota": 4.3637,
+      "votos": 477,
+      "ano": "2015",
+      "url": "https://backloggd.com/games/call-of-duty-black-ops-iii-zombies-chronicles--1/",
+      "pos": 244
+    },
+    {
+      "titulo": "World of Warcraft: Wrath of the Lich King",
+      "nota": 4.3621,
+      "votos": 2691,
+      "ano": "2008",
+      "url": "https://backloggd.com/games/world-of-warcraft-wrath-of-the-lich-king/",
+      "pos": 245
+    },
+    {
+      "titulo": "The Legend of Zelda: Collector's Edition",
+      "nota": 4.3611,
+      "votos": 871,
+      "ano": "2003",
+      "url": "https://backloggd.com/games/the-legend-of-zelda-collectors-edition/",
+      "pos": 246
+    },
+    {
+      "titulo": "Flower, Sun, and Rain",
+      "nota": 4.3609,
+      "votos": 931,
+      "ano": "2001",
+      "url": "https://backloggd.com/games/flower-sun-and-rain/",
+      "pos": 247
+    },
+    {
+      "titulo": "Thief II: The Metal Age",
+      "nota": 4.3601,
+      "votos": 1444,
+      "ano": "2000",
+      "url": "https://backloggd.com/games/thief-ii-the-metal-age/",
+      "pos": 248
+    },
+    {
+      "titulo": "Ultrakill",
+      "nota": 4.3597,
+      "votos": 13971,
+      "ano": "2020",
+      "url": "https://backloggd.com/games/ultrakill/",
+      "pos": 249
+    },
+    {
+      "titulo": "Kingdom Hearts HD 1.5 + 2.5 Remix",
+      "nota": 4.359,
+      "votos": 2862,
+      "ano": "2017",
+      "url": "https://backloggd.com/games/kingdom-hearts-hd-1-dot-5-plus-2-dot-5-remix/",
+      "pos": 250
+    },
+    {
+      "titulo": "Xenoblade Chronicles 3",
+      "nota": 4.3582,
+      "votos": 10297,
+      "ano": "2022",
+      "url": "https://backloggd.com/games/xenoblade-chronicles-3/",
+      "pos": 251
+    },
+    {
+      "titulo": "Final Fantasy IX",
+      "nota": 4.3578,
+      "votos": 11731,
+      "ano": "2000",
+      "url": "https://backloggd.com/games/final-fantasy-ix/",
+      "pos": 252,
+      "grupo": "final-fantasy-ix--3"
+    },
+    {
+      "titulo": "Phoenix Wright: Ace Attorney Trilogy",
+      "nota": 4.3577,
+      "votos": 8979,
+      "ano": "2014",
+      "url": "https://backloggd.com/games/phoenix-wright-ace-attorney-trilogy/",
+      "pos": 253,
+      "grupo": "phoenix-wright-ace-attorney-trilogy"
+    },
+    {
+      "titulo": "Hades II",
+      "nota": 4.3564,
+      "votos": 8768,
+      "ano": "2025",
+      "url": "https://backloggd.com/games/hades-ii/",
+      "pos": 254
+    },
+    {
+      "titulo": "Panzer Dragoon Saga",
+      "nota": 4.3535,
+      "votos": 604,
+      "ano": "1998",
+      "url": "https://backloggd.com/games/panzer-dragoon-saga/",
+      "pos": 255
+    },
+    {
+      "titulo": "Half-Life 2",
+      "nota": 4.3515,
+      "votos": 35611,
+      "ano": "2004",
+      "url": "https://backloggd.com/games/half-life-2/",
+      "pos": 256
+    },
+    {
+      "titulo": "The Witcher 3: Wild Hunt",
+      "nota": 4.3501,
+      "votos": 49849,
+      "ano": "2015",
+      "url": "https://backloggd.com/games/the-witcher-3-wild-hunt/",
+      "pos": 257,
+      "grupo": "the-witcher-3-wild-hunt-complete-edition--1"
+    },
+    {
+      "titulo": "The Last of Us",
+      "nota": 4.3489,
+      "votos": 44993,
+      "ano": "2013",
+      "url": "https://backloggd.com/games/the-last-of-us/",
+      "pos": 258,
+      "grupo": "the-last-of-us-part-i"
+    },
+    {
+      "titulo": "Fate/Stay Night: Réalta Nua - Heaven's Feel",
+      "nota": 4.3457,
+      "votos": 567,
+      "ano": "2012",
+      "url": "https://backloggd.com/games/fate-slash-stay-night-realta-nua-heavens-feel/",
+      "pos": 259
+    },
+    {
+      "titulo": "Lost Judgment",
+      "nota": 4.3452,
+      "votos": 6510,
+      "ano": "2021",
+      "url": "https://backloggd.com/games/lost-judgment/",
+      "pos": 260
+    },
+    {
+      "titulo": "Midnight Club 3: DUB Edition Remix",
+      "nota": 4.345,
+      "votos": 1068,
+      "ano": "2006",
+      "url": "https://backloggd.com/games/midnight-club-3-dub-edition-remix/",
+      "pos": 261
+    },
+    {
+      "titulo": "Dark Souls",
+      "nota": 4.3446,
+      "votos": 28814,
+      "ano": "2011",
+      "url": "https://backloggd.com/games/dark-souls/",
+      "pos": 262,
+      "grupo": "dark-souls-prepare-to-die-edition"
+    },
+    {
+      "titulo": "Street Fighter III: 3rd Strike",
+      "nota": 4.3437,
+      "votos": 339,
+      "ano": "2004",
+      "url": "https://backloggd.com/games/street-fighter-iii-3rd-strike--2/",
+      "pos": 263
+    },
+    {
+      "titulo": "Animal Crossing: New Leaf - Welcome amiibo!",
+      "nota": 4.3434,
+      "votos": 396,
+      "ano": "2016",
+      "url": "https://backloggd.com/games/animal-crossing-new-leaf-welcome-amiibo/",
+      "pos": 264
+    },
+    {
+      "titulo": "Uncharted: Legacy of Thieves Collection",
+      "nota": 4.3422,
+      "votos": 2589,
+      "ano": "2022",
+      "url": "https://backloggd.com/games/uncharted-legacy-of-thieves-collection/",
+      "pos": 265
+    },
+    {
+      "titulo": "Shadow Generations",
+      "nota": 4.3418,
+      "votos": 2409,
+      "ano": "2024",
+      "url": "https://backloggd.com/games/shadow-generations--2/",
+      "pos": 266
+    },
+    {
+      "titulo": "Final Fantasy VII Rebirth",
+      "nota": 4.3416,
+      "votos": 14460,
+      "ano": "2024",
+      "url": "https://backloggd.com/games/final-fantasy-vii-rebirth/",
+      "pos": 267
+    },
+    {
+      "titulo": "The Legend of Zelda: The Wind Waker HD",
+      "nota": 4.3412,
+      "votos": 12289,
+      "ano": "2013",
+      "url": "https://backloggd.com/games/the-legend-of-zelda-the-wind-waker-hd/",
+      "pos": 268,
+      "grupo": "the-legend-of-zelda-the-wind-waker"
+    },
+    {
+      "titulo": "The Legend of Zelda: Tears of the Kingdom",
+      "nota": 4.3411,
+      "votos": 43524,
+      "ano": "2023",
+      "url": "https://backloggd.com/games/the-legend-of-zelda-tears-of-the-kingdom/",
+      "pos": 269,
+      "grupo": "the-legend-of-zelda-tears-of-the-kingdom-nintendo-switch-2-edition"
+    },
+    {
+      "titulo": "Heroes of Might and Magic III: The Restoration of Erathia",
+      "nota": 4.3404,
+      "votos": 498,
+      "ano": "1999",
+      "url": "https://backloggd.com/games/heroes-of-might-and-magic-iii-the-restoration-of-erathia/",
+      "pos": 270,
+      "grupo": "heroes-of-might-and-magic-iii-complete"
+    },
+    {
+      "titulo": "1000xResist",
+      "nota": 4.3402,
+      "votos": 3981,
+      "ano": "2024",
+      "url": "https://backloggd.com/games/1000xresist/",
+      "pos": 271
+    },
+    {
+      "titulo": "Resident Evil",
+      "nota": 4.3395,
+      "votos": 7634,
+      "ano": "2002",
+      "url": "https://backloggd.com/games/resident-evil--1/",
+      "pos": 272
+    },
+    {
+      "titulo": "Castlevania Requiem: Symphony of the Night & Rondo of Blood",
+      "nota": 4.3392,
+      "votos": 709,
+      "ano": "2018",
+      "url": "https://backloggd.com/games/castlevania-requiem-symphony-of-the-night-and-rondo-of-blood/",
+      "pos": 273
+    },
+    {
+      "titulo": "Pokémon White Version 2",
+      "nota": 4.3386,
+      "votos": 10286,
+      "ano": "2012",
+      "url": "https://backloggd.com/games/pokemon-white-version-2/",
+      "pos": 274,
+      "grupo": "pokemon-black-version-2"
+    },
+    {
+      "titulo": "Red Dead Redemption: Game of the Year Edition",
+      "nota": 4.3373,
+      "votos": 501,
+      "ano": "2011",
+      "url": "https://backloggd.com/games/red-dead-redemption-game-of-the-year-edition/",
+      "pos": 275
+    },
+    {
+      "titulo": "Fallout: New Vegas",
+      "nota": 4.3367,
+      "votos": 38243,
+      "ano": "2010",
+      "url": "https://backloggd.com/games/fallout-new-vegas/",
+      "pos": 276,
+      "grupo": "fallout-new-vegas-ultimate-edition"
+    },
+    {
+      "titulo": "Final Fantasy Tactics",
+      "nota": 4.335,
+      "votos": 3388,
+      "ano": "1997",
+      "url": "https://backloggd.com/games/final-fantasy-tactics/",
+      "pos": 277,
+      "grupo": "final-fantasy-tactics"
+    },
+    {
+      "titulo": "The Legend of Heroes: Trails through Daybreak",
+      "nota": 4.3349,
+      "votos": 1862,
+      "ano": "2021",
+      "url": "https://backloggd.com/games/the-legend-of-heroes-trails-through-daybreak/",
+      "pos": 278
+    },
+    {
+      "titulo": "Final Fantasy Tactics: The Ivalice Chronicles",
+      "nota": 4.3333,
+      "votos": 489,
+      "ano": "2025",
+      "url": "https://backloggd.com/games/final-fantasy-tactics-the-ivalice-chronicles/",
+      "pos": 279,
+      "grupo": "final-fantasy-tactics"
+    },
+    {
+      "titulo": "Final Fantasy Tactics: The War of the Lions",
+      "nota": 4.3332,
+      "votos": 1835,
+      "ano": "2007",
+      "url": "https://backloggd.com/games/final-fantasy-tactics-the-war-of-the-lions/",
+      "pos": 280,
+      "grupo": "final-fantasy-tactics"
+    },
+    {
+      "titulo": "Hotline Miami Collection",
+      "nota": 4.3325,
+      "votos": 409,
+      "ano": "2017",
+      "url": "https://backloggd.com/games/hotline-miami-collection/",
+      "pos": 281
+    },
+    {
+      "titulo": "The House in Fata Morgana: A Requiem for Innocence",
+      "nota": 4.3324,
+      "votos": 1369,
+      "ano": "2015",
+      "url": "https://backloggd.com/games/the-house-in-fata-morgana-a-requiem-for-innocence/",
+      "pos": 282
+    },
+    {
+      "titulo": "Uncharted 4: A Thief's End - Remastered",
+      "nota": 4.332,
+      "votos": 3741,
+      "ano": "2022",
+      "url": "https://backloggd.com/games/uncharted-4-a-thiefs-end-remastered/",
+      "pos": 283
+    },
+    {
+      "titulo": "Final Fantasy XIV: Revenge of the Horde",
+      "nota": 4.3315,
+      "votos": 184,
+      "ano": "2016",
+      "url": "https://backloggd.com/games/final-fantasy-xiv-revenge-of-the-horde/",
+      "pos": 284
+    },
+    {
+      "titulo": "Super Metroid",
+      "nota": 4.3299,
+      "votos": 19022,
+      "ano": "1994",
+      "url": "https://backloggd.com/games/super-metroid/",
+      "pos": 285
+    },
+    {
+      "titulo": "Moero! Nekketsu Rhythm Damashii Osu! Tatakae! Ouendan 2",
+      "nota": 4.3291,
+      "votos": 474,
+      "ano": "2007",
+      "url": "https://backloggd.com/games/moero-nekketsu-rhythm-damashii-osu-tatakae-ouendan-2/",
+      "pos": 286
+    },
+    {
+      "titulo": "13 Sentinels: Aegis Rim",
+      "nota": 4.3285,
+      "votos": 7419,
+      "ano": "2019",
+      "url": "https://backloggd.com/games/13-sentinels-aegis-rim/",
+      "pos": 287
+    },
+    {
+      "titulo": "Minecraft: Java Edition",
+      "nota": 4.3283,
+      "votos": 78539,
+      "ano": "2011",
+      "url": "https://backloggd.com/games/minecraft-java-edition/",
+      "pos": 288
+    },
+    {
+      "titulo": "Moon: Remix RPG Adventure",
+      "nota": 4.328,
+      "votos": 965,
+      "ano": "1997",
+      "url": "https://backloggd.com/games/moon-remix-rpg-adventure/",
+      "pos": 289
+    },
+    {
+      "titulo": "Sonic X Shadow Generations",
+      "nota": 4.3263,
+      "votos": 6147,
+      "ano": "2024",
+      "url": "https://backloggd.com/games/sonic-x-shadow-generations/",
+      "pos": 290
+    },
+    {
+      "titulo": "Dragon Age: Origins - Ultimate Edition",
+      "nota": 4.3256,
+      "votos": 1637,
+      "ano": "2010",
+      "url": "https://backloggd.com/games/dragon-age-origins-ultimate-edition/",
+      "pos": 291
+    },
+    {
+      "titulo": "Sonic the Hedgehog 3 & Knuckles",
+      "nota": 4.324,
+      "votos": 895,
+      "ano": "2022",
+      "url": "https://backloggd.com/games/sonic-the-hedgehog-3-and-knuckles--1/",
+      "pos": 292
+    },
+    {
+      "titulo": "Umineko no Naku Koro ni Chiru: Episode 6 - Dawn of the Golden Witch",
+      "nota": 4.3238,
+      "votos": 491,
+      "ano": "2009",
+      "url": "https://backloggd.com/games/umineko-no-naku-koro-ni-chiru-episode-6-dawn-of-the-golden-witch/",
+      "pos": 293
+    },
+    {
+      "titulo": "Undertale",
+      "nota": 4.3237,
+      "votos": 72315,
+      "ano": "2015",
+      "url": "https://backloggd.com/games/undertale/",
+      "pos": 294
+    },
+    {
+      "titulo": "Mega Man Zero 3",
+      "nota": 4.3236,
+      "votos": 3109,
+      "ano": "2004",
+      "url": "https://backloggd.com/games/mega-man-zero-3/",
+      "pos": 295
+    },
+    {
+      "titulo": "Dark Souls III",
+      "nota": 4.3223,
+      "votos": 58253,
+      "ano": "2016",
+      "url": "https://backloggd.com/games/dark-souls-iii/",
+      "pos": 296,
+      "grupo": "dark-souls-iii-the-fire-fades-edition"
+    },
+    {
+      "titulo": "Deltarune: Chapter 2",
+      "nota": 4.3222,
+      "votos": 13572,
+      "ano": "2021",
+      "url": "https://backloggd.com/games/deltarune-chapter-2/",
+      "pos": 297
+    },
+    {
+      "titulo": "Ace Combat Zero: The Belkan War",
+      "nota": 4.3213,
+      "votos": 1206,
+      "ano": "2006",
+      "url": "https://backloggd.com/games/ace-combat-zero-the-belkan-war/",
+      "pos": 298
+    },
+    {
+      "titulo": "Final Fantasy IX",
+      "nota": 4.3211,
+      "votos": 2342,
+      "ano": "2016",
+      "url": "https://backloggd.com/games/final-fantasy-ix--1/",
+      "pos": 299,
+      "grupo": "final-fantasy-ix--3"
+    },
+    {
+      "titulo": "Street Fighter III: 3rd Strike",
+      "nota": 4.3203,
+      "votos": 537,
+      "ano": "2000",
+      "url": "https://backloggd.com/games/street-fighter-iii-3rd-strike--1/",
+      "pos": 300,
+      "grupo": "street-fighter-iii-3rd-strike"
+    },
+    {
+      "titulo": "The Legend of Heroes: Trails into Reverie",
+      "nota": 4.3187,
+      "votos": 2220,
+      "ano": "2020",
+      "url": "https://backloggd.com/games/the-legend-of-heroes-trails-into-reverie/",
+      "pos": 301
+    },
+    {
+      "titulo": "Castlevania: Aria of Sorrow",
+      "nota": 4.3183,
+      "votos": 556,
+      "ano": "2021",
+      "url": "https://backloggd.com/games/castlevania-aria-of-sorrow--1/",
+      "pos": 302,
+      "grupo": "castlevania-aria-of-sorrow"
+    },
+    {
+      "titulo": "The Legend of Zelda: Twilight Princess",
+      "nota": 4.3182,
+      "votos": 374,
+      "ano": "2017",
+      "url": "https://backloggd.com/games/the-legend-of-zelda-twilight-princess--2/",
+      "pos": 303
+    },
+    {
+      "titulo": "Professor Layton and the Unwound Future",
+      "nota": 4.3175,
+      "votos": 4340,
+      "ano": "2008",
+      "url": "https://backloggd.com/games/professor-layton-and-the-unwound-future/",
+      "pos": 304
+    },
+    {
+      "titulo": "Steins;Gate",
+      "nota": 4.3175,
+      "votos": 4742,
+      "ano": "2009",
+      "url": "https://backloggd.com/games/steins-gate/",
+      "pos": 305
+    },
+    {
+      "titulo": "Super Mario 64 Port",
+      "nota": 4.317,
+      "votos": 265,
+      "ano": "2020",
+      "url": "https://backloggd.com/games/super-mario-64-port/",
+      "pos": 306
+    },
+    {
+      "titulo": "The Elder Scrolls IV: Shivering Isles",
+      "nota": 4.3154,
+      "votos": 1170,
+      "ano": "2007",
+      "url": "https://backloggd.com/games/the-elder-scrolls-iv-shivering-isles/",
+      "pos": 307
+    },
+    {
+      "titulo": "Killer7",
+      "nota": 4.315,
+      "votos": 5177,
+      "ano": "2005",
+      "url": "https://backloggd.com/games/killer7/",
+      "pos": 308
+    },
+    {
+      "titulo": "Pokémon Black Version 2",
+      "nota": 4.3146,
+      "votos": 15679,
+      "ano": "2012",
+      "url": "https://backloggd.com/games/pokemon-black-version-2/",
+      "pos": 309,
+      "grupo": "pokemon-black-version-2"
+    },
+    {
+      "titulo": "Umineko no Naku Koro ni: Episode 4 - Alliance of the Golden Witch",
+      "nota": 4.3146,
+      "votos": 604,
+      "ano": "2008",
+      "url": "https://backloggd.com/games/umineko-no-naku-koro-ni-episode-4-alliance-of-the-golden-witch/",
+      "pos": 310
+    },
+    {
+      "titulo": "Final Fantasy VII",
+      "nota": 4.3145,
+      "votos": 5743,
+      "ano": "2012",
+      "url": "https://backloggd.com/games/final-fantasy-vii--6/",
+      "pos": 311,
+      "grupo": "final-fantasy-vii"
+    },
+    {
+      "titulo": "The World Ends with You: Solo Remix",
+      "nota": 4.3139,
+      "votos": 223,
+      "ano": "2012",
+      "url": "https://backloggd.com/games/the-world-ends-with-you-solo-remix/",
+      "pos": 312
+    },
+    {
+      "titulo": "The Legend of Zelda: Twilight Princess HD",
+      "nota": 4.3134,
+      "votos": 4930,
+      "ano": "2016",
+      "url": "https://backloggd.com/games/the-legend-of-zelda-twilight-princess-hd/",
+      "pos": 313
+    },
+    {
+      "titulo": "Batman: Arkham City - Game of the Year Edition",
+      "nota": 4.3129,
+      "votos": 4665,
+      "ano": "2012",
+      "url": "https://backloggd.com/games/batman-arkham-city-game-of-the-year-edition/",
+      "pos": 314,
+      "grupo": "batman-arkham-city-game-of-the-year-edition"
+    },
+    {
+      "titulo": "Pathologic 2",
+      "nota": 4.3122,
+      "votos": 2892,
+      "ano": "2019",
+      "url": "https://backloggd.com/games/pathologic-2/",
+      "pos": 315
+    },
+    {
+      "titulo": "Shovel Knight: Specter of Torment",
+      "nota": 4.3121,
+      "votos": 3029,
+      "ano": "2017",
+      "url": "https://backloggd.com/games/shovel-knight-specter-of-torment/",
+      "pos": 316
+    },
+    {
+      "titulo": "Final Fantasy IX",
+      "nota": 4.312,
+      "votos": 1529,
+      "ano": "2017",
+      "url": "https://backloggd.com/games/final-fantasy-ix--2/",
+      "pos": 317,
+      "grupo": "final-fantasy-ix--3"
+    },
+    {
+      "titulo": "ESPN NFL 2K5",
+      "nota": 4.3111,
+      "votos": 262,
+      "ano": "2004",
+      "url": "https://backloggd.com/games/espn-nfl-2k5/",
+      "pos": 318
+    },
+    {
+      "titulo": "Phantasy Star Online Blue Burst",
+      "nota": 4.3106,
+      "votos": 227,
+      "ano": "2004",
+      "url": "https://backloggd.com/games/phantasy-star-online-blue-burst/",
+      "pos": 319
+    },
+    {
+      "titulo": "Baldur's Gate II: Shadows of Amn",
+      "nota": 4.3102,
+      "votos": 1399,
+      "ano": "2000",
+      "url": "https://backloggd.com/games/baldurs-gate-ii-shadows-of-amn/",
+      "pos": 320
+    },
+    {
+      "titulo": "Mega Man Zero Collection",
+      "nota": 4.31,
+      "votos": 429,
+      "ano": "2010",
+      "url": "https://backloggd.com/games/mega-man-zero-collection/",
+      "pos": 321
+    },
+    {
+      "titulo": "Jagged Alliance 2",
+      "nota": 4.3092,
+      "votos": 249,
+      "ano": "1999",
+      "url": "https://backloggd.com/games/jagged-alliance-2/",
+      "pos": 322
+    },
+    {
+      "titulo": "Dark Souls: Remastered",
+      "nota": 4.3091,
+      "votos": 39807,
+      "ano": "2018",
+      "url": "https://backloggd.com/games/dark-souls-remastered/",
+      "pos": 323,
+      "grupo": "dark-souls-prepare-to-die-edition"
+    },
+    {
+      "titulo": "Like a Dragon: Infinite Wealth",
+      "nota": 4.3085,
+      "votos": 8333,
+      "ano": "2024",
+      "url": "https://backloggd.com/games/like-a-dragon-infinite-wealth/",
+      "pos": 324
+    },
+    {
+      "titulo": "Age of Empires II: The Conquerors",
+      "nota": 4.3077,
+      "votos": 702,
+      "ano": "2000",
+      "url": "https://backloggd.com/games/age-of-empires-ii-the-conquerors/",
+      "pos": 325
+    },
+    {
+      "titulo": "Final Fantasy VII",
+      "nota": 4.3064,
+      "votos": 25139,
+      "ano": "1997",
+      "url": "https://backloggd.com/games/final-fantasy-vii/",
+      "pos": 326,
+      "grupo": "final-fantasy-vii"
+    },
+    {
+      "titulo": "Demons Roots",
+      "nota": 4.3062,
+      "votos": 369,
+      "ano": "2021",
+      "url": "https://backloggd.com/games/demons-roots/",
+      "pos": 327
+    },
+    {
+      "titulo": "Final Fantasy VII",
+      "nota": 4.3055,
+      "votos": 725,
+      "ano": "1998",
+      "url": "https://backloggd.com/games/final-fantasy-vii--5/",
+      "pos": 328,
+      "grupo": "final-fantasy-vii"
+    },
+    {
+      "titulo": "Pokémon Renegade Platinum",
+      "nota": 4.3052,
+      "votos": 485,
+      "ano": "2018",
+      "url": "https://backloggd.com/games/pokemon-renegade-platinum/",
+      "pos": 329
+    },
+    {
+      "titulo": "Death Stranding: Director's Cut",
+      "nota": 4.3052,
+      "votos": 12017,
+      "ano": "2021",
+      "url": "https://backloggd.com/games/death-stranding-directors-cut/",
+      "pos": 330
+    },
+    {
+      "titulo": "The Legend of Zelda: The Wind Waker",
+      "nota": 4.3038,
+      "votos": 19694,
+      "ano": "2002",
+      "url": "https://backloggd.com/games/the-legend-of-zelda-the-wind-waker/",
+      "pos": 331,
+      "grupo": "the-legend-of-zelda-the-wind-waker"
+    },
+    {
+      "titulo": "Devil May Cry 3: Dante's Awakening",
+      "nota": 4.3038,
+      "votos": 10476,
+      "ano": "2005",
+      "url": "https://backloggd.com/games/devil-may-cry-3-dante-s-awakening/",
+      "pos": 332,
+      "grupo": "devil-may-cry-3-dantes-awakening-special-edition"
+    },
+    {
+      "titulo": "The Sims 2: Ultimate Collection",
+      "nota": 4.3029,
+      "votos": 279,
+      "ano": "2014",
+      "url": "https://backloggd.com/games/the-sims-2-ultimate-collection/",
+      "pos": 333
+    },
+    {
+      "titulo": "System Shock 2",
+      "nota": 4.3028,
+      "votos": 3156,
+      "ano": "1999",
+      "url": "https://backloggd.com/games/system-shock-2/",
+      "pos": 334
+    },
+    {
+      "titulo": "Dragon Quest V: Hand of the Heavenly Bride",
+      "nota": 4.3025,
+      "votos": 2636,
+      "ano": "2008",
+      "url": "https://backloggd.com/games/dragon-quest-v-hand-of-the-heavenly-bride/",
+      "pos": 335,
+      "grupo": "dragon-quest-v-tenkuu-no-hanayome--1"
+    },
+    {
+      "titulo": "Titanfall 2: Ultimate Edition",
+      "nota": 4.302,
+      "votos": 394,
+      "ano": "2017",
+      "url": "https://backloggd.com/games/titanfall-2-ultimate-edition/",
+      "pos": 336
+    },
+    {
+      "titulo": "Pizza Tower: The Noise Update",
+      "nota": 4.3016,
+      "votos": 368,
+      "ano": "2024",
+      "url": "https://backloggd.com/games/pizza-tower-the-noise-update/",
+      "pos": 337
+    },
+    {
+      "titulo": "Metaphor: ReFantazio",
+      "nota": 4.3015,
+      "votos": 15037,
+      "ano": "2024",
+      "url": "https://backloggd.com/games/metaphor-refantazio/",
+      "pos": 338
+    },
+    {
+      "titulo": "Marvel vs. Capcom Fighting Collection: Arcade Classics",
+      "nota": 4.3012,
+      "votos": 815,
+      "ano": "2024",
+      "url": "https://backloggd.com/games/marvel-vs-capcom-fighting-collection-arcade-classics/",
+      "pos": 339
+    },
+    {
+      "titulo": "Metal Gear Solid",
+      "nota": 4.3005,
+      "votos": 29589,
+      "ano": "1998",
+      "url": "https://backloggd.com/games/metal-gear-solid/",
+      "pos": 340
+    },
+    {
+      "titulo": "Divinity: Original Sin II - Definitive Edition",
+      "nota": 4.2989,
+      "votos": 8500,
+      "ano": "2018",
+      "url": "https://backloggd.com/games/divinity-original-sin-ii-definitive-edition/",
+      "pos": 341
+    },
+    {
+      "titulo": "Final Fantasy X HD Remaster",
+      "nota": 4.2977,
+      "votos": 2974,
+      "ano": "2013",
+      "url": "https://backloggd.com/games/final-fantasy-x-hd-remaster/",
+      "pos": 342,
+      "grupo": "final-fantasy-x-international"
+    },
+    {
+      "titulo": "Sid Meier's Civilization V: Brave New World",
+      "nota": 4.2966,
+      "votos": 236,
+      "ano": "2013",
+      "url": "https://backloggd.com/games/sid-meier-s-civilization-v-brave-new-world/",
+      "pos": 343
+    },
+    {
+      "titulo": "Dwarf Fortress",
+      "nota": 4.2966,
+      "votos": 703,
+      "ano": "2006",
+      "url": "https://backloggd.com/games/dwarf-fortress/",
+      "pos": 344,
+      "grupo": "dwarf-fortress--1"
+    },
+    {
+      "titulo": "System Shock 2: 25th Anniversary Remaster",
+      "nota": 4.2961,
+      "votos": 228,
+      "ano": "2025",
+      "url": "https://backloggd.com/games/system-shock-2-25th-anniversary-remaster/",
+      "pos": 345
+    },
+    {
+      "titulo": "Project M",
+      "nota": 4.2959,
+      "votos": 1051,
+      "ano": "2013",
+      "url": "https://backloggd.com/games/project-m/",
+      "pos": 346
+    },
+    {
+      "titulo": "Higurashi When They Cry",
+      "nota": 4.2957,
+      "votos": 2205,
+      "ano": "2009",
+      "url": "https://backloggd.com/games/higurashi-when-they-cry/",
+      "pos": 347
+    },
+    {
+      "titulo": "EarthBound",
+      "nota": 4.2956,
+      "votos": 14901,
+      "ano": "1994",
+      "url": "https://backloggd.com/games/earthbound/",
+      "pos": 348
+    },
+    {
+      "titulo": "Our Life: Beginnings & Always",
+      "nota": 4.2953,
+      "votos": 750,
+      "ano": "2020",
+      "url": "https://backloggd.com/games/our-life-beginnings-and-always/",
+      "pos": 349
+    },
+    {
+      "titulo": "Street Fighter III: 3rd Strike",
+      "nota": 4.2953,
+      "votos": 6209,
+      "ano": "1999",
+      "url": "https://backloggd.com/games/street-fighter-iii-3rd-strike/",
+      "pos": 350,
+      "grupo": "street-fighter-iii-3rd-strike"
+    },
+    {
+      "titulo": "Inscryption: Kaycee's Mod",
+      "nota": 4.2922,
+      "votos": 344,
+      "ano": "2022",
+      "url": "https://backloggd.com/games/inscryption-kaycees-mod/",
+      "pos": 351
+    },
+    {
+      "titulo": "Ketsui: Kizuna Jigoku-tachi",
+      "nota": 4.292,
+      "votos": 375,
+      "ano": "2003",
+      "url": "https://backloggd.com/games/ketsui-kizuna-jigoku-tachi/",
+      "pos": 352
+    },
+    {
+      "titulo": "Mushihime-sama Futari",
+      "nota": 4.2918,
+      "votos": 257,
+      "ano": "2006",
+      "url": "https://backloggd.com/games/mushihime-sama-futari/",
+      "pos": 353
+    },
+    {
+      "titulo": "Metroid Prime Remastered",
+      "nota": 4.2874,
+      "votos": 8150,
+      "ano": "2023",
+      "url": "https://backloggd.com/games/metroid-prime-remastered/",
+      "pos": 354,
+      "grupo": "metroid-prime"
+    },
+    {
+      "titulo": "Pentiment",
+      "nota": 4.2871,
+      "votos": 5261,
+      "ano": "2022",
+      "url": "https://backloggd.com/games/pentiment/",
+      "pos": 355
+    },
+    {
+      "titulo": "Dragon Ball Z: Budokai Tenkaichi 4",
+      "nota": 4.2865,
+      "votos": 288,
+      "ano": "2022",
+      "url": "https://backloggd.com/games/dragon-ball-z-budokai-tenkaichi-4/",
+      "pos": 356
+    },
+    {
+      "titulo": "In Stars and Time",
+      "nota": 4.2863,
+      "votos": 1252,
+      "ano": "2023",
+      "url": "https://backloggd.com/games/in-stars-and-time/",
+      "pos": 357
+    },
+    {
+      "titulo": "Metroid Prime",
+      "nota": 4.2862,
+      "votos": 10640,
+      "ano": "2002",
+      "url": "https://backloggd.com/games/metroid-prime/",
+      "pos": 358,
+      "grupo": "metroid-prime"
+    },
+    {
+      "titulo": "BioShock: The Collection",
+      "nota": 4.286,
+      "votos": 1561,
+      "ano": "2016",
+      "url": "https://backloggd.com/games/bioshock-the-collection/",
+      "pos": 359
+    },
+    {
+      "titulo": "Batman: Return to Arkham - Arkham City",
+      "nota": 4.2856,
+      "votos": 2043,
+      "ano": "2016",
+      "url": "https://backloggd.com/games/batman-return-to-arkham-arkham-city/",
+      "pos": 360,
+      "grupo": "batman-arkham-city-game-of-the-year-edition"
+    },
+    {
+      "titulo": "Shovel Knight: Treasure Trove",
+      "nota": 4.2854,
+      "votos": 6032,
+      "ano": "2019",
+      "url": "https://backloggd.com/games/shovel-knight-treasure-trove/",
+      "pos": 361
+    },
+    {
+      "titulo": "Xenogears",
+      "nota": 4.2848,
+      "votos": 4334,
+      "ano": "1998",
+      "url": "https://backloggd.com/games/xenogears/",
+      "pos": 362
+    },
+    {
+      "titulo": "Yakuza: Like a Dragon",
+      "nota": 4.2846,
+      "votos": 19154,
+      "ano": "2020",
+      "url": "https://backloggd.com/games/yakuza-like-a-dragon/",
+      "pos": 363
+    },
+    {
+      "titulo": "Metal Gear Solid: Integral",
+      "nota": 4.2843,
+      "votos": 313,
+      "ano": "1999",
+      "url": "https://backloggd.com/games/metal-gear-solid-integral/",
+      "pos": 364
+    },
+    {
+      "titulo": "Command & Conquer: Red Alert 2 - Yuri's Revenge",
+      "nota": 4.284,
+      "votos": 632,
+      "ano": "2001",
+      "url": "https://backloggd.com/games/command-and-conquer-red-alert-2-yuris-revenge/",
+      "pos": 365
+    },
+    {
+      "titulo": "Cuphead: The Delicious Last Course",
+      "nota": 4.2836,
+      "votos": 7320,
+      "ano": "2022",
+      "url": "https://backloggd.com/games/cuphead-the-delicious-last-course/",
+      "pos": 366
+    },
+    {
+      "titulo": "Digimon Story: Time Stranger",
+      "nota": 4.2834,
+      "votos": 591,
+      "ano": "2025",
+      "url": "https://backloggd.com/games/digimon-story-time-stranger/",
+      "pos": 367
+    },
+    {
+      "titulo": "Lisa: The Painful",
+      "nota": 4.2821,
+      "votos": 4831,
+      "ano": "2014",
+      "url": "https://backloggd.com/games/lisa-the-painful/",
+      "pos": 368,
+      "grupo": "lisa-the-painful"
+    },
+    {
+      "titulo": "The World Ends with You",
+      "nota": 4.282,
+      "votos": 7316,
+      "ano": "2007",
+      "url": "https://backloggd.com/games/the-world-ends-with-you/",
+      "pos": 369
+    },
+    {
+      "titulo": "Celeste",
+      "nota": 4.2811,
+      "votos": 56589,
+      "ano": "2018",
+      "url": "https://backloggd.com/games/celeste/",
+      "pos": 370
+    },
+    {
+      "titulo": "Picross 3D: Round 2",
+      "nota": 4.2806,
+      "votos": 638,
+      "ano": "2015",
+      "url": "https://backloggd.com/games/picross-3d-round-2/",
+      "pos": 371
+    },
+    {
+      "titulo": "Persona 2: Eternal Punishment",
+      "nota": 4.2804,
+      "votos": 1020,
+      "ano": "2012",
+      "url": "https://backloggd.com/games/persona-2-eternal-punishment--3/",
+      "pos": 372
+    },
+    {
+      "titulo": "Misericorde: Volume One",
+      "nota": 4.279,
+      "votos": 328,
+      "ano": "2023",
+      "url": "https://backloggd.com/games/misericorde-volume-one/",
+      "pos": 373
+    },
+    {
+      "titulo": "Yume 2kki",
+      "nota": 4.2784,
+      "votos": 1083,
+      "ano": "2007",
+      "url": "https://backloggd.com/games/yume-2kki/",
+      "pos": 374
+    },
+    {
+      "titulo": "Monster Hunter Rise: Sunbreak",
+      "nota": 4.2783,
+      "votos": 4105,
+      "ano": "2022",
+      "url": "https://backloggd.com/games/monster-hunter-rise-sunbreak/",
+      "pos": 375
+    },
+    {
+      "titulo": "Assassin's Creed: Ezio Trilogy",
+      "nota": 4.278,
+      "votos": 241,
+      "ano": "2012",
+      "url": "https://backloggd.com/games/assassins-creed-ezio-trilogy/",
+      "pos": 376
+    },
+    {
+      "titulo": "Garage: Bad Dream Adventure",
+      "nota": 4.2775,
+      "votos": 191,
+      "ano": "1999",
+      "url": "https://backloggd.com/games/garage-bad-dream-adventure/",
+      "pos": 377
+    },
+    {
+      "titulo": "DoDonPachi DaiOuJou",
+      "nota": 4.2763,
+      "votos": 532,
+      "ano": "2002",
+      "url": "https://backloggd.com/games/dodonpachi-daioujou/",
+      "pos": 378
+    },
+    {
+      "titulo": "Ori and the Will of the Wisps",
+      "nota": 4.2761,
+      "votos": 16324,
+      "ano": "2020",
+      "url": "https://backloggd.com/games/ori-and-the-will-of-the-wisps/",
+      "pos": 379
+    },
+    {
+      "titulo": "Split Fiction",
+      "nota": 4.2756,
+      "votos": 10971,
+      "ano": "2025",
+      "url": "https://backloggd.com/games/split-fiction/",
+      "pos": 380
+    },
+    {
+      "titulo": "Moon",
+      "nota": 4.275,
+      "votos": 420,
+      "ano": "2019",
+      "url": "https://backloggd.com/games/moon--2/",
+      "pos": 381
+    },
+    {
+      "titulo": "Donkey Kong Country 2: Diddy's Kong Quest",
+      "nota": 4.2746,
+      "votos": 11420,
+      "ano": "1995",
+      "url": "https://backloggd.com/games/donkey-kong-country-2-diddy-s-kong-quest/",
+      "pos": 382
+    },
+    {
+      "titulo": "Balatro",
+      "nota": 4.2743,
+      "votos": 43816,
+      "ano": "2024",
+      "url": "https://backloggd.com/games/balatro/",
+      "pos": 383
+    },
+    {
+      "titulo": "The Walking Dead: The Complete First Season",
+      "nota": 4.2737,
+      "votos": 1032,
+      "ano": "2012",
+      "url": "https://backloggd.com/games/the-walking-dead-the-complete-first-season/",
+      "pos": 384
+    },
+    {
+      "titulo": "Castlevania: Aria of Sorrow",
+      "nota": 4.2734,
+      "votos": 10161,
+      "ano": "2003",
+      "url": "https://backloggd.com/games/castlevania-aria-of-sorrow/",
+      "pos": 385,
+      "grupo": "castlevania-aria-of-sorrow"
+    },
+    {
+      "titulo": "Mario Kart Wii: CTGP Revolution",
+      "nota": 4.2726,
+      "votos": 288,
+      "ano": "2014",
+      "url": "https://backloggd.com/games/mario-kart-wii-ctgp-revolution/",
+      "pos": 386
+    },
+    {
+      "titulo": "Hades",
+      "nota": 4.2716,
+      "votos": 67370,
+      "ano": "2020",
+      "url": "https://backloggd.com/games/hades--1/",
+      "pos": 387
+    },
+    {
+      "titulo": "Super Mario Galaxy",
+      "nota": 4.2716,
+      "votos": 243,
+      "ano": "2018",
+      "url": "https://backloggd.com/games/super-mario-galaxy--1/",
+      "pos": 388
+    },
+    {
+      "titulo": "Fate/Hollow Ataraxia",
+      "nota": 4.2706,
+      "votos": 388,
+      "ano": "2005",
+      "url": "https://backloggd.com/games/fate-slash-hollow-ataraxia--2/",
+      "pos": 389
+    },
+    {
+      "titulo": "Silent Hill 3",
+      "nota": 4.2706,
+      "votos": 14252,
+      "ano": "2003",
+      "url": "https://backloggd.com/games/silent-hill-3/",
+      "pos": 390
+    },
+    {
+      "titulo": "Resident Evil 2",
+      "nota": 4.2705,
+      "votos": 57319,
+      "ano": "2019",
+      "url": "https://backloggd.com/games/resident-evil-2--1/",
+      "pos": 391,
+      "grupo": "resident-evil-2-deluxe-edition"
+    },
+    {
+      "titulo": "Super Mario Odyssey",
+      "nota": 4.2699,
+      "votos": 62530,
+      "ano": "2017",
+      "url": "https://backloggd.com/games/super-mario-odyssey/",
+      "pos": 392
+    },
+    {
+      "titulo": "NCAA Football 14",
+      "nota": 4.2696,
+      "votos": 358,
+      "ano": "2013",
+      "url": "https://backloggd.com/games/ncaa-football-14/",
+      "pos": 393
+    },
+    {
+      "titulo": "Pokémon SoulSilver Version",
+      "nota": 4.2689,
+      "votos": 20130,
+      "ano": "2009",
+      "url": "https://backloggd.com/games/pokemon-soulsilver-version/",
+      "pos": 394,
+      "grupo": "pokemon-soulsilver-version"
+    },
+    {
+      "titulo": "Pikmin 4",
+      "nota": 4.2689,
+      "votos": 7024,
+      "ano": "2023",
+      "url": "https://backloggd.com/games/pikmin-4/",
+      "pos": 395
+    },
+    {
+      "titulo": "NieR: Automata",
+      "nota": 4.2688,
+      "votos": 39816,
+      "ano": "2017",
+      "url": "https://backloggd.com/games/nier-automata/",
+      "pos": 396,
+      "grupo": "nier-automata-the-end-of-yorha-edition"
+    },
+    {
+      "titulo": "Blasphemous: Wounds of Eventide",
+      "nota": 4.2687,
+      "votos": 227,
+      "ano": "2021",
+      "url": "https://backloggd.com/games/blasphemous-wounds-of-eventide/",
+      "pos": 397
+    },
+    {
+      "titulo": "Katamari Damacy",
+      "nota": 4.2685,
+      "votos": 6221,
+      "ano": "2004",
+      "url": "https://backloggd.com/games/katamari-damacy/",
+      "pos": 398
+    },
+    {
+      "titulo": "Kirby Super Star Ultra",
+      "nota": 4.2682,
+      "votos": 9137,
+      "ano": "2008",
+      "url": "https://backloggd.com/games/kirby-super-star-ultra/",
+      "pos": 399
+    },
+    {
+      "titulo": "Monster Hunter 4 Ultimate",
+      "nota": 4.2679,
+      "votos": 3879,
+      "ano": "2014",
+      "url": "https://backloggd.com/games/monster-hunter-4-ultimate/",
+      "pos": 400
+    }
+  ]
+}

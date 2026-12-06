@@ -1,0 +1,107 @@
+:root {
+  color-scheme: dark;
+  --fundo: #111716;
+  --painel: #17201f;
+  --texto: #f0f2e9;
+  --suave: #a8b7b0;
+  --linha: #34433e;
+  --acento: #d3ef82;
+  font: 16px/1.5 system-ui, sans-serif;
+}
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; background: var(--fundo); color: var(--texto); }
+a { color: inherit; text-underline-offset: 0.2em; }
+a:hover { color: var(--acento); }
+:focus-visible { outline: 2px solid var(--acento); outline-offset: 3px; }
+.wrap { width: min(100% - 2.5rem, 58rem); margin-inline: auto; }
+header.wrap { padding-block: clamp(2rem, 7vw, 4.75rem) 1.5rem; }
+.fonte { margin: 0 0 0.5rem; color: var(--suave); font-size: 0.9rem; }
+h1 { margin: 0; color: var(--acento); font-size: clamp(2.8rem, 9vw, 5.05rem); line-height: 1; letter-spacing: -0.066em; }
+.intro { max-width: 49ch; margin: 1rem 0; color: var(--suave); }
+.metodo { max-width: 68ch; color: var(--suave); font-size: 0.9rem; }
+summary { cursor: pointer; }
+.metodo summary { color: var(--texto); }
+
+.filtros {
+  position: sticky;
+  z-index: 1;
+  top: 0;
+  border-block: 1px solid var(--linha);
+  background: var(--painel);
+}
+.controles {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.65rem 1.5rem;
+  padding-block: 0.7rem;
+  font-size: 0.875rem;
+}
+.controle-min { display: grid; min-width: 12rem; }
+.controle-min span { display: flex; justify-content: space-between; gap: 0.5rem; }
+.controle-min output { color: var(--acento); font-weight: 700; }
+input { accent-color: var(--acento); }
+input[type="range"] { width: 100%; margin: 0; min-height: 1.35rem; }
+input[type="checkbox"] { width: 1.1rem; height: 1.1rem; margin: 0; }
+.controle-dup, .controle-top { display: flex; gap: 0.6rem; align-items: center; }
+.controle-top { margin-left: auto; }
+select {
+  padding: 0.36rem 0.45rem;
+  border: 1px solid var(--linha);
+  border-radius: 0.38rem;
+  background: var(--fundo);
+  color: var(--texto);
+  font: inherit;
+}
+#cont { margin: 1rem 0 0.7rem; color: var(--suave); font-size: 0.85rem; }
+#lista { margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--linha); }
+#fim { color: var(--suave); font-size: 0.9rem; margin-block: 1.5rem 3rem; }
+.jogo {
+  display: grid;
+  grid-template-columns: 3.6rem minmax(0, 1fr) 9rem 4.15rem;
+  align-items: center;
+  gap: clamp(0.45rem, 2vw, 1.35rem);
+  padding-block: 0.8rem;
+  min-height: 4.65rem;
+  border-bottom: 1px solid var(--linha);
+}
+.pos, .nota, .amostra, output { font-variant-numeric: tabular-nums; }
+.pos { color: var(--acento); font-size: 1.55rem; font-weight: 700; line-height: 1.05; }
+.pos small, .nota small { display: block; color: var(--suave); font-size: 0.7rem; font-weight: 400; }
+.pos small { margin-top: 0.22rem; }
+.jogo h2 { margin: 0; font-size: 1.1rem; line-height: 1.22; overflow-wrap: anywhere; }
+.titulo { text-decoration: none; }
+.titulo:hover { text-decoration: underline; }
+.ano, .edicoes { color: var(--suave); font-size: 0.78rem; }
+.edicoes ul { margin: 0.3rem 0 0; padding-left: 1.1rem; }
+.contagem-votos { font-size: 0.86rem; }
+.confianca { display: flex; align-items: center; gap: 0.38rem; font-size: 0.7rem; white-space: nowrap; }
+.alta { --grau: #b6db74; }
+.media { --grau: #efc775; }
+.baixa { --grau: #f4a59d; }
+.confianca { color: var(--grau); }
+meter { width: 3.35rem; height: 0.45rem; }
+meter::-webkit-meter-bar { background: var(--linha); border: 0; border-radius: 1rem; }
+meter::-webkit-meter-optimum-value { background: var(--grau); border-radius: 1rem; }
+meter::-moz-meter-bar { background: var(--grau); border-radius: 1rem; }
+.nota { text-align: right; font-size: 1.45rem; line-height: 1.05; }
+
+@media (max-width: 600px) {
+  .wrap { width: calc(100% - 1.5rem); }
+  .controles { justify-content: space-between; }
+  .controle-min { flex-basis: 100%; }
+  .controle-top { margin-left: 0; }
+  .jogo {
+    grid-template-columns: 2.35rem minmax(0, 1fr) 3.4rem;
+    grid-template-areas: "pos titulo nota" ". votos votos";
+    align-items: start;
+    gap: 0.28rem 0.6rem;
+  }
+  .pos { grid-area: pos; font-size: 1.25rem; }
+  .descricao { grid-area: titulo; }
+  .nota { grid-area: nota; font-size: 1.21rem; }
+  .amostra { grid-area: votos; display: flex; align-items: center; flex-wrap: wrap; gap: 0.15rem 0.7rem; }
+  .jogo h2 { font-size: 1rem; }
+}

@@ -17,7 +17,7 @@
       const vizinhos = [...antes, ...depois].map(j => j.votos);
       const referencia = vizinhos.length ? mediana(vizinhos) : jogo.votos;
       const razao = referencia ? jogo.votos / referencia : 0;
-      return { ...jogo, mediana: referencia, razao };
+      return { ...jogo, colocacao: i + 1, vizinhos: vizinhos.length, mediana: referencia, razao };
     });
 
     const logMaximo = Math.log(Math.max(1, ...jogos.map(j => j.razao)));

@@ -59,3 +59,47 @@ test('a média ponderada e os votos somados determinam o ranking e a mediana loc
     ['Outer Wilds: Archaeologist Edition', 5, 10],
   ]);
 });
+
+test('cada ficha publicada contribui uma vez para as notas, os votos e a mediana do ranking', () => {
+  const fichas = require('./data.json').jogos;
+  const classificado = preparar(fichas);
+  const urls = new Set();
+  const incluidas = new Set();
+  for (const [i, grupo] of classificado.entries()) {
+    const versoes = grupo.edicoes.length ? grupo.edicoes : [grupo];
+    const votos = versoes.reduce((n, v) => n + v.votos, 0);
+    const pontos = versoes.reduce((n, v) => n + v.votos * v.nota, 0);
+    assert.equal(votos, grupo.votos);
+    assert.ok(Math.abs(grupo.nota - pontos / votos) < 1e-10);
+    assert.equal(grupo.colocacao, i + 1);
+    assert.ok(grupo.conf >= 0 && grupo.conf <= 1);
+    if (i) assert.ok(grupo.nota <= classificado[i - 1].nota);
+    for (const versao of versoes) {
+      assert.ok(!urls.has(versao.url));
+      urls.add(versao.url);
+      for (const alias of versao.incluidas || []) {
+        assert.ok(!incluidas.has(alias.url));
+        incluidas.add(alias.url);
+      }
+    }
+  }
+  assert.equal(urls.size, fichas.length);
+  for (const alias of incluidas) assert.ok(!urls.has(alias));
+  assert.ok(classificado.some(j => j.conf === 1));
+});
+
+test('o catálogo distingue edições, complementos e jogos diferentes', () => {
+  const fichas = require('./data.json').jogos;
+  const catalogo = preparar(fichas);
+  const temSlug = (j, slug) => (j.edicoes.length ? j.edicoes : [j]).some(v => v.url.endsWith('/' + slug + '/'));
+  const achar = slug => catalogo.find(j => temSlug(j, slug));
+  const skyrim = achar('the-elder-scrolls-v-skyrim');
+  assert.ok(skyrim && temSlug(skyrim, 'the-elder-scrolls-v-skyrim-legendary-edition'));
+  assert.equal(skyrim, achar('the-elder-scrolls-v-skyrim-anniversary-edition'));
+  assert.equal(achar('cyberpunk-2077'), achar('cyberpunk-2077-ultimate-edition'));
+  assert.ok(achar('the-last-of-us') && achar('the-last-of-us-part-i'));
+  assert.notEqual(achar('the-last-of-us'), achar('the-last-of-us-part-i'));
+  assert.notEqual(achar('higurashi-when-they-cry-hou-ch-dot-5-meakashi'), achar('higurashi-when-they-cry-hou-ch-dot-6-tsumihoroboshi'));
+  assert.equal(achar('alan-wake-ii-deluxe-upgrade'), undefined);
+  assert.equal(achar('super-mario-galaxy-plus-super-mario-galaxy-2'), undefined);
+});

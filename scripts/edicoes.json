@@ -35,7 +35,6 @@
   "the-witcher-3-wild-hunt-complete-edition--1": [
     "the-witcher-3-wild-hunt-complete-edition--1",
     "the-witcher-3-wild-hunt-game-of-the-year-edition",
-    "the-witcher-3-wild-hunt-free-next-gen-update",
     "the-witcher-3-wild-hunt"
   ],
   "silent-hill-2": [
@@ -60,12 +59,11 @@
   "cyberpunk-2077-and-phantom-liberty-bundle": [
     "cyberpunk-2077-and-phantom-liberty-bundle",
     "cyberpunk-2077-ultimate-edition",
-    "cyberpunk-2077-2-dot-0-update"
+    "cyberpunk-2077"
   ],
   "alan-wake-ii-deluxe-edition": [
     "alan-wake-ii-deluxe-edition",
-    "alan-wake-ii",
-    "alan-wake-2-deluxe-upgrade"
+    "alan-wake-ii"
   ],
   "persona-5-royal-phantom-thieves-edition": [
     "persona-5-royal-phantom-thieves-edition",
@@ -173,11 +171,6 @@
   "yakuza-0-digital-deluxe-edition": [
     "yakuza-0-digital-deluxe-edition",
     "yakuza-0"
-  ],
-  "the-last-of-us-part-i": [
-    "the-last-of-us-part-i",
-    "the-last-of-us-remastered",
-    "the-last-of-us"
   ],
   "the-legend-of-zelda-ocarina-of-time-3d": [
     "the-legend-of-zelda-ocarina-of-time-3d",
@@ -318,28 +311,71 @@
   ],
   "umineko-no-naku-koro-ni": [
     "umineko-no-naku-koro-ni",
-    "umineko-when-they-cry-question-arcs",
-    "umineko-no-naku-koro-ni-episode-3-banquet-of-the-golden-witch",
-    "umineko-no-naku-koro-ni-episode-3-banquet-of-the-golden-witch--1",
-    "umineko-no-naku-koro-ni-episode-4-alliance-of-the-golden-witch"
+    "umineko-when-they-cry-question-arcs"
   ],
   "umineko-no-naku-koro-ni-chiru": [
     "umineko-no-naku-koro-ni-chiru",
-    "umineko-when-they-cry-answer-arcs",
-    "umineko-no-naku-koro-ni-chiru-episode-5-end-of-the-golden-witch",
-    "umineko-no-naku-koro-ni-chiru-episode-6-dawn-of-the-golden-witch",
+    "umineko-when-they-cry-answer-arcs"
+  ],
+  "the-last-of-us": [
+    "the-last-of-us-remastered",
+    "the-last-of-us"
+  ],
+  "the-legend-of-zelda-majora-s-mask": [
+    "the-legend-of-zelda-majora-s-mask",
+    "the-legend-of-zelda-majoras-mask-3d"
+  ],
+  "the-elder-scrolls-v-skyrim": [
+    "the-elder-scrolls-v-skyrim",
+    "the-elder-scrolls-v-skyrim-legendary-edition",
+    "the-elder-scrolls-v-skyrim-anniversary-edition",
+    "the-elder-scrolls-v-skyrim-special-edition"
+  ],
+  "cuphead": [
+    "cuphead",
+    "cuphead-and-the-delicious-last-course"
+  ],
+  "mario-kart-8": [
+    "mario-kart-8",
+    "mario-kart-8-deluxe",
+    "mario-kart-8-deluxe-plus-booster-course-pass"
+  ],
+  "dragon-age-origins": [
+    "dragon-age-origins",
+    "dragon-age-origins-ultimate-edition"
+  ],
+  "grand-theft-auto-iv": [
+    "grand-theft-auto-iv",
+    "grand-theft-auto-iv-complete-edition"
+  ],
+  "the-elder-scrolls-iii-morrowind": [
+    "the-elder-scrolls-iii-morrowind",
+    "the-elder-scrolls-iii-morrowind-game-of-the-year-edition"
+  ],
+  "animal-crossing-new-leaf": [
+    "animal-crossing-new-leaf",
+    "animal-crossing-new-leaf-welcome-amiibo"
+  ],
+  "pokemon-mystery-dungeon-explorers-of-time": [
+    "pokemon-mystery-dungeon-explorers-of-time",
+    "pokemon-mystery-dungeon-explorers-of-darkness",
+    "pokemon-mystery-dungeon-explorers-of-sky"
+  ],
+  "yo-kai-watch-2-bony-spirits": [
+    "yo-kai-watch-2-bony-spirits",
+    "yo-kai-watch-2-fleshy-souls",
+    "yo-kai-watch-2-psychic-specters"
+  ],
+  "mega-man-star-force-3-black-ace": [
+    "mega-man-star-force-3-black-ace",
+    "mega-man-star-force-3-red-joker"
+  ],
+  "umineko-no-naku-koro-ni-episode-3-banquet-of-the-golden-witch": [
+    "umineko-no-naku-koro-ni-episode-3-banquet-of-the-golden-witch",
+    "umineko-no-naku-koro-ni-episode-3-banquet-of-the-golden-witch--1"
+  ],
+  "umineko-no-naku-koro-ni-chiru-episode-7-requiem-of-the-golden-witch": [
     "umineko-no-naku-koro-ni-chiru-episode-7-requiem-of-the-golden-witch",
-    "umineko-no-naku-koro-ni-episode-7-requiem-of-the-golden-witch",
-    "umineko-no-naku-koro-ni-chiru-episode-8-twilight-of-the-golden-witch"
-  ],
-  "higurashi-when-they-cry-kai": [
-    "higurashi-when-they-cry-kai",
-    "higurashi-no-naku-koro-ni-ch-dot-5-meakashi-hen",
-    "higurashi-no-naku-koro-ni-ch-dot-6-tsumihoroboshi-hen",
-    "higurashi-no-naku-koro-ni-ch-dot-7-minagoroshi-hen"
-  ],
-  "higurashi-when-they-cry": [
-    "higurashi-when-they-cry",
-    "higurashi-no-naku-koro-ni-ch-dot-3-tatarigoroshi-hen"
+    "umineko-no-naku-koro-ni-episode-7-requiem-of-the-golden-witch"
   ]
 }

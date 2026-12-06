@@ -1,99 +1,100 @@
 :root {
   color-scheme: dark;
   --fundo: #111716;
-  --painel: #17201f;
-  --texto: #f0f2e9;
-  --suave: #a8b7b0;
-  --linha: #34433e;
+  --painel: #19221f;
+  --texto: #f2f3e9;
+  --suave: #b2c1b9;
+  --linha: #35453f;
   --acento: #d3ef82;
+  --agua: #9dcac0;
   font: 16px/1.5 system-ui, sans-serif;
 }
-
 * { box-sizing: border-box; }
 [hidden] { display: none !important; }
 body { margin: 0; background: var(--fundo); color: var(--texto); }
 a { color: inherit; text-underline-offset: 0.2em; }
-a:hover { color: var(--acento); }
+a:hover, summary:hover { color: var(--acento); }
 :focus-visible { outline: 2px solid var(--acento); outline-offset: 3px; }
+.sr, .pular:not(:focus) { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.pular:focus { display: block; padding: 0.7rem; }
 .wrap { width: min(100% - 2.5rem, 58rem); margin-inline: auto; }
-header.wrap { padding-block: clamp(2rem, 7vw, 4.75rem) 1.5rem; }
-.fonte { margin: 0 0 0.5rem; color: var(--suave); font-size: 0.9rem; }
-h1 { margin: 0; color: var(--acento); font-size: clamp(2.8rem, 9vw, 5.05rem); line-height: 1; letter-spacing: -0.066em; }
-.intro { max-width: 49ch; margin: 1rem 0; color: var(--suave); }
-.metodo { max-width: 68ch; color: var(--suave); font-size: 0.9rem; }
+header.wrap { padding-block: clamp(1.7rem, 4.4vw, 3.4rem) 1.4rem; }
+.fonte, .intro, .metodo, #cont, .creditos, .ano { color: var(--suave); }
+.fonte { margin: 0 0 0.45rem; font-size: 0.82rem; }
+h1 { margin: 0; color: var(--acento); font-size: clamp(2.7rem, 8vw, 4.65rem); line-height: 1.04; letter-spacing: -0.065em; }
+.intro { max-width: 60ch; margin: 0.8rem 0; }
+.metodo { max-width: 68ch; font-size: 0.88rem; }
 summary { cursor: pointer; }
-.metodo summary { color: var(--texto); }
-.escala { margin-block: 0.7rem; }
-.escala div { display: grid; grid-template-columns: 3.5rem minmax(0, 1fr); gap: 0.5rem; padding-block: 0.12rem; }
-.escala dt { color: var(--texto); font-weight: 600; font-variant-numeric: tabular-nums; }
+.metodo summary { width: fit-content; color: var(--texto); }
+.escala div { display: grid; grid-template-columns: 3.5rem 1fr; gap: 0.5rem; padding-block: 0.15rem; }
+.escala dt { color: var(--texto); font-weight: 650; }
 .escala dd { margin: 0; }
-
-.filtros {
-  position: sticky;
-  z-index: 1;
-  top: 0;
-  border-block: 1px solid var(--linha);
-  background: var(--painel);
-}
-.controles {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.65rem 1.5rem;
-  padding-block: 0.7rem;
-  font-size: 0.875rem;
-}
-.controle-top { display: flex; gap: 0.6rem; align-items: center; }
-select {
-  padding: 0.36rem 0.45rem;
-  border: 1px solid var(--linha);
-  border-radius: 0.38rem;
-  background: var(--fundo);
-  color: var(--texto);
-  font: inherit;
-}
-#cont { margin: 1rem 0 0.7rem; color: var(--suave); font-size: 0.85rem; }
+.filtros { position: sticky; z-index: 1; top: 0; border-block: 1px solid var(--linha); background: var(--painel); }
+.controles { display: flex; gap: 0.65rem; align-items: center; padding-block: 0.55rem; }
+.busca { flex: 1; min-width: 0; }
+input, select, button { min-height: 2.75rem; border: 1px solid #54685f; border-radius: 0.35rem; color: var(--texto); background: var(--fundo); padding: 0.55rem 0.75rem; font: inherit; }
+input { width: 100%; }
+input::placeholder { color: var(--suave); opacity: 1; }
+select, button { cursor: pointer; }
+select:disabled { color: var(--suave); cursor: default; }
+button:hover { border-color: var(--acento); }
+#cont { margin: 0; padding-block: 1rem 0.6rem; font-size: 0.85rem; overflow-wrap: anywhere; }
 #lista { margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--linha); }
-#fim { color: var(--suave); font-size: 0.9rem; margin-block: 1.5rem 3rem; }
 .jogo {
+  --dist: clamp(0.7rem, 2vw, 1.4rem);
   display: grid;
-  grid-template-columns: 3.35rem 3.375rem minmax(0, 1fr) 8.5rem 4.15rem;
+  grid-template-columns: 3.25rem 3.75rem minmax(0, 1fr) 9.5rem 4.35rem;
   grid-template-areas: "pos capa titulo votos nota";
   align-items: center;
-  gap: clamp(0.45rem, 2vw, 1.35rem);
-  padding-block: 0.8rem;
-  min-height: 4.65rem;
+  column-gap: var(--dist);
+  padding-block: 0.88rem;
+  min-height: 6rem;
   border-bottom: 1px solid var(--linha);
+  font-variant-numeric: tabular-nums;
 }
-.pos, .nota, .amostra { font-variant-numeric: tabular-nums; }
-.pos { grid-area: pos; color: var(--acento); font-size: 1.55rem; font-weight: 700; line-height: 1.05; }
-.nota small { display: block; color: var(--suave); font-size: 0.7rem; font-weight: 400; }
-.capa { grid-area: capa; display: block; width: 100%; height: auto; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 0.22rem; background: var(--painel); }
-.creditos { color: var(--suave); font-size: 0.8rem; padding-bottom: 1.25rem; }
-.jogo h2 { margin: 0; font-size: 1.1rem; line-height: 1.22; overflow-wrap: anywhere; }
-.titulo { text-decoration: none; }
-.titulo:hover { text-decoration: underline; }
-.ano, .edicoes { color: var(--suave); font-size: 0.78rem; }
-.edicoes ul { margin: 0.3rem 0 0; padding-left: 1.1rem; }
-.edicoes li + li { margin-top: 0.3rem; }
-.edicoes small { display: block; font-size: inherit; }
+.jogo:has(.edicoes:not([hidden])) { grid-template-areas: "pos capa titulo votos nota" "pos capa edicoes edicoes edicoes"; }
+.posicao { grid-area: pos; color: var(--acento); font-size: 1.5rem; font-weight: 650; line-height: 1; }
+.capa { grid-area: capa; display: block; width: 100%; height: auto; aspect-ratio: 3 / 4; object-fit: cover; align-self: start; border-radius: 0.23rem; background: var(--painel); }
 .descricao { grid-area: titulo; }
+.ano { font-size: 0.77rem; }
+.jogo h2 { margin: 0.12rem 0; font-size: 1.12rem; line-height: 1.22; overflow-wrap: anywhere; }
+.titulo { text-decoration: none; scroll-margin-top: 5rem; }
+.titulo:hover { text-decoration: underline; }
+.edicoes { grid-area: edicoes; min-width: 0; font-size: 0.8rem; color: var(--suave); }
+.edicoes summary { width: fit-content; padding: 0.2rem 0; }
+.edicoes ul { padding: 0 0 0.1rem 0.9rem; list-style: none; border-left: 2px solid var(--linha); margin: 0.35rem 0; }
+.edicoes li + li { margin-top: 0.55rem; }
+.edicoes small { display: block; margin-top: 0.1rem; font-size: inherit; }
 .amostra { grid-area: votos; }
-.contagem-votos { font-size: 0.86rem; }
-.confianca { color: var(--suave); font-size: 0.75rem; white-space: nowrap; }
-.confianca strong { color: var(--texto); font-weight: 600; }
-.nota { grid-area: nota; text-align: right; font-size: 1.45rem; line-height: 1.05; }
-
-@media (max-width: 600px) {
+.contagem-votos { font-size: 0.9rem; }
+.confianca { color: var(--suave); font-size: 0.77rem; }
+.confianca summary { width: fit-content; padding: 0.15rem 0; }
+.confianca strong { color: var(--texto); font-weight: 620; }
+.barra { position: relative; display: block; width: 100%; height: 4px; margin: 0.3rem 0 0.18rem; background: var(--linha); }
+.barra i { display: block; height: 100%; background: var(--agua); }
+.barra::after { content: ""; position: absolute; left: 50%; top: -1px; height: 6px; border-left: 1px solid var(--texto); }
+.confianca p { margin: 0.4rem 0; max-width: 31ch; }
+.nota { grid-area: nota; align-self: center; text-align: right; white-space: nowrap; }
+.nota strong { font-size: 1.5rem; letter-spacing: -0.045em; }
+.nota small { color: var(--suave); font-size: 0.72rem; }
+#fim { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin: 1.25rem 0; }
+#fim a { margin-left: auto; }
+#limpar { margin-block: 1rem; }
+.creditos { font-size: 0.8rem; padding: 1rem 0 1.5rem; }
+@media (max-width: 640px) {
   .wrap { width: calc(100% - 1.5rem); }
-  .jogo {
-    grid-template-columns: 1.9rem 2.625rem minmax(0, 1fr) 3rem;
+  .jogo, .jogo:has(.edicoes:not([hidden])) {
+    grid-template-columns: 1.9rem 2.85rem minmax(0, 1fr) auto;
     grid-template-areas: "pos capa titulo nota" ". capa votos votos";
-    align-items: start;
-    gap: 0.28rem 0.6rem;
+    align-items: start; gap: 0.3rem 0.55rem;
   }
-  .pos { font-size: 1.15rem; }
-  .nota { font-size: 1.21rem; }
-  .amostra { display: flex; align-items: center; flex-wrap: wrap; gap: 0.15rem 0.7rem; }
+  .jogo:has(.edicoes:not([hidden])) { grid-template-areas: "pos capa titulo nota" ". capa votos votos" ". . edicoes edicoes"; }
+  .posicao { padding-top: 0.2rem; font-size: 1.05rem; }
+  .nota { align-self: start; }
+  .nota strong { font-size: 1.24rem; }
+  .nota small { display: block; line-height: 1; }
   .jogo h2 { font-size: 1rem; }
+  .amostra { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.15rem 0.75rem; }
+  .contagem-votos { font-size: 0.8rem; }
+  .confianca .barra { display: none; }
 }

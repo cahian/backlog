@@ -3,74 +3,85 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Ranking de jogos com as avaliações da comunidade Backloggd, volume de votos e confiança relativa por jogo.">
+  <meta name="description" content="Explore os jogos mais bem avaliados do Backloggd por nota, edição e volume relativo de votos.">
   <meta name="theme-color" content="#111716">
   <title>Top Backloggd · Ranking de jogos</title>
-  <link rel="stylesheet" href="style.css?v=7">
-  <script src="rank.js?v=7" defer></script>
-  <script src="app.js?v=7" defer></script>
+  <link rel="preconnect" href="https://images.igdb.com">
+  <link rel="stylesheet" href="style.css?v=8">
+  <script src="rank.js?v=8" defer></script>
+  <script src="app.js?v=8" defer></script>
 </head>
-<body>
+<body id="inicio">
+  <a class="pular" href="#ranking">Pular para o ranking</a>
   <header class="wrap">
-    <p class="fonte" id="fonte" hidden>Dados de <span id="mes"></span> · <a id="origem">Fonte</a></p>
+    <p class="fonte" id="fonte" hidden>Dados de <span id="mes"></span> · <a id="origem">Backloggd</a></p>
     <h1>Top Backloggd</h1>
-    <p class="intro">Notas e votos da comunidade Backloggd, com uma entrada por jogo.</p>
+    <p class="intro">Jogos por nota da comunidade. Cada edição contribui de acordo com o número de votos que recebeu.</p>
     <details class="metodo">
       <summary>Como o ranking funciona</summary>
-      <p>A classificação segue a nota média de 0,5 a 5. Para um jogo com várias edições no recorte, somamos os votos e calculamos a média ponderada. Multiplicamos a nota de cada edição pelos votos dela, somamos os resultados e dividimos pelo total de votos. Empates exatos seguem a ordem alfabética.</p>
-      <p>A confiança relativa compara os votos do jogo com a mediana de até 10 jogos acima e 10 abaixo no ranking sem duplicatas.</p>
+      <p id="escopo"></p>
+      <p>Somamos os votos das fichas independentes. Quando o Backloggd já inclui uma edição na ficha principal, usamos esse total uma única vez. Multiplicamos a nota de cada ficha pelos seus votos e dividimos a soma pelo total de votos do jogo. Uma pessoa pode avaliar mais de uma ficha. A ficha mais votada fornece o título e a capa.</p>
+      <p>Ordenamos pela média com toda a precisão disponível e usamos a ordem alfabética em empates exatos. Exibimos a nota com duas casas decimais. Remakes que recriam o jogo têm ficha própria. Ports e remasterizações entram com o original. DLCs, mods e coletâneas de jogos distintos ficam de fora.</p>
+      <p>A confiança mede o volume relativo de votos. Comparamos cada jogo com a mediana de até dez vizinhos acima e dez abaixo na classificação completa. Abra o percentual do jogo para ver a comparação.</p>
       <dl class="escala">
-        <div><dt>0%</dt><dd>Sem votos</dd></div>
-        <div><dt>25%</dt><dd>Metade dos votos da mediana</dd></div>
+        <div><dt>0%</dt><dd>Zero votos</dd></div>
+        <div><dt>25%</dt><dd>Metade da mediana dos vizinhos</dd></div>
         <div><dt>50%</dt><dd>O mesmo número de votos da mediana</dd></div>
         <div><dt>75%</dt><dd id="conf75">Ponto médio na escala logarítmica acima da mediana</dd></div>
         <div><dt>100%</dt><dd id="conf100">A maior proporção de votos do recorte</dd></div>
       </dl>
-      <p>Até 50%, o índice cresce na mesma proporção dos votos. Acima de 50%, cresce em escala logarítmica para distinguir jogos com volumes altos de avaliações.</p>
-      <p>Ports, remasterizações e edições do mesmo jogo aparecem juntas. A edição mais votada fornece o nome e a capa. A contagem soma avaliações, e uma mesma pessoa pode ter avaliado mais de uma edição. Remakes com mudanças substanciais têm entrada própria. A lista reúne jogos e exclui DLCs, mods e coletâneas de jogos distintos.</p>
-      <p id="escopo"></p>
+      <p>O índice cresce em linha reta até a mediana e em escala logarítmica acima dela. A posição depende exclusivamente da nota do jogo.</p>
     </details>
   </header>
-
-  <div class="filtros" id="filtros" hidden>
-    <div class="wrap controles">
-      <label class="controle-top">
-        Mostrar
-        <select id="top">
-          <option value="50">Top 50</option>
-          <option value="100" selected>Top 100</option>
-          <option value="200">Top 200</option>
-          <option value="tudo">Tudo</option>
-        </select>
-      </label>
+  <main id="ranking" tabindex="-1">
+    <div class="filtros" id="filtros" hidden>
+      <div class="wrap controles" role="search" aria-label="Buscar no ranking">
+        <label class="busca">
+          <span class="sr">Buscar em todos os jogos e edições</span>
+          <input id="busca" type="search" placeholder="Buscar jogo ou edição" autocomplete="off" maxlength="180" aria-controls="lista">
+        </label>
+        <label class="controle-top"><span class="sr">Tamanho da lista</span>
+          <select id="top" aria-controls="lista">
+            <option value="50">Top 50</option>
+            <option value="100">Top 100</option>
+            <option value="200">Top 200</option>
+            <option value="tudo" selected>Todos</option>
+          </select>
+        </label>
+      </div>
     </div>
-  </div>
-
-  <main class="wrap">
-    <p id="cont" role="status">Carregando ranking…</p>
-    <noscript>Ative o JavaScript para abrir o ranking.</noscript>
-    <ol id="lista" aria-label="Ranking de jogos" role="list"></ol>
-    <p id="fim" hidden><a href="#">Voltar ao topo ↑</a></p>
-    <footer class="creditos">Capas de <a href="https://www.igdb.com/">IGDB</a>, exibidas no Backloggd.</footer>
+    <div class="wrap">
+      <p id="cont" role="status">Carregando ranking…</p>
+      <noscript>Ative o JavaScript para abrir o ranking.</noscript>
+      <ol id="lista" aria-label="Ranking de jogos" role="list"></ol>
+      <button id="limpar" type="button" hidden>Limpar busca</button>
+      <div id="fim" hidden>
+        <button id="mais" type="button" hidden></button>
+        <a href="#inicio">Voltar ao topo ↑</a>
+      </div>
+      <footer class="creditos">Capas do <a href="https://www.igdb.com/">IGDB</a>.</footer>
+    </div>
   </main>
-
   <template id="linha">
     <li class="jogo">
-      <div class="pos posicao"></div>
-      <img class="capa" alt="" width="54" height="72" loading="lazy" decoding="async" hidden>
+      <div class="posicao"></div>
+      <img class="capa" alt="" width="60" height="80" loading="lazy" decoding="async" hidden>
       <div class="descricao">
+        <div class="ano"></div>
         <h2><a class="titulo"></a></h2>
-        <span class="ano" hidden></span>
-        <details class="edicoes" hidden>
-          <summary></summary>
-          <ul></ul>
-        </details>
       </div>
       <div class="amostra">
         <div class="contagem-votos"></div>
-        <div class="confianca"><span>Confiança</span> <strong class="percentual"></strong></div>
+        <details class="confianca">
+          <summary><span>Confiança</span> <strong class="percentual"></strong><span class="barra" aria-hidden="true"><i></i></span></summary>
+          <p></p>
+        </details>
       </div>
-      <div class="nota"><strong></strong><small>/ 5</small></div>
+      <div class="nota"><strong></strong><small> / 5</small></div>
+      <details class="edicoes" hidden>
+        <summary></summary>
+        <ul></ul>
+      </details>
     </li>
   </template>
 </body>

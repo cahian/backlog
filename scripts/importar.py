@@ -15,17 +15,23 @@ ORIGEM = "https://backloggd.com"
 URL_JOGO = re.compile(r"https://backloggd\.com/games/([a-z0-9.$-]+)/")
 CAPA_IGDB = re.compile(r"https://images\.igdb\.com/igdb/image/upload/t_[a-z0-9_]+/[a-z0-9]+\.jpg")
 EDICAO = re.compile(r"\b(port|remaster|expanded game|re-release|version)\b", re.I)
-EXTRA = re.compile(r"\b(expansion|dlc|mod|fork|add-on|addon)\b", re.I)
+EXTRA = re.compile(r"\b(expansion|dlc|mod|fork|add-on|addon|update)\b", re.I)
 COLETANEAS = {
     "ace-attorney-investigations-collection",
+    "anthology-of-the-killer",
     "batman-arkham-collection",
     "bioshock-the-collection",
     "castlevania-dominus-collection",
+    "castlevania-requiem-symphony-of-the-night-and-rondo-of-blood",
     "dark-souls-trilogy",
     "hitman-trilogy--1",
+    "hitman-world-of-assassination",
+    "higurashi-when-they-cry",
+    "higurashi-when-they-cry-kai",
     "kingdom-hearts-hd-1-dot-5-plus-2-dot-5-remix",
     "kingdom-hearts-hd-2-dot-5-remix",
     "kingdom-hearts-the-story-so-far",
+    "kingdom-hearts-all-in-one-package",
     "marvel-vs-capcom-fighting-collection-arcade-classics",
     "mass-effect-legendary-edition",
     "mass-effect-trilogy",
@@ -37,13 +43,28 @@ COLETANEAS = {
     "phoenix-wright-ace-attorney-trilogy-hd",
     "portal-companion-collection",
     "super-mario-all-stars-plus-super-mario-world",
+    "super-mario-galaxy-plus-super-mario-galaxy-2",
+    "sonic-x-shadow-generations",
+    "the-great-ace-attorney-chronicles",
     "the-ico-and-shadow-of-the-colossus-collection",
     "the-legend-of-zelda-collectors-edition",
     "the-orange-box",
     "the-walking-dead-the-telltale-definitive-series",
     "uncharted-legacy-of-thieves-collection",
+    "umineko-no-naku-koro-ni",
+    "umineko-no-naku-koro-ni-chiru",
+    "umineko-when-they-cry-answer-arcs",
+    "umineko-when-they-cry-question-arcs",
 }
-
+COMPLEMENTOS_AVULSOS = {
+    "alan-wake-ii-deluxe-upgrade", "alan-wake-2-deluxe-upgrade",
+    "cyberpunk-2077-2-dot-0-update", "the-witcher-3-wild-hunt-free-next-gen-update",
+}
+# A relação de origem destas fichas aponta para outro capítulo ou para a obra completa.
+RELACOES_DISTINTAS = {
+    ("street-fighter-iii-3rd-strike", "street-fighter-iii-2nd-impact-giant-attack"),
+    ("fate-slash-stay-night-realta-nua-heavens-feel", "fate-slash-stay-night-realta-nua"),
+}
 
 
 def ler_jogos(arquivo):
@@ -107,7 +128,9 @@ def agrupar_edicoes(grupos, registros):
     for jogo in registros:
         for relacao in jogo["relations"]:
             if EDICAO.search(relacao["tipo"] or "") and len(relacao["urls"]) == 1:
-                unir(slug_do_jogo(jogo["url"]), slug_do_jogo(relacao["urls"][0]))
+                par = slug_do_jogo(jogo["url"]), slug_do_jogo(relacao["urls"][0])
+                if par not in RELACOES_DISTINTAS:
+                    unir(*par)
 
     return {slug: raiz(slug) for slug in representantes.keys() | representantes.values()}
 
@@ -118,9 +141,10 @@ def ler_recorte(arquivo):
     total = recorte["total"]
     if total != len(registros):
         raise ValueError(f"Recorte incompleto: {len(registros)} de {total} entradas")
+    registros = [*registros, *recorte.get("complementares", [])]
     jogos = []
     slugs = set()
-    for registro in registros:
+    for i, registro in enumerate(registros):
         slug = slug_do_jogo(registro["url"])
         nota, votos, capa = (registro[chave] for chave in ("nota", "votos", "capa"))
         if slug in slugs or not 0.5 <= nota <= 5 or not isinstance(votos, int) or votos <= 0:
@@ -129,7 +153,7 @@ def ler_recorte(arquivo):
             raise ValueError(f"Capa inválida: {slug}")
         slugs.add(slug)
         extra = any(EXTRA.search(relacao["tipo"] or "") for relacao in registro["relations"])
-        if extra or slug in COLETANEAS:
+        if extra or slug in COLETANEAS or slug in COMPLEMENTOS_AVULSOS:
             continue
         jogos.append({
             "titulo": registro["titulo"],
@@ -138,7 +162,18 @@ def ler_recorte(arquivo):
             "votos": votos,
             "url": urljoin(ORIGEM, registro["url"]),
             "capa": capa,
+            "posFonte": i + 1 if i < total else None,
+            **({"remake": True} if any(r["tipo"] == "A remake of" for r in registro["relations"]) else {}),
         })
+    por_slug = {slug_do_jogo(j["url"]): j for j in jogos}
+    for edicao in recorte.get("edicoesIncluidas", []):
+        base = por_slug.get(slug_do_jogo(edicao["base"]))
+        alias = slug_do_jogo(edicao["url"])
+        if alias in slugs:
+            raise ValueError(f"Edição já contabilizada: {alias}")
+        slugs.add(alias)
+        if base:
+            base.setdefault("incluidas", []).append({"titulo": edicao["titulo"], "url": urljoin(ORIGEM, edicao["url"])})
     return jogos, registros, {"titulo": "Backloggd", "url": f"{ORIGEM}/games/lib/rating/", "data": recorte["data"]}, total
 
 
@@ -154,7 +189,13 @@ def importar(arquivo, top):
     por_slug = agrupar_edicoes(grupos, registros)
 
     jogos.sort(key=lambda j: (-j["nota"], j["titulo"].casefold(), j["url"]))
-    recorte = jogos[:top]
+    if registros:
+        candidatos = [j for j in jogos if j["posFonte"] is not None][:top]
+        familias = {por_slug.get(slug_do_jogo(j["url"])) for j in candidatos} - {None}
+        adicionais = [j for j in jogos if j["posFonte"] is None and por_slug.get(slug_do_jogo(j["url"])) in familias]
+        recorte = candidatos + adicionais
+    else:
+        recorte = jogos[:top]
     for posicao, jogo in enumerate(recorte, 1):
         jogo["pos"] = posicao
         slug = URL_JOGO.fullmatch(jogo["url"])[1]
@@ -180,7 +221,7 @@ def main():
     except (OSError, ValueError) as erro:
         parser.exit(1, f"{erro}\n")
     args.saida.write_text(json.dumps(dados, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(f'{len(dados["jogos"])} jogos de {dados["totalFonte"]} entradas com nota e votos.')
+    print(f'{len(dados["jogos"])} fichas independentes importadas. Recorte inicial de {dados["totalFonte"]} entradas.')
 
 
 if __name__ == "__main__":

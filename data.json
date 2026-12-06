@@ -13,6 +13,8 @@
       "votos": 14294,
       "url": "https://backloggd.com/games/the-legend-of-zelda-ocarina-of-time--1/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocv5r.jpg",
+      "posFonte": 1,
+      "remake": true,
       "pos": 1
     },
     {
@@ -22,6 +24,7 @@
       "votos": 5615,
       "url": "https://backloggd.com/games/bloodborne-game-of-the-year-edition/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4vui.jpg",
+      "posFonte": 2,
       "pos": 2,
       "grupo": "bloodborne-game-of-the-year-edition"
     },
@@ -32,6 +35,7 @@
       "votos": 9498,
       "url": "https://backloggd.com/games/metal-gear-solid-3-subsistence/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1vd6.jpg",
+      "posFonte": 3,
       "pos": 3,
       "grupo": "metal-gear-solid-3-subsistence"
     },
@@ -42,6 +46,8 @@
       "votos": 1191,
       "url": "https://backloggd.com/games/trails-in-the-sky-2nd-chapter/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobrhh.jpg",
+      "posFonte": 4,
+      "remake": true,
       "pos": 4
     },
     {
@@ -51,6 +57,7 @@
       "votos": 8410,
       "url": "https://backloggd.com/games/kingdom-hearts-ii-final-mix/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaevv.jpg",
+      "posFonte": 5,
       "pos": 5,
       "grupo": "kingdom-hearts-ii-final-mix"
     },
@@ -61,6 +68,7 @@
       "votos": 9297,
       "url": "https://backloggd.com/games/metal-gear-solid-3-snake-eater-hd-edition/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co98hv.jpg",
+      "posFonte": 6,
       "pos": 6,
       "grupo": "metal-gear-solid-3-subsistence"
     },
@@ -71,6 +79,13 @@
       "votos": 152508,
       "url": "https://backloggd.com/games/red-dead-redemption-2/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1q1f.jpg",
+      "posFonte": 7,
+      "incluidas": [
+        {
+          "titulo": "Red Dead Redemption II: Ultimate Edition",
+          "url": "https://backloggd.com/games/red-dead-redemption-ii-ultimate-edition/"
+        }
+      ],
       "pos": 7,
       "grupo": "red-dead-redemption-ii-ultimate-edition"
     },
@@ -81,6 +96,7 @@
       "votos": 1416,
       "url": "https://backloggd.com/games/metal-gear-solid-3-snake-eater-master-collection-version--3/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobl5l.jpg",
+      "posFonte": 8,
       "pos": 8,
       "grupo": "metal-gear-solid-3-subsistence"
     },
@@ -91,6 +107,7 @@
       "votos": 75096,
       "url": "https://backloggd.com/games/baldurs-gate-iii/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co670h.jpg",
+      "posFonte": 9,
       "pos": 9
     },
     {
@@ -100,6 +117,7 @@
       "votos": 36286,
       "url": "https://backloggd.com/games/silent-hill-2/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2vyg.jpg",
+      "posFonte": 11,
       "pos": 10,
       "grupo": "silent-hill-2"
     },
@@ -110,18 +128,9 @@
       "votos": 27969,
       "url": "https://backloggd.com/games/metal-gear-solid-3-snake-eater/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5ei5.jpg",
+      "posFonte": 12,
       "pos": 11,
       "grupo": "metal-gear-solid-3-subsistence"
-    },
-    {
-      "titulo": "Umineko no Naku Koro ni Chiru",
-      "ano": "2011",
-      "nota": 4.61281868000953,
-      "votos": 4197,
-      "url": "https://backloggd.com/games/umineko-no-naku-koro-ni-chiru/",
-      "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4szy.jpg",
-      "pos": 12,
-      "grupo": "umineko-no-naku-koro-ni-chiru"
     },
     {
       "titulo": "The Legend of Zelda: Breath of the Wild - Nintendo Switch 2 Edition",
@@ -130,7 +139,8 @@
       "votos": 2277,
       "url": "https://backloggd.com/games/the-legend-of-zelda-breath-of-the-wild-nintendo-switch-2-edition/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob9oy.jpg",
-      "pos": 13,
+      "posFonte": 14,
+      "pos": 12,
       "grupo": "the-legend-of-zelda-breath-of-the-wild-nintendo-switch-2-edition"
     },
     {
@@ -140,7 +150,8 @@
       "votos": 6642,
       "url": "https://backloggd.com/games/kingdom-hearts-ii-final-mix--1/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8m1s.jpg",
-      "pos": 14,
+      "posFonte": 15,
+      "pos": 13,
       "grupo": "kingdom-hearts-ii-final-mix"
     },
     {
@@ -150,7 +161,8 @@
       "votos": 37423,
       "url": "https://backloggd.com/games/disco-elysium-the-final-cut/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2ve1.jpg",
-      "pos": 15,
+      "posFonte": 16,
+      "pos": 14,
       "grupo": "disco-elysium-the-final-cut"
     },
     {
@@ -160,7 +172,8 @@
       "votos": 9616,
       "url": "https://backloggd.com/games/cyberpunk-2077-ultimate-edition/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocste.jpg",
-      "pos": 16,
+      "posFonte": 17,
+      "pos": 15,
       "grupo": "cyberpunk-2077-and-phantom-liberty-bundle"
     },
     {
@@ -170,7 +183,8 @@
       "votos": 1903,
       "url": "https://backloggd.com/games/ace-combat-8-wings-of-theve/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob0h1.jpg",
-      "pos": 17
+      "posFonte": 18,
+      "pos": 16
     },
     {
       "titulo": "Outer Wilds",
@@ -179,7 +193,14 @@
       "votos": 48074,
       "url": "https://backloggd.com/games/outer-wilds/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co65ac.jpg",
-      "pos": 18,
+      "posFonte": 19,
+      "incluidas": [
+        {
+          "titulo": "Outer Wilds: Archaeologist Edition",
+          "url": "https://backloggd.com/games/outer-wilds-archaeologist-edition/"
+        }
+      ],
+      "pos": 17,
       "grupo": "outer-wilds-archaeologist-edition"
     },
     {
@@ -189,7 +210,8 @@
       "votos": 1742,
       "url": "https://backloggd.com/games/metal-gear-solid-2-sons-of-liberty-master-collection-version--2/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobs3o.jpg",
-      "pos": 19,
+      "posFonte": 20,
+      "pos": 18,
       "grupo": "metal-gear-solid-2-sons-of-liberty"
     },
     {
@@ -199,7 +221,8 @@
       "votos": 12445,
       "url": "https://backloggd.com/games/mother-3/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa3qi.jpg",
-      "pos": 20
+      "posFonte": 22,
+      "pos": 19
     },
     {
       "titulo": "Grand Theft Auto VI",
@@ -208,7 +231,8 @@
       "votos": 5811,
       "url": "https://backloggd.com/games/grand-theft-auto-vi/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocv1v.jpg",
-      "pos": 21
+      "posFonte": 23,
+      "pos": 20
     },
     {
       "titulo": "Clair Obscur: Expedition 33",
@@ -217,7 +241,8 @@
       "votos": 92774,
       "url": "https://backloggd.com/games/clair-obscur-expedition-33/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9gam.jpg",
-      "pos": 22
+      "posFonte": 24,
+      "pos": 21
     },
     {
       "titulo": "Kingdom Hearts II Final Mix+",
@@ -226,7 +251,8 @@
       "votos": 1206,
       "url": "https://backloggd.com/games/kingdom-hearts-ii-final-mix-plus/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co30ss.jpg",
-      "pos": 23,
+      "posFonte": 25,
+      "pos": 22,
       "grupo": "kingdom-hearts-ii-final-mix"
     },
     {
@@ -236,7 +262,8 @@
       "votos": 18632,
       "url": "https://backloggd.com/games/disco-elysium/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1sfj.jpg",
-      "pos": 24,
+      "posFonte": 26,
+      "pos": 23,
       "grupo": "disco-elysium-the-final-cut"
     },
     {
@@ -246,7 +273,14 @@
       "votos": 150899,
       "url": "https://backloggd.com/games/elden-ring/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4jni.jpg",
-      "pos": 25,
+      "posFonte": 28,
+      "incluidas": [
+        {
+          "titulo": "Elden Ring: Shadow of the Erdtree Edition",
+          "url": "https://backloggd.com/games/elden-ring-shadow-of-the-erdtree-edition/"
+        }
+      ],
+      "pos": 24,
       "grupo": "elden-ring-shadow-of-the-erdtree-edition"
     },
     {
@@ -256,7 +290,8 @@
       "votos": 15605,
       "url": "https://backloggd.com/games/kingdom-come-deliverance-ii/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8qmv.jpg",
-      "pos": 26
+      "posFonte": 31,
+      "pos": 25
     },
     {
       "titulo": "Fallout: New Vegas - Ultimate Edition",
@@ -265,7 +300,8 @@
       "votos": 7376,
       "url": "https://backloggd.com/games/fallout-new-vegas-ultimate-edition/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1ybz.jpg",
-      "pos": 27,
+      "posFonte": 32,
+      "pos": 26,
       "grupo": "fallout-new-vegas-ultimate-edition"
     },
     {
@@ -275,7 +311,8 @@
       "votos": 6620,
       "url": "https://backloggd.com/games/metal-gear-solid-2-substance/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5eg1.jpg",
-      "pos": 28,
+      "posFonte": 33,
+      "pos": 27,
       "grupo": "metal-gear-solid-2-sons-of-liberty"
     },
     {
@@ -285,7 +322,8 @@
       "votos": 3264,
       "url": "https://backloggd.com/games/the-great-ace-attorney-2-resolve/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob9su.jpg",
-      "pos": 29
+      "posFonte": 34,
+      "pos": 28
     },
     {
       "titulo": "Chrono Trigger",
@@ -294,7 +332,8 @@
       "votos": 6137,
       "url": "https://backloggd.com/games/chrono-trigger--1/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobzr6.jpg",
-      "pos": 30,
+      "posFonte": 35,
+      "pos": 29,
       "grupo": "chrono-trigger--2"
     },
     {
@@ -304,7 +343,8 @@
       "votos": 8278,
       "url": "https://backloggd.com/games/half-life-alyx/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co87vg.jpg",
-      "pos": 31
+      "posFonte": 36,
+      "pos": 30
     },
     {
       "titulo": "Bloodborne",
@@ -313,7 +353,18 @@
       "votos": 76225,
       "url": "https://backloggd.com/games/bloodborne/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob99l.jpg",
-      "pos": 32,
+      "posFonte": 37,
+      "incluidas": [
+        {
+          "titulo": "Bloodborne: Complete Edition Bundle",
+          "url": "https://backloggd.com/games/bloodborne-complete-edition-bundle/"
+        },
+        {
+          "titulo": "Bloodborne: The Old Hunters Edition",
+          "url": "https://backloggd.com/games/bloodborne-the-old-hunters-edition/"
+        }
+      ],
+      "pos": 31,
       "grupo": "bloodborne-game-of-the-year-edition"
     },
     {
@@ -323,7 +374,8 @@
       "votos": 20744,
       "url": "https://backloggd.com/games/chrono-trigger/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3plw.jpg",
-      "pos": 33,
+      "posFonte": 38,
+      "pos": 32,
       "grupo": "chrono-trigger--2"
     },
     {
@@ -333,7 +385,8 @@
       "votos": 1899,
       "url": "https://backloggd.com/games/ace-attorney-investigations-2-prosecutors-gambit/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob7ub.jpg",
-      "pos": 34,
+      "posFonte": 39,
+      "pos": 33,
       "grupo": "gyakuten-kenji-2"
     },
     {
@@ -343,7 +396,8 @@
       "votos": 7824,
       "url": "https://backloggd.com/games/metal-gear-solid-2-sons-of-liberty-hd-edition/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co982l.jpg",
-      "pos": 35,
+      "posFonte": 40,
+      "pos": 34,
       "grupo": "metal-gear-solid-2-sons-of-liberty"
     },
     {
@@ -353,8 +407,9 @@
       "votos": 50007,
       "url": "https://backloggd.com/games/the-last-of-us-part-i/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa1gq.jpg",
-      "pos": 36,
-      "grupo": "the-last-of-us-part-i"
+      "posFonte": 41,
+      "remake": true,
+      "pos": 35
     },
     {
       "titulo": "Hollow Knight: Silksong",
@@ -363,7 +418,8 @@
       "votos": 56824,
       "url": "https://backloggd.com/games/hollow-knight-silksong/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobebu.jpg",
-      "pos": 37
+      "posFonte": 42,
+      "pos": 36
     },
     {
       "titulo": "Castlevania: Symphony of the Night",
@@ -372,7 +428,8 @@
       "votos": 1426,
       "url": "https://backloggd.com/games/castlevania-symphony-of-the-night--3/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5zoi.jpg",
-      "pos": 38,
+      "posFonte": 44,
+      "pos": 37,
       "grupo": "castlevania-symphony-of-the-night--2"
     },
     {
@@ -382,7 +439,8 @@
       "votos": 1737,
       "url": "https://backloggd.com/games/castlevania-symphony-of-the-night--2/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa6ie.jpg",
-      "pos": 39,
+      "posFonte": 45,
+      "pos": 38,
       "grupo": "castlevania-symphony-of-the-night--2"
     },
     {
@@ -392,7 +450,8 @@
       "votos": 22338,
       "url": "https://backloggd.com/games/deltarune/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9m71.jpg",
-      "pos": 40
+      "posFonte": 46,
+      "pos": 39
     },
     {
       "titulo": "Dark Souls III: Deluxe Edition",
@@ -401,7 +460,8 @@
       "votos": 1711,
       "url": "https://backloggd.com/games/dark-souls-iii-deluxe-edition/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co22hn.jpg",
-      "pos": 41,
+      "posFonte": 47,
+      "pos": 40,
       "grupo": "dark-souls-iii-the-fire-fades-edition"
     },
     {
@@ -411,7 +471,8 @@
       "votos": 4900,
       "url": "https://backloggd.com/games/resident-evil-4-ultimate-hd-edition/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2nxi.jpg",
-      "pos": 42,
+      "posFonte": 48,
+      "pos": 41,
       "grupo": "resident-evil-4-ultimate-hd-edition"
     },
     {
@@ -421,7 +482,8 @@
       "votos": 30686,
       "url": "https://backloggd.com/games/metal-gear-solid-2-sons-of-liberty/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5e1c.jpg",
-      "pos": 43,
+      "posFonte": 49,
+      "pos": 42,
       "grupo": "metal-gear-solid-2-sons-of-liberty"
     },
     {
@@ -431,7 +493,8 @@
       "votos": 71699,
       "url": "https://backloggd.com/games/sekiro-shadows-die-twice/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2a23.jpg",
-      "pos": 44,
+      "posFonte": 50,
+      "pos": 43,
       "grupo": "sekiro-shadows-die-twice-game-of-the-year-edition"
     },
     {
@@ -441,7 +504,8 @@
       "votos": 4681,
       "url": "https://backloggd.com/games/the-legend-of-heroes-trails-to-azure/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob8gl.jpg",
-      "pos": 45,
+      "posFonte": 52,
+      "pos": 44,
       "grupo": "the-legend-of-heroes-ao-no-kiseki"
     },
     {
@@ -451,18 +515,9 @@
       "votos": 1385,
       "url": "https://backloggd.com/games/silent-hill-2--2/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5wkr.jpg",
-      "pos": 46,
+      "posFonte": 53,
+      "pos": 45,
       "grupo": "silent-hill-2"
-    },
-    {
-      "titulo": "Umineko no Naku Koro ni",
-      "ano": "2010",
-      "nota": 4.494738819992484,
-      "votos": 5322,
-      "url": "https://backloggd.com/games/umineko-no-naku-koro-ni/",
-      "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobw5j.jpg",
-      "pos": 47,
-      "grupo": "umineko-no-naku-koro-ni"
     },
     {
       "titulo": "The House in Fata Morgana: Dreams of the Revenants Edition",
@@ -471,7 +526,8 @@
       "votos": 1237,
       "url": "https://backloggd.com/games/the-house-in-fata-morgana-dreams-of-the-revenants-edition/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobf78.jpg",
-      "pos": 48,
+      "posFonte": 55,
+      "pos": 46,
       "grupo": "the-house-in-fata-morgana-dreams-of-the-revenants-edition"
     },
     {
@@ -481,7 +537,8 @@
       "votos": 1676,
       "url": "https://backloggd.com/games/the-legend-of-zelda-tears-of-the-kingdom-nintendo-switch-2-edition/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/coav5n.jpg",
-      "pos": 49,
+      "posFonte": 56,
+      "pos": 47,
       "grupo": "the-legend-of-zelda-tears-of-the-kingdom-nintendo-switch-2-edition"
     },
     {
@@ -491,7 +548,8 @@
       "votos": 2238,
       "url": "https://backloggd.com/games/phoenix-wright-ace-attorney-trials-and-tribulations--1/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob8eo.jpg",
-      "pos": 50,
+      "posFonte": 57,
+      "pos": 48,
       "grupo": "gyakuten-saiban-3"
     },
     {
@@ -501,7 +559,9 @@
       "votos": 2929,
       "url": "https://backloggd.com/games/cuphead-and-the-delicious-last-course/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9kwv.jpg",
-      "pos": 51
+      "posFonte": 58,
+      "pos": 49,
+      "grupo": "cuphead"
     },
     {
       "titulo": "Persona 5 Royal",
@@ -510,7 +570,18 @@
       "votos": 73466,
       "url": "https://backloggd.com/games/persona-5-royal/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/coclf1.jpg",
-      "pos": 52,
+      "posFonte": 61,
+      "incluidas": [
+        {
+          "titulo": "Persona 5 Royal: Launch Edition",
+          "url": "https://backloggd.com/games/persona-5-royal-launch-edition/"
+        },
+        {
+          "titulo": "Persona 5 Royal: Phantom Thieves Edition",
+          "url": "https://backloggd.com/games/persona-5-royal-phantom-thieves-edition/"
+        }
+      ],
+      "pos": 50,
       "grupo": "persona-5"
     },
     {
@@ -520,7 +591,8 @@
       "votos": 5159,
       "url": "https://backloggd.com/games/dark-souls-iii-the-fire-fades-edition/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4990.jpg",
-      "pos": 53,
+      "posFonte": 62,
+      "pos": 51,
       "grupo": "dark-souls-iii-the-fire-fades-edition"
     },
     {
@@ -530,18 +602,9 @@
       "votos": 1585,
       "url": "https://backloggd.com/games/higurashi-when-they-cry-hou-ch-dot-6-tsumihoroboshi/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co295q.jpg",
-      "pos": 54,
-      "grupo": "higurashi-when-they-cry-kai"
-    },
-    {
-      "titulo": "Higurashi When They Cry Kai",
-      "ano": "2010",
-      "nota": 4.479868529170091,
-      "votos": 1217,
-      "url": "https://backloggd.com/games/higurashi-when-they-cry-kai/",
-      "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6znu.jpg",
-      "pos": 55,
-      "grupo": "higurashi-when-they-cry-kai"
+      "posFonte": 63,
+      "pos": 52,
+      "grupo": "higurashi-no-naku-koro-ni-ch-dot-6-tsumihoroboshi-hen"
     },
     {
       "titulo": "Resident Evil 4",
@@ -550,7 +613,15 @@
       "votos": 94043,
       "url": "https://backloggd.com/games/resident-evil-4--1/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6bo0.jpg",
-      "pos": 56,
+      "posFonte": 65,
+      "remake": true,
+      "incluidas": [
+        {
+          "titulo": "Resident Evil 4: Deluxe Edition",
+          "url": "https://backloggd.com/games/resident-evil-4-deluxe-edition/"
+        }
+      ],
+      "pos": 53,
       "grupo": "resident-evil-4--1"
     },
     {
@@ -560,7 +631,8 @@
       "votos": 20440,
       "url": "https://backloggd.com/games/resident-evil-4--2/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2wki.jpg",
-      "pos": 57,
+      "posFonte": 66,
+      "pos": 54,
       "grupo": "resident-evil-4-ultimate-hd-edition"
     },
     {
@@ -570,7 +642,8 @@
       "votos": 29169,
       "url": "https://backloggd.com/games/astro-bot/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/coba3k.jpg",
-      "pos": 58
+      "posFonte": 67,
+      "pos": 55
     },
     {
       "titulo": "Utawarerumono: Mask of Truth",
@@ -579,7 +652,8 @@
       "votos": 1113,
       "url": "https://backloggd.com/games/utawarerumono-mask-of-truth/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1w6v.jpg",
-      "pos": 59
+      "posFonte": 68,
+      "pos": 56
     },
     {
       "titulo": "The Legend of Zelda: Majora's Mask",
@@ -588,7 +662,9 @@
       "votos": 35264,
       "url": "https://backloggd.com/games/the-legend-of-zelda-majora-s-mask/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3pah.jpg",
-      "pos": 60
+      "posFonte": 69,
+      "pos": 57,
+      "grupo": "the-legend-of-zelda-majora-s-mask"
     },
     {
       "titulo": "Chrono Trigger",
@@ -597,7 +673,8 @@
       "votos": 3146,
       "url": "https://backloggd.com/games/chrono-trigger--3/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co87df.jpg",
-      "pos": 61,
+      "posFonte": 70,
+      "pos": 58,
       "grupo": "chrono-trigger--2"
     },
     {
@@ -607,16 +684,8 @@
       "votos": 117482,
       "url": "https://backloggd.com/games/portal-2/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1rs4.jpg",
-      "pos": 62
-    },
-    {
-      "titulo": "The Great Ace Attorney Chronicles",
-      "ano": "2021",
-      "nota": 4.470520799213888,
-      "votos": 6108,
-      "url": "https://backloggd.com/games/the-great-ace-attorney-chronicles/",
-      "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2ylx.jpg",
-      "pos": 63
+      "posFonte": 72,
+      "pos": 59
     },
     {
       "titulo": "Silent Hill 2: Restless Dreams",
@@ -625,7 +694,8 @@
       "votos": 1827,
       "url": "https://backloggd.com/games/silent-hill-2-restless-dreams--1/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3weh.jpg",
-      "pos": 64,
+      "posFonte": 74,
+      "pos": 60,
       "grupo": "silent-hill-2"
     },
     {
@@ -635,7 +705,8 @@
       "votos": 54648,
       "url": "https://backloggd.com/games/the-legend-of-zelda-ocarina-of-time/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3nnx.jpg",
-      "pos": 65,
+      "posFonte": 75,
+      "pos": 61,
       "grupo": "the-legend-of-zelda-ocarina-of-time-3d"
     },
     {
@@ -645,7 +716,8 @@
       "votos": 129245,
       "url": "https://backloggd.com/games/the-legend-of-zelda-breath-of-the-wild/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3p2d.jpg",
-      "pos": 66,
+      "posFonte": 76,
+      "pos": 62,
       "grupo": "the-legend-of-zelda-breath-of-the-wild-nintendo-switch-2-edition"
     },
     {
@@ -655,7 +727,8 @@
       "votos": 12448,
       "url": "https://backloggd.com/games/phoenix-wright-ace-attorney-trials-and-tribulations/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5z8u.jpg",
-      "pos": 67,
+      "posFonte": 77,
+      "pos": 63,
       "grupo": "gyakuten-saiban-3"
     },
     {
@@ -665,7 +738,8 @@
       "votos": 1716,
       "url": "https://backloggd.com/games/nier-automata-become-as-gods-edition/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2yg9.jpg",
-      "pos": 68,
+      "posFonte": 80,
+      "pos": 64,
       "grupo": "nier-automata-the-end-of-yorha-edition"
     },
     {
@@ -675,7 +749,8 @@
       "votos": 3154,
       "url": "https://backloggd.com/games/nier-automata-the-end-of-yorha-edition/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5jbj.jpg",
-      "pos": 69,
+      "posFonte": 81,
+      "pos": 65,
       "grupo": "nier-automata-the-end-of-yorha-edition"
     },
     {
@@ -685,7 +760,8 @@
       "votos": 19791,
       "url": "https://backloggd.com/games/the-last-of-us-part-ii-remastered/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa1gr.jpg",
-      "pos": 70,
+      "posFonte": 82,
+      "pos": 66,
       "grupo": "the-last-of-us-part-ii"
     },
     {
@@ -695,7 +771,8 @@
       "votos": 28351,
       "url": "https://backloggd.com/games/shadow-of-the-colossus/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1ozz.jpg",
-      "pos": 71,
+      "posFonte": 83,
+      "pos": 67,
       "grupo": "shadow-of-the-colossus"
     },
     {
@@ -705,7 +782,8 @@
       "votos": 3048,
       "url": "https://backloggd.com/games/gyakuten-kenji-2/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9ov1.jpg",
-      "pos": 72,
+      "posFonte": 84,
+      "pos": 68,
       "grupo": "gyakuten-kenji-2"
     },
     {
@@ -715,7 +793,8 @@
       "votos": 36815,
       "url": "https://backloggd.com/games/resident-evil-4/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2wk8.jpg",
-      "pos": 73,
+      "posFonte": 85,
+      "pos": 69,
       "grupo": "resident-evil-4-ultimate-hd-edition"
     },
     {
@@ -725,7 +804,8 @@
       "votos": 2649,
       "url": "https://backloggd.com/games/resident-evil-4-wii-edition/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co20ch.jpg",
-      "pos": 74,
+      "posFonte": 86,
+      "pos": 70,
       "grupo": "resident-evil-4-ultimate-hd-edition"
     },
     {
@@ -735,7 +815,8 @@
       "votos": 25093,
       "url": "https://backloggd.com/games/castlevania-symphony-of-the-night/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co53m8.jpg",
-      "pos": 75,
+      "posFonte": 87,
+      "pos": 71,
       "grupo": "castlevania-symphony-of-the-night--2"
     },
     {
@@ -745,7 +826,8 @@
       "votos": 6363,
       "url": "https://backloggd.com/games/the-legend-of-heroes-trails-in-the-sky-sc/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co74em.jpg",
-      "pos": 76
+      "posFonte": 88,
+      "pos": 72
     },
     {
       "titulo": "The Last of Us Remastered",
@@ -754,8 +836,9 @@
       "votos": 39594,
       "url": "https://backloggd.com/games/the-last-of-us-remastered/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5zks.jpg",
-      "pos": 77,
-      "grupo": "the-last-of-us-part-i"
+      "posFonte": 89,
+      "pos": 73,
+      "grupo": "the-last-of-us"
     },
     {
       "titulo": "Shadow of the Colossus",
@@ -764,7 +847,8 @@
       "votos": 4138,
       "url": "https://backloggd.com/games/shadow-of-the-colossus--2/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2ijk.jpg",
-      "pos": 78,
+      "posFonte": 90,
+      "pos": 74,
       "grupo": "shadow-of-the-colossus"
     },
     {
@@ -774,7 +858,8 @@
       "votos": 3863,
       "url": "https://backloggd.com/games/mass-effect-2--1/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6dqa.jpg",
-      "pos": 79,
+      "posFonte": 91,
+      "pos": 75,
       "grupo": "mass-effect-2--1"
     },
     {
@@ -784,7 +869,8 @@
       "votos": 28152,
       "url": "https://backloggd.com/games/mass-effect-2/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co20ac.jpg",
-      "pos": 80,
+      "posFonte": 93,
+      "pos": 76,
       "grupo": "mass-effect-2--1"
     },
     {
@@ -794,7 +880,8 @@
       "votos": 24339,
       "url": "https://backloggd.com/games/kingdom-hearts-ii/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co30t1.jpg",
-      "pos": 81,
+      "posFonte": 95,
+      "pos": 77,
       "grupo": "kingdom-hearts-ii-final-mix"
     },
     {
@@ -804,7 +891,8 @@
       "votos": 1304,
       "url": "https://backloggd.com/games/final-fantasy-ix--3/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob2dk.jpg",
-      "pos": 82,
+      "posFonte": 96,
+      "pos": 78,
       "grupo": "final-fantasy-ix--3"
     },
     {
@@ -814,7 +902,8 @@
       "votos": 1387,
       "url": "https://backloggd.com/games/fate-slash-stay-night-remastered/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8mt8.jpg",
-      "pos": 83,
+      "posFonte": 97,
+      "pos": 79,
       "grupo": "fate-slash-stay-night"
     },
     {
@@ -824,7 +913,8 @@
       "votos": 7332,
       "url": "https://backloggd.com/games/ghost-trick-phantom-detective/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2yj9.jpg",
-      "pos": 84,
+      "posFonte": 98,
+      "pos": 80,
       "grupo": "ghost-trick-phantom-detective"
     },
     {
@@ -834,8 +924,9 @@
       "votos": 644,
       "url": "https://backloggd.com/games/umineko-no-naku-koro-ni-chiru-episode-7-requiem-of-the-golden-witch/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co78le.jpg",
-      "pos": 85,
-      "grupo": "umineko-no-naku-koro-ni-chiru"
+      "posFonte": 99,
+      "pos": 81,
+      "grupo": "umineko-no-naku-koro-ni-chiru-episode-7-requiem-of-the-golden-witch"
     },
     {
       "titulo": "Alan Wake II",
@@ -844,7 +935,14 @@
       "votos": 30737,
       "url": "https://backloggd.com/games/alan-wake-ii/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6jar.jpg",
-      "pos": 86,
+      "posFonte": 100,
+      "incluidas": [
+        {
+          "titulo": "Alan Wake II: Deluxe Edition",
+          "url": "https://backloggd.com/games/alan-wake-ii-deluxe-edition/"
+        }
+      ],
+      "pos": 82,
       "grupo": "alan-wake-ii-deluxe-edition"
     },
     {
@@ -854,7 +952,8 @@
       "votos": 17974,
       "url": "https://backloggd.com/games/resident-evil-4--3/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobsxl.jpg",
-      "pos": 87,
+      "posFonte": 101,
+      "pos": 83,
       "grupo": "resident-evil-4-ultimate-hd-edition"
     },
     {
@@ -864,7 +963,14 @@
       "votos": 50045,
       "url": "https://backloggd.com/games/yakuza-0/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co252x.jpg",
-      "pos": 88,
+      "posFonte": 102,
+      "incluidas": [
+        {
+          "titulo": "Yakuza 0: Digital Deluxe Edition",
+          "url": "https://backloggd.com/games/yakuza-0-digital-deluxe-edition/"
+        }
+      ],
+      "pos": 84,
       "grupo": "yakuza-0-digital-deluxe-edition"
     },
     {
@@ -874,7 +980,8 @@
       "votos": 14062,
       "url": "https://backloggd.com/games/paper-mario-the-thousand-year-door/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co25us.jpg",
-      "pos": 89
+      "posFonte": 103,
+      "pos": 85
     },
     {
       "titulo": "Final Fantasy VI",
@@ -883,7 +990,8 @@
       "votos": 1019,
       "url": "https://backloggd.com/games/final-fantasy-vi--4/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8kxj.jpg",
-      "pos": 90,
+      "posFonte": 104,
+      "pos": 86,
       "grupo": "final-fantasy-iii--7"
     },
     {
@@ -893,7 +1001,8 @@
       "votos": 131042,
       "url": "https://backloggd.com/games/hollow-knight/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobfzp.jpg",
-      "pos": 91
+      "posFonte": 105,
+      "pos": 87
     },
     {
       "titulo": "The House in Fata Morgana",
@@ -902,7 +1011,8 @@
       "votos": 5109,
       "url": "https://backloggd.com/games/the-house-in-fata-morgana/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co23cn.jpg",
-      "pos": 92,
+      "posFonte": 106,
+      "pos": 88,
       "grupo": "the-house-in-fata-morgana-dreams-of-the-revenants-edition"
     },
     {
@@ -912,7 +1022,8 @@
       "votos": 2294,
       "url": "https://backloggd.com/games/heroes-of-might-and-magic-iii-complete/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co218t.jpg",
-      "pos": 93,
+      "posFonte": 107,
+      "pos": 89,
       "grupo": "heroes-of-might-and-magic-iii-complete"
     },
     {
@@ -922,7 +1033,8 @@
       "votos": 1650,
       "url": "https://backloggd.com/games/the-legend-of-heroes-trails-beyond-the-horizon--1/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobjgs.jpg",
-      "pos": 94
+      "posFonte": 108,
+      "pos": 90
     },
     {
       "titulo": "Devil May Cry 3: Dante's Awakening - Special Edition",
@@ -931,7 +1043,8 @@
       "votos": 17249,
       "url": "https://backloggd.com/games/devil-may-cry-3-dantes-awakening-special-edition/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5tkl.jpg",
-      "pos": 95,
+      "posFonte": 109,
+      "pos": 91,
       "grupo": "devil-may-cry-3-dantes-awakening-special-edition"
     },
     {
@@ -941,16 +1054,8 @@
       "votos": 1859,
       "url": "https://backloggd.com/games/full-metal-daemon-muramasa/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaxh8.jpg",
-      "pos": 96
-    },
-    {
-      "titulo": "Super Mario Galaxy + Super Mario Galaxy 2",
-      "ano": "2025",
-      "nota": 4.418947493823621,
-      "votos": 560,
-      "url": "https://backloggd.com/games/super-mario-galaxy-plus-super-mario-galaxy-2/",
-      "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/coavv6.jpg",
-      "pos": 97
+      "posFonte": 110,
+      "pos": 92
     },
     {
       "titulo": "Persona 4 Golden",
@@ -959,7 +1064,8 @@
       "votos": 26696,
       "url": "https://backloggd.com/games/persona-4-golden--1/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc4k1.jpg",
-      "pos": 98,
+      "posFonte": 112,
+      "pos": 93,
       "grupo": "persona-4"
     },
     {
@@ -969,7 +1075,8 @@
       "votos": 8538,
       "url": "https://backloggd.com/games/deus-ex/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocc3x.jpg",
-      "pos": 99,
+      "posFonte": 113,
+      "pos": 94,
       "grupo": "deus-ex"
     },
     {
@@ -979,7 +1086,8 @@
       "votos": 6687,
       "url": "https://backloggd.com/games/final-fantasy-vi--2/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6ple.jpg",
-      "pos": 100,
+      "posFonte": 114,
+      "pos": 95,
       "grupo": "final-fantasy-iii--7"
     },
     {
@@ -989,7 +1097,8 @@
       "votos": 16085,
       "url": "https://backloggd.com/games/death-stranding-2-on-the-beach/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9ipx.jpg",
-      "pos": 101
+      "posFonte": 115,
+      "pos": 96
     },
     {
       "titulo": "Library of Ruina",
@@ -998,7 +1107,8 @@
       "votos": 3438,
       "url": "https://backloggd.com/games/library-of-ruina/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8z9s.jpg",
-      "pos": 102
+      "posFonte": 116,
+      "pos": 97
     },
     {
       "titulo": "Xenosaga Episode III: Also sprach Zarathustra",
@@ -1007,16 +1117,8 @@
       "votos": 1993,
       "url": "https://backloggd.com/games/xenosaga-episode-iii-also-sprach-zarathustra/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3fe3.jpg",
-      "pos": 103
-    },
-    {
-      "titulo": "Anthology of the Killer",
-      "ano": "2024",
-      "nota": 4.412524850894632,
-      "votos": 1006,
-      "url": "https://backloggd.com/games/anthology-of-the-killer/",
-      "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co93qy.jpg",
-      "pos": 104
+      "posFonte": 117,
+      "pos": 98
     },
     {
       "titulo": "The Legend of Zelda: Ocarina of Time 3D",
@@ -1025,7 +1127,15 @@
       "votos": 29290,
       "url": "https://backloggd.com/games/the-legend-of-zelda-ocarina-of-time-3d/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co600u.jpg",
-      "pos": 105,
+      "posFonte": 119,
+      "remake": true,
+      "incluidas": [
+        {
+          "titulo": "The Legend of Zelda Ocarina of Time 3D: First Edition",
+          "url": "https://backloggd.com/games/the-legend-of-zelda-ocarina-of-time-3d-first-edition/"
+        }
+      ],
+      "pos": 99,
       "grupo": "the-legend-of-zelda-ocarina-of-time-3d"
     },
     {
@@ -1035,7 +1145,8 @@
       "votos": 2577,
       "url": "https://backloggd.com/games/super-mario-galaxy-2--1/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/coag5x.jpg",
-      "pos": 106,
+      "posFonte": 120,
+      "pos": 100,
       "grupo": "super-mario-galaxy-2--1"
     },
     {
@@ -1045,7 +1156,8 @@
       "votos": 64166,
       "url": "https://backloggd.com/games/super-mario-galaxy/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co21ro.jpg",
-      "pos": 107,
+      "posFonte": 122,
+      "pos": 101,
       "grupo": "super-mario-galaxy--3"
     },
     {
@@ -1055,7 +1167,8 @@
       "votos": 8191,
       "url": "https://backloggd.com/games/devil-may-cry-3-dantes-awakening-special-edition--2/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5mue.jpg",
-      "pos": 108,
+      "posFonte": 123,
+      "pos": 102,
       "grupo": "devil-may-cry-3-dantes-awakening-special-edition"
     },
     {
@@ -1065,8 +1178,10 @@
       "votos": 214,
       "url": "https://backloggd.com/games/umineko-no-naku-koro-ni-episode-7-requiem-of-the-golden-witch/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co78nj.jpg",
-      "pos": 109,
-      "grupo": "umineko-no-naku-koro-ni-chiru"
+      "posFonte": 124,
+      "remake": true,
+      "pos": 103,
+      "grupo": "umineko-no-naku-koro-ni-chiru-episode-7-requiem-of-the-golden-witch"
     },
     {
       "titulo": "Tsukihime: A Piece of Blue Glass Moon",
@@ -1075,7 +1190,9 @@
       "votos": 1789,
       "url": "https://backloggd.com/games/tsukihime-a-piece-of-blue-glass-moon/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7edq.jpg",
-      "pos": 110
+      "posFonte": 125,
+      "remake": true,
+      "pos": 104
     },
     {
       "titulo": "Final Fantasy VI Advance",
@@ -1084,7 +1201,8 @@
       "votos": 1888,
       "url": "https://backloggd.com/games/final-fantasy-vi-advance/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2yh2.jpg",
-      "pos": 111,
+      "posFonte": 126,
+      "pos": 105,
       "grupo": "final-fantasy-iii--7"
     },
     {
@@ -1094,7 +1212,8 @@
       "votos": 1285,
       "url": "https://backloggd.com/games/planescape-torment-enhanced-edition/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4kpe.jpg",
-      "pos": 112,
+      "posFonte": 127,
+      "pos": 106,
       "grupo": "planescape-torment"
     },
     {
@@ -1104,7 +1223,18 @@
       "votos": 100165,
       "url": "https://backloggd.com/games/the-witcher-3-wild-hunt/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaarl.jpg",
-      "pos": 113,
+      "posFonte": 128,
+      "incluidas": [
+        {
+          "titulo": "The Witcher 3: Wild Hunt - Complete Edition",
+          "url": "https://backloggd.com/games/the-witcher-3-wild-hunt-complete-edition--1/"
+        },
+        {
+          "titulo": "The Witcher 3: Wild Hunt - Game of the Year Edition",
+          "url": "https://backloggd.com/games/the-witcher-3-wild-hunt-game-of-the-year-edition/"
+        }
+      ],
+      "pos": 107,
       "grupo": "the-witcher-3-wild-hunt-complete-edition--1"
     },
     {
@@ -1114,7 +1244,8 @@
       "votos": 19753,
       "url": "https://backloggd.com/games/return-of-the-obra-dinn/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co27j9.jpg",
-      "pos": 114
+      "posFonte": 129,
+      "pos": 108
     },
     {
       "titulo": "Devil May Cry 3: Dante's Awakening - Special Edition",
@@ -1123,7 +1254,8 @@
       "votos": 1784,
       "url": "https://backloggd.com/games/devil-may-cry-3-dantes-awakening-special-edition--1/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5bbz.jpg",
-      "pos": 115,
+      "posFonte": 130,
+      "pos": 109,
       "grupo": "devil-may-cry-3-dantes-awakening-special-edition"
     },
     {
@@ -1133,7 +1265,9 @@
       "votos": 2020,
       "url": "https://backloggd.com/games/the-25th-ward-the-silver-case/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co223e.jpg",
-      "pos": 116
+      "posFonte": 131,
+      "remake": true,
+      "pos": 110
     },
     {
       "titulo": "Resident Evil 4 VR",
@@ -1142,7 +1276,9 @@
       "votos": 1270,
       "url": "https://backloggd.com/games/resident-evil-4-vr/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3zab.jpg",
-      "pos": 117,
+      "posFonte": 133,
+      "remake": true,
+      "pos": 111,
       "grupo": "resident-evil-4-ultimate-hd-edition"
     },
     {
@@ -1152,7 +1288,8 @@
       "votos": 2386,
       "url": "https://backloggd.com/games/suikoden-ii/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1y6a.jpg",
-      "pos": 118
+      "posFonte": 135,
+      "pos": 112
     },
     {
       "titulo": "Super Mario Galaxy 2",
@@ -1161,17 +1298,9 @@
       "votos": 38539,
       "url": "https://backloggd.com/games/super-mario-galaxy-2/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co21tl.jpg",
-      "pos": 119,
+      "posFonte": 136,
+      "pos": 113,
       "grupo": "super-mario-galaxy-2--1"
-    },
-    {
-      "titulo": "Alan Wake II: Deluxe Upgrade",
-      "ano": "2023",
-      "nota": 4.395961003971723,
-      "votos": 586,
-      "url": "https://backloggd.com/games/alan-wake-ii-deluxe-upgrade/",
-      "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8bwa.jpg",
-      "pos": 120
     },
     {
       "titulo": "The Binding of Isaac: Repentance",
@@ -1180,8 +1309,9 @@
       "votos": 625,
       "url": "https://backloggd.com/games/the-binding-of-isaac-repentance--1/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5uz8.jpg",
-      "pos": 121,
-      "grupo": "the-binding-of-isaac-afterbirth-plus"
+      "posFonte": 138,
+      "pos": 114,
+      "grupo": "the-binding-of-isaac-rebirth"
     },
     {
       "titulo": "Witch on the Holy Night",
@@ -1190,7 +1320,8 @@
       "votos": 2520,
       "url": "https://backloggd.com/games/witch-on-the-holy-night/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5rw2.jpg",
-      "pos": 122,
+      "posFonte": 139,
+      "pos": 115,
       "grupo": "witch-on-the-holy-night"
     },
     {
@@ -1200,8 +1331,9 @@
       "votos": 77475,
       "url": "https://backloggd.com/games/the-last-of-us/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1r7f.jpg",
-      "pos": 123,
-      "grupo": "the-last-of-us-part-i"
+      "posFonte": 140,
+      "pos": 116,
+      "grupo": "the-last-of-us"
     },
     {
       "titulo": "Rhythm Heaven Fever",
@@ -1210,7 +1342,8 @@
       "votos": 5684,
       "url": "https://backloggd.com/games/rhythm-heaven-fever/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2klu.jpg",
-      "pos": 124
+      "posFonte": 141,
+      "pos": 117
     },
     {
       "titulo": "Super Mario Galaxy",
@@ -1219,7 +1352,8 @@
       "votos": 2867,
       "url": "https://backloggd.com/games/super-mario-galaxy--3/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/coag5y.jpg",
-      "pos": 125,
+      "posFonte": 142,
+      "pos": 118,
       "grupo": "super-mario-galaxy--3"
     },
     {
@@ -1229,7 +1363,8 @@
       "votos": 4887,
       "url": "https://backloggd.com/games/devil-may-cry-5-special-edition/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9sdu.jpg",
-      "pos": 126,
+      "posFonte": 143,
+      "pos": 119,
       "grupo": "devil-may-cry-5"
     },
     {
@@ -1239,7 +1374,8 @@
       "votos": 807,
       "url": "https://backloggd.com/games/scarlet-hollow/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9he0.jpg",
-      "pos": 127
+      "posFonte": 144,
+      "pos": 120
     },
     {
       "titulo": "Until Then",
@@ -1248,7 +1384,8 @@
       "votos": 5417,
       "url": "https://backloggd.com/games/until-then/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7r5n.jpg",
-      "pos": 128
+      "posFonte": 145,
+      "pos": 121
     },
     {
       "titulo": "Resident Evil 2: Deluxe Edition",
@@ -1257,7 +1394,8 @@
       "votos": 1063,
       "url": "https://backloggd.com/games/resident-evil-2-deluxe-edition/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocvic.jpg",
-      "pos": 129,
+      "posFonte": 146,
+      "pos": 122,
       "grupo": "resident-evil-2-deluxe-edition"
     },
     {
@@ -1267,7 +1405,8 @@
       "votos": 4791,
       "url": "https://backloggd.com/games/ghost-trick-phantom-detective--1/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob9sm.jpg",
-      "pos": 130,
+      "posFonte": 147,
+      "pos": 123,
       "grupo": "ghost-trick-phantom-detective"
     },
     {
@@ -1277,7 +1416,8 @@
       "votos": 9470,
       "url": "https://backloggd.com/games/pokemon-mystery-dungeon-explorers-of-sky/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7ovf.jpg",
-      "pos": 131,
+      "posFonte": 148,
+      "pos": 124,
       "grupo": "pokemon-mystery-dungeon-explorers-of-time"
     },
     {
@@ -1287,7 +1427,8 @@
       "votos": 550,
       "url": "https://backloggd.com/games/chrono-trigger--4/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7mnm.jpg",
-      "pos": 132,
+      "posFonte": 149,
+      "pos": 125,
       "grupo": "chrono-trigger--2"
     },
     {
@@ -1297,7 +1438,8 @@
       "votos": 9608,
       "url": "https://backloggd.com/games/super-mario-galaxy--2/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5wv7.jpg",
-      "pos": 133,
+      "posFonte": 150,
+      "pos": 126,
       "grupo": "super-mario-galaxy--3"
     },
     {
@@ -1307,7 +1449,9 @@
       "votos": 41785,
       "url": "https://backloggd.com/games/silent-hill-2--1/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/coavaf.jpg",
-      "pos": 134
+      "posFonte": 151,
+      "remake": true,
+      "pos": 127
     },
     {
       "titulo": "Higurashi no Naku Koro ni: Ch.6 Tsumihoroboshi-hen",
@@ -1316,17 +1460,9 @@
       "votos": 265,
       "url": "https://backloggd.com/games/higurashi-no-naku-koro-ni-ch-dot-6-tsumihoroboshi-hen/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6g0a.jpg",
-      "pos": 135,
-      "grupo": "higurashi-when-they-cry-kai"
-    },
-    {
-      "titulo": "Kingdom Hearts All-In-One Package",
-      "ano": "2019",
-      "nota": 4.384452960524603,
-      "votos": 277,
-      "url": "https://backloggd.com/games/kingdom-hearts-all-in-one-package/",
-      "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1yeg.jpg",
-      "pos": 136
+      "posFonte": 152,
+      "pos": 128,
+      "grupo": "higurashi-no-naku-koro-ni-ch-dot-6-tsumihoroboshi-hen"
     },
     {
       "titulo": "Fate/Stay Night: Réalta Nua",
@@ -1335,7 +1471,8 @@
       "votos": 892,
       "url": "https://backloggd.com/games/fate-slash-stay-night-realta-nua/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7p4f.jpg",
-      "pos": 137,
+      "posFonte": 154,
+      "pos": 129,
       "grupo": "fate-slash-stay-night"
     },
     {
@@ -1345,7 +1482,8 @@
       "votos": 30064,
       "url": "https://backloggd.com/games/hades-ii/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaknx.jpg",
-      "pos": 138
+      "posFonte": 156,
+      "pos": 130
     },
     {
       "titulo": "Flower, Sun, and Rain",
@@ -1354,7 +1492,8 @@
       "votos": 1292,
       "url": "https://backloggd.com/games/flower-sun-and-rain/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3hcu.jpg",
-      "pos": 139,
+      "posFonte": 157,
+      "pos": 131,
       "grupo": "flower-sun-and-rain"
     },
     {
@@ -1364,7 +1503,8 @@
       "votos": 11099,
       "url": "https://backloggd.com/games/final-fantasy-iii--7/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaq5k.jpg",
-      "pos": 140,
+      "posFonte": 160,
+      "pos": 132,
       "grupo": "final-fantasy-iii--7"
     },
     {
@@ -1374,7 +1514,8 @@
       "votos": 712,
       "url": "https://backloggd.com/games/boku-no-natsuyasumi-2-umi-no-bouken-hen/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2uew.jpg",
-      "pos": 141
+      "posFonte": 161,
+      "pos": 133
     },
     {
       "titulo": "Half-Life 2",
@@ -1383,7 +1524,8 @@
       "votos": 54570,
       "url": "https://backloggd.com/games/half-life-2/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1nmw.jpg",
-      "pos": 142
+      "posFonte": 162,
+      "pos": 134
     },
     {
       "titulo": "Paper Mario: The Thousand-Year Door",
@@ -1392,7 +1534,9 @@
       "votos": 8569,
       "url": "https://backloggd.com/games/paper-mario-the-thousand-year-door--1/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob9xy.jpg",
-      "pos": 143
+      "posFonte": 163,
+      "remake": true,
+      "pos": 135
     },
     {
       "titulo": "Final Fantasy IX",
@@ -1401,7 +1545,8 @@
       "votos": 16329,
       "url": "https://backloggd.com/games/final-fantasy-ix/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2unc.jpg",
-      "pos": 144,
+      "posFonte": 164,
+      "pos": 136,
       "grupo": "final-fantasy-ix--3"
     },
     {
@@ -1411,7 +1556,8 @@
       "votos": 3524,
       "url": "https://backloggd.com/games/we-love-katamari/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4af9.jpg",
-      "pos": 145
+      "posFonte": 165,
+      "pos": 137
     },
     {
       "titulo": "Hello Charlotte Ep.3: Childhood's End",
@@ -1420,17 +1566,8 @@
       "votos": 2013,
       "url": "https://backloggd.com/games/hello-charlotte-ep-dot-3-childhoods-end/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co972p.jpg",
-      "pos": 146
-    },
-    {
-      "titulo": "Umineko When They Cry: Answer Arcs",
-      "ano": "2017",
-      "nota": 4.36831536001346,
-      "votos": 428,
-      "url": "https://backloggd.com/games/umineko-when-they-cry-answer-arcs/",
-      "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobzb9.jpg",
-      "pos": 147,
-      "grupo": "umineko-no-naku-koro-ni-chiru"
+      "posFonte": 166,
+      "pos": 138
     },
     {
       "titulo": "Mario Kart 8 Deluxe + Booster Course Pass",
@@ -1439,7 +1576,9 @@
       "votos": 481,
       "url": "https://backloggd.com/games/mario-kart-8-deluxe-plus-booster-course-pass/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8g7m.jpg",
-      "pos": 148
+      "posFonte": 168,
+      "pos": 139,
+      "grupo": "mario-kart-8"
     },
     {
       "titulo": "Xenoblade Chronicles 3",
@@ -1448,7 +1587,8 @@
       "votos": 13658,
       "url": "https://backloggd.com/games/xenoblade-chronicles-3/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4ocq.jpg",
-      "pos": 149
+      "posFonte": 171,
+      "pos": 140
     },
     {
       "titulo": "Umineko no Naku Koro ni Chiru: Episode 8 - Twilight of the Golden Witch",
@@ -1457,8 +1597,8 @@
       "votos": 642,
       "url": "https://backloggd.com/games/umineko-no-naku-koro-ni-chiru-episode-8-twilight-of-the-golden-witch/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8i2f.jpg",
-      "pos": 150,
-      "grupo": "umineko-no-naku-koro-ni-chiru"
+      "posFonte": 172,
+      "pos": 141
     },
     {
       "titulo": "Five Nights at Frickbear's 3",
@@ -1467,7 +1607,8 @@
       "votos": 628,
       "url": "https://backloggd.com/games/five-nights-at-frickbears-3--1/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobs09.jpg",
-      "pos": 151
+      "posFonte": 173,
+      "pos": 142
     },
     {
       "titulo": "Planescape: Torment",
@@ -1476,7 +1617,8 @@
       "votos": 2666,
       "url": "https://backloggd.com/games/planescape-torment/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3ggb.jpg",
-      "pos": 152,
+      "posFonte": 174,
+      "pos": 143,
       "grupo": "planescape-torment"
     },
     {
@@ -1486,17 +1628,9 @@
       "votos": 119216,
       "url": "https://backloggd.com/games/minecraft-java-edition/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa77e.jpg",
-      "pos": 153,
+      "posFonte": 175,
+      "pos": 144,
       "grupo": "minecraft-java-edition"
-    },
-    {
-      "titulo": "Hitman World of Assassination",
-      "ano": "2023",
-      "nota": 4.358086489833832,
-      "votos": 9690,
-      "url": "https://backloggd.com/games/hitman-world-of-assassination/",
-      "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co620f.jpg",
-      "pos": 154
     },
     {
       "titulo": "Thief II: The Metal Age",
@@ -1505,7 +1639,8 @@
       "votos": 1978,
       "url": "https://backloggd.com/games/thief-ii-the-metal-age/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co698n.jpg",
-      "pos": 155
+      "posFonte": 177,
+      "pos": 145
     },
     {
       "titulo": "Final Fantasy Tactics: The War of the Lions",
@@ -1514,7 +1649,8 @@
       "votos": 2284,
       "url": "https://backloggd.com/games/final-fantasy-tactics-the-war-of-the-lions/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1pn8.jpg",
-      "pos": 156,
+      "posFonte": 179,
+      "pos": 146,
       "grupo": "final-fantasy-tactics"
     },
     {
@@ -1524,7 +1660,8 @@
       "votos": 9795,
       "url": "https://backloggd.com/games/uncharted-4-a-thiefs-end-remastered/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4eiw.jpg",
-      "pos": 157,
+      "posFonte": 180,
+      "pos": 147,
       "grupo": "uncharted-4-a-thief-s-end"
     },
     {
@@ -1534,7 +1671,8 @@
       "votos": 14823,
       "url": "https://backloggd.com/games/pokemon-white-version-2/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1z8e.jpg",
-      "pos": 158,
+      "posFonte": 181,
+      "pos": 148,
       "grupo": "pokemon-black-version-2"
     },
     {
@@ -1544,7 +1682,8 @@
       "votos": 4578,
       "url": "https://backloggd.com/games/final-fantasy-tactics/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2yx4.jpg",
-      "pos": 159,
+      "posFonte": 183,
+      "pos": 149,
       "grupo": "final-fantasy-tactics"
     },
     {
@@ -1554,7 +1693,8 @@
       "votos": 6699,
       "url": "https://backloggd.com/games/steins-gate/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5ff7.jpg",
-      "pos": 160
+      "posFonte": 184,
+      "pos": 150
     },
     {
       "titulo": "Fallout: New Vegas",
@@ -1563,7 +1703,8 @@
       "votos": 59375,
       "url": "https://backloggd.com/games/fallout-new-vegas/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1u60.jpg",
-      "pos": 161,
+      "posFonte": 185,
+      "pos": 151,
       "grupo": "fallout-new-vegas-ultimate-edition"
     },
     {
@@ -1573,7 +1714,8 @@
       "votos": 1093,
       "url": "https://backloggd.com/games/deus-ex-game-of-the-year-edition/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2hm2.jpg",
-      "pos": 162,
+      "posFonte": 186,
+      "pos": 152,
       "grupo": "deus-ex"
     },
     {
@@ -1583,7 +1725,8 @@
       "votos": 5014,
       "url": "https://backloggd.com/games/fear-and-hunger-2-termina/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5yqd.jpg",
-      "pos": 163
+      "posFonte": 187,
+      "pos": 153
     },
     {
       "titulo": "OneShot: World Machine Edition",
@@ -1592,7 +1735,8 @@
       "votos": 1033,
       "url": "https://backloggd.com/games/oneshot-world-machine-edition/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6ldh.jpg",
-      "pos": 164,
+      "posFonte": 188,
+      "pos": 154,
       "grupo": "oneshot"
     },
     {
@@ -1602,7 +1746,8 @@
       "votos": 34698,
       "url": "https://backloggd.com/games/final-fantasy-vii/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2kx2.jpg",
-      "pos": 165,
+      "posFonte": 189,
+      "pos": 155,
       "grupo": "final-fantasy-vii--11"
     },
     {
@@ -1612,7 +1757,8 @@
       "votos": 9498,
       "url": "https://backloggd.com/games/final-fantasy-vii--6/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobn9o.jpg",
-      "pos": 166,
+      "posFonte": 190,
+      "pos": 156,
       "grupo": "final-fantasy-vii--11"
     },
     {
@@ -1622,7 +1768,8 @@
       "votos": 7510,
       "url": "https://backloggd.com/games/the-legend-of-zelda-twilight-princess-hd/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3mqa.jpg",
-      "pos": 167,
+      "posFonte": 191,
+      "pos": 157,
       "grupo": "the-legend-of-zelda-twilight-princess"
     },
     {
@@ -1632,7 +1779,8 @@
       "votos": 94387,
       "url": "https://backloggd.com/games/dark-souls-iii/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob9ed.jpg",
-      "pos": 168,
+      "posFonte": 192,
+      "pos": 158,
       "grupo": "dark-souls-iii-the-fire-fades-edition"
     },
     {
@@ -1642,7 +1790,8 @@
       "votos": 17640,
       "url": "https://backloggd.com/games/the-legend-of-zelda-the-wind-waker-hd/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3ozi.jpg",
-      "pos": 169,
+      "posFonte": 193,
+      "pos": 159,
       "grupo": "the-legend-of-zelda-the-wind-waker"
     },
     {
@@ -1652,17 +1801,9 @@
       "votos": 2301,
       "url": "https://backloggd.com/games/final-fantasy-ix--2/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobwdk.jpg",
-      "pos": 170,
+      "posFonte": 194,
+      "pos": 160,
       "grupo": "final-fantasy-ix--3"
-    },
-    {
-      "titulo": "Castlevania Requiem: Symphony of the Night & Rondo of Blood",
-      "ano": "2018",
-      "nota": 4.341589267285862,
-      "votos": 969,
-      "url": "https://backloggd.com/games/castlevania-requiem-symphony-of-the-night-and-rondo-of-blood/",
-      "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co49m1.jpg",
-      "pos": 171
     },
     {
       "titulo": "Dark Souls",
@@ -1671,7 +1812,14 @@
       "votos": 47720,
       "url": "https://backloggd.com/games/dark-souls/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1x78.jpg",
-      "pos": 172,
+      "posFonte": 196,
+      "incluidas": [
+        {
+          "titulo": "Dark Souls: Prepare to Die Edition",
+          "url": "https://backloggd.com/games/dark-souls-prepare-to-die-edition/"
+        }
+      ],
+      "pos": 161,
       "grupo": "dark-souls-prepare-to-die-edition"
     },
     {
@@ -1681,7 +1829,8 @@
       "votos": 26573,
       "url": "https://backloggd.com/games/super-metroid/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5osy.jpg",
-      "pos": 173
+      "posFonte": 198,
+      "pos": 162
     },
     {
       "titulo": "Lost Judgment",
@@ -1690,7 +1839,8 @@
       "votos": 9320,
       "url": "https://backloggd.com/games/lost-judgment/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co53ld.jpg",
-      "pos": 174
+      "posFonte": 199,
+      "pos": 163
     },
     {
       "titulo": "Resident Evil Requiem",
@@ -1699,7 +1849,8 @@
       "votos": 55144,
       "url": "https://backloggd.com/games/resident-evil-requiem/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobmj0.jpg",
-      "pos": 175
+      "posFonte": 200,
+      "pos": 164
     },
     {
       "titulo": "Minecraft: Java & Bedrock Edition",
@@ -1708,7 +1859,8 @@
       "votos": 1155,
       "url": "https://backloggd.com/games/minecraft-java-and-bedrock-edition/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa0ti.jpg",
-      "pos": 176,
+      "posFonte": 201,
+      "pos": 165,
       "grupo": "minecraft-java-edition"
     },
     {
@@ -1718,7 +1870,8 @@
       "votos": 8730,
       "url": "https://backloggd.com/games/slay-the-spire-ii/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocle0.jpg",
-      "pos": 177
+      "posFonte": 202,
+      "pos": 166
     },
     {
       "titulo": "13 Sentinels: Aegis Rim",
@@ -1727,7 +1880,8 @@
       "votos": 9534,
       "url": "https://backloggd.com/games/13-sentinels-aegis-rim/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2uls.jpg",
-      "pos": 178
+      "posFonte": 203,
+      "pos": 167
     },
     {
       "titulo": "Persona 3 Reload",
@@ -1736,7 +1890,9 @@
       "votos": 47898,
       "url": "https://backloggd.com/games/persona-3-reload/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc4jz.jpg",
-      "pos": 179
+      "posFonte": 204,
+      "remake": true,
+      "pos": 168
     },
     {
       "titulo": "Mega Man Zero 3",
@@ -1745,7 +1901,8 @@
       "votos": 4196,
       "url": "https://backloggd.com/games/mega-man-zero-3/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co204h.jpg",
-      "pos": 180
+      "posFonte": 205,
+      "pos": 169
     },
     {
       "titulo": "Batman: Arkham City - Game of the Year Edition",
@@ -1754,7 +1911,8 @@
       "votos": 7629,
       "url": "https://backloggd.com/games/batman-arkham-city-game-of-the-year-edition/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2kia.jpg",
-      "pos": 181,
+      "posFonte": 206,
+      "pos": 170,
       "grupo": "batman-arkham-city"
     },
     {
@@ -1764,7 +1922,9 @@
       "votos": 2639,
       "url": "https://backloggd.com/games/dragon-age-origins-ultimate-edition/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co868g.jpg",
-      "pos": 182
+      "posFonte": 207,
+      "pos": 171,
+      "grupo": "dragon-age-origins"
     },
     {
       "titulo": "Yo-Kai Watch 2: Psychic Specters",
@@ -1773,7 +1933,8 @@
       "votos": 1711,
       "url": "https://backloggd.com/games/yo-kai-watch-2-psychic-specters/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7dr0.jpg",
-      "pos": 183,
+      "posFonte": 209,
+      "pos": 172,
       "grupo": "yo-kai-watch-2-bony-spirits"
     },
     {
@@ -1783,7 +1944,9 @@
       "votos": 12806,
       "url": "https://backloggd.com/games/resident-evil--1/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2vz8.jpg",
-      "pos": 184
+      "posFonte": 210,
+      "remake": true,
+      "pos": 173
     },
     {
       "titulo": "Midnight Club 3: DUB Edition Remix",
@@ -1792,7 +1955,8 @@
       "votos": 1891,
       "url": "https://backloggd.com/games/midnight-club-3-dub-edition-remix/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1hgi.jpg",
-      "pos": 185,
+      "posFonte": 212,
+      "pos": 174,
       "grupo": "midnight-club-3-dub-edition"
     },
     {
@@ -1802,7 +1966,8 @@
       "votos": 2358,
       "url": "https://backloggd.com/games/ace-combat-zero-the-belkan-war/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6o8z.jpg",
-      "pos": 186
+      "posFonte": 213,
+      "pos": 175
     },
     {
       "titulo": "Castlevania: Symphony of the Night",
@@ -1811,7 +1976,8 @@
       "votos": 404,
       "url": "https://backloggd.com/games/castlevania-symphony-of-the-night--4/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa6if.jpg",
-      "pos": 187,
+      "posFonte": 214,
+      "pos": 176,
       "grupo": "castlevania-symphony-of-the-night--2"
     },
     {
@@ -1821,7 +1987,8 @@
       "votos": 1151,
       "url": "https://backloggd.com/games/final-fantasy-vii--5/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4xgb.jpg",
-      "pos": 188,
+      "posFonte": 215,
+      "pos": 177,
       "grupo": "final-fantasy-vii--11"
     },
     {
@@ -1831,7 +1998,8 @@
       "votos": 23564,
       "url": "https://backloggd.com/games/pokemon-black-version-2/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1z8d.jpg",
-      "pos": 189,
+      "posFonte": 216,
+      "pos": 178,
       "grupo": "pokemon-black-version-2"
     },
     {
@@ -1841,7 +2009,8 @@
       "votos": 5936,
       "url": "https://backloggd.com/games/professor-layton-and-the-unwound-future/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobav0.jpg",
-      "pos": 190
+      "posFonte": 219,
+      "pos": 179
     },
     {
       "titulo": "Devil May Cry 3: Dante's Awakening",
@@ -1850,7 +2019,8 @@
       "votos": 16390,
       "url": "https://backloggd.com/games/devil-may-cry-3-dante-s-awakening/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1u6u.jpg",
-      "pos": 191,
+      "posFonte": 221,
+      "pos": 180,
       "grupo": "devil-may-cry-3-dantes-awakening-special-edition"
     },
     {
@@ -1860,7 +2030,8 @@
       "votos": 667,
       "url": "https://backloggd.com/games/of-the-devil/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaq5t.jpg",
-      "pos": 192
+      "posFonte": 222,
+      "pos": 181
     },
     {
       "titulo": "Killer7",
@@ -1869,7 +2040,8 @@
       "votos": 6993,
       "url": "https://backloggd.com/games/killer7/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobw10.jpg",
-      "pos": 193
+      "posFonte": 223,
+      "pos": 182
     },
     {
       "titulo": "The Walking Dead: The Complete First Season",
@@ -1878,7 +2050,8 @@
       "votos": 2104,
       "url": "https://backloggd.com/games/the-walking-dead-the-complete-first-season/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4wxx.jpg",
-      "pos": 194
+      "posFonte": 224,
+      "pos": 183
     },
     {
       "titulo": "Lies of P: Overture Bundle",
@@ -1887,7 +2060,8 @@
       "votos": 319,
       "url": "https://backloggd.com/games/lies-of-p-overture-bundle/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9ya4.jpg",
-      "pos": 195,
+      "posFonte": 227,
+      "pos": 184,
       "grupo": "lies-of-p"
     },
     {
@@ -1897,7 +2071,8 @@
       "votos": 664,
       "url": "https://backloggd.com/games/resident-evil-2-dual-shock-ver/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8mjk.jpg",
-      "pos": 196,
+      "posFonte": 228,
+      "pos": 185,
       "grupo": "resident-evil-2-dual-shock-ver"
     },
     {
@@ -1907,7 +2082,8 @@
       "votos": 320,
       "url": "https://backloggd.com/games/final-fantasy-x-international/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2ze1.jpg",
-      "pos": 197,
+      "posFonte": 229,
+      "pos": 186,
       "grupo": "final-fantasy-x"
     },
     {
@@ -1917,7 +2093,8 @@
       "votos": 8847,
       "url": "https://backloggd.com/games/big-walk/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7h9m.jpg",
-      "pos": 198
+      "posFonte": 231,
+      "pos": 187
     },
     {
       "titulo": "Final Fantasy IX",
@@ -1926,7 +2103,8 @@
       "votos": 2716,
       "url": "https://backloggd.com/games/final-fantasy-ix--1/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9okj.jpg",
-      "pos": 199,
+      "posFonte": 232,
+      "pos": 188,
       "grupo": "final-fantasy-ix--3"
     },
     {
@@ -1936,7 +2114,8 @@
       "votos": 3199,
       "url": "https://backloggd.com/games/look-outside/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9k8n.jpg",
-      "pos": 200
+      "posFonte": 234,
+      "pos": 189
     },
     {
       "titulo": "Metal Gear Solid",
@@ -1945,7 +2124,8 @@
       "votos": 44541,
       "url": "https://backloggd.com/games/metal-gear-solid/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobpak.jpg",
-      "pos": 201
+      "posFonte": 235,
+      "pos": 190
     },
     {
       "titulo": "Dragon Quest V: Hand of the Heavenly Bride",
@@ -1954,7 +2134,9 @@
       "votos": 3524,
       "url": "https://backloggd.com/games/dragon-quest-v-hand-of-the-heavenly-bride/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7tre.jpg",
-      "pos": 202,
+      "posFonte": 236,
+      "remake": true,
+      "pos": 191,
       "grupo": "dragon-quest-v-tenkuu-no-hanayome--1"
     },
     {
@@ -1964,7 +2146,8 @@
       "votos": 24078,
       "url": "https://backloggd.com/games/ultrakill/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co46s3.jpg",
-      "pos": 203
+      "posFonte": 237,
+      "pos": 192
     },
     {
       "titulo": "Minecraft",
@@ -1973,7 +2156,8 @@
       "votos": 78574,
       "url": "https://backloggd.com/games/minecraft--1/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8fu7.jpg",
-      "pos": 204,
+      "posFonte": 238,
+      "pos": 193,
       "grupo": "minecraft-java-edition"
     },
     {
@@ -1983,7 +2167,8 @@
       "votos": 3181,
       "url": "https://backloggd.com/games/the-legend-of-heroes-trails-into-reverie/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3bb2.jpg",
-      "pos": 205
+      "posFonte": 239,
+      "pos": 194
     },
     {
       "titulo": "Xenoblade Chronicles: Definitive Edition - Nintendo Switch 2 Edition",
@@ -1992,18 +2177,9 @@
       "votos": 711,
       "url": "https://backloggd.com/games/xenoblade-chronicles-definitive-edition-nintendo-switch-2-edition/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc7me.jpg",
-      "pos": 206,
+      "posFonte": 240,
+      "pos": 195,
       "grupo": "xenoblade-chronicles"
-    },
-    {
-      "titulo": "Higurashi When They Cry",
-      "ano": "2009",
-      "nota": 4.310038340885326,
-      "votos": 2869,
-      "url": "https://backloggd.com/games/higurashi-when-they-cry/",
-      "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6yw6.jpg",
-      "pos": 207,
-      "grupo": "higurashi-when-they-cry"
     },
     {
       "titulo": "Undertale",
@@ -2012,7 +2188,8 @@
       "votos": 111084,
       "url": "https://backloggd.com/games/undertale/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob1t2.jpg",
-      "pos": 208
+      "posFonte": 242,
+      "pos": 196
     },
     {
       "titulo": "Umineko no Naku Koro ni Chiru: Episode 5 - End of the Golden Witch",
@@ -2021,8 +2198,8 @@
       "votos": 656,
       "url": "https://backloggd.com/games/umineko-no-naku-koro-ni-chiru-episode-5-end-of-the-golden-witch/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co78lb.jpg",
-      "pos": 209,
-      "grupo": "umineko-no-naku-koro-ni-chiru"
+      "posFonte": 243,
+      "pos": 197
     },
     {
       "titulo": "Devil May Cry 5 + Vergil",
@@ -2031,7 +2208,8 @@
       "votos": 734,
       "url": "https://backloggd.com/games/devil-may-cry-5-plus-vergil/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/coawk9.jpg",
-      "pos": 210,
+      "posFonte": 244,
+      "pos": 198,
       "grupo": "devil-may-cry-5"
     },
     {
@@ -2041,7 +2219,8 @@
       "votos": 4479,
       "url": "https://backloggd.com/games/final-fantasy-x-hd-remaster/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co30so.jpg",
-      "pos": 211,
+      "posFonte": 245,
+      "pos": 199,
       "grupo": "final-fantasy-x"
     },
     {
@@ -2051,7 +2230,8 @@
       "votos": 68138,
       "url": "https://backloggd.com/games/the-legend-of-zelda-tears-of-the-kingdom/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5vmg.jpg",
-      "pos": 212,
+      "posFonte": 246,
+      "pos": 200,
       "grupo": "the-legend-of-zelda-tears-of-the-kingdom-nintendo-switch-2-edition"
     },
     {
@@ -2061,7 +2241,8 @@
       "votos": 22681,
       "url": "https://backloggd.com/games/silent-hill-3/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3kol.jpg",
-      "pos": 213
+      "posFonte": 248,
+      "pos": 201
     },
     {
       "titulo": "Clannad",
@@ -2070,8 +2251,9 @@
       "votos": 358,
       "url": "https://backloggd.com/games/clannad--2/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6yvd.jpg",
-      "pos": 214,
-      "grupo": "clannad-full-voice"
+      "posFonte": 249,
+      "pos": 202,
+      "grupo": "clannad"
     },
     {
       "titulo": "EarthBound",
@@ -2080,7 +2262,8 @@
       "votos": 19799,
       "url": "https://backloggd.com/games/earthbound/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6v07.jpg",
-      "pos": 215
+      "posFonte": 251,
+      "pos": 203
     },
     {
       "titulo": "Street Fighter III: 3rd Strike",
@@ -2089,8 +2272,9 @@
       "votos": 8307,
       "url": "https://backloggd.com/games/street-fighter-iii-3rd-strike/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6bkh.jpg",
-      "pos": 216,
-      "grupo": "street-fighter-iii-2nd-impact-giant-attack"
+      "posFonte": 252,
+      "pos": 204,
+      "grupo": "street-fighter-iii-3rd-strike"
     },
     {
       "titulo": "Armored Core: For Answer",
@@ -2099,7 +2283,8 @@
       "votos": 1464,
       "url": "https://backloggd.com/games/armored-core-for-answer/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6fzn.jpg",
-      "pos": 217
+      "posFonte": 253,
+      "pos": 205
     },
     {
       "titulo": "The House in Fata Morgana: A Requiem for Innocence",
@@ -2108,7 +2293,8 @@
       "votos": 1839,
       "url": "https://backloggd.com/games/the-house-in-fata-morgana-a-requiem-for-innocence/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc4np.jpg",
-      "pos": 218
+      "posFonte": 254,
+      "pos": 206
     },
     {
       "titulo": "The Legend of Zelda: The Wind Waker",
@@ -2117,7 +2303,8 @@
       "votos": 28543,
       "url": "https://backloggd.com/games/the-legend-of-zelda-the-wind-waker/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3ohz.jpg",
-      "pos": 219,
+      "posFonte": 255,
+      "pos": 207,
       "grupo": "the-legend-of-zelda-the-wind-waker"
     },
     {
@@ -2127,7 +2314,8 @@
       "votos": 1667,
       "url": "https://backloggd.com/games/metal-gear-solid-4-guns-of-the-patriots-master-collection-version/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/coblhc.jpg",
-      "pos": 220,
+      "posFonte": 257,
+      "pos": 208,
       "grupo": "metal-gear-solid-4-guns-of-the-patriots"
     },
     {
@@ -2137,7 +2325,8 @@
       "votos": 5857,
       "url": "https://backloggd.com/games/xenogears/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobxj4.jpg",
-      "pos": 221
+      "posFonte": 259,
+      "pos": 209
     },
     {
       "titulo": "Panzer Dragoon Saga",
@@ -2146,7 +2335,8 @@
       "votos": 867,
       "url": "https://backloggd.com/games/panzer-dragoon-saga/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobalf.jpg",
-      "pos": 222
+      "posFonte": 260,
+      "pos": 210
     },
     {
       "titulo": "Street Fighter III: 3rd Strike",
@@ -2155,8 +2345,9 @@
       "votos": 862,
       "url": "https://backloggd.com/games/street-fighter-iii-3rd-strike--1/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6beh.jpg",
-      "pos": 223,
-      "grupo": "street-fighter-iii-2nd-impact-giant-attack"
+      "posFonte": 261,
+      "pos": 211,
+      "grupo": "street-fighter-iii-3rd-strike"
     },
     {
       "titulo": "Baldur's Gate II: Shadows of Amn",
@@ -2165,7 +2356,8 @@
       "votos": 2011,
       "url": "https://backloggd.com/games/baldurs-gate-ii-shadows-of-amn/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co71yr.jpg",
-      "pos": 224
+      "posFonte": 262,
+      "pos": 212
     },
     {
       "titulo": "Batman: Return to Arkham - Arkham City",
@@ -2174,7 +2366,8 @@
       "votos": 4224,
       "url": "https://backloggd.com/games/batman-return-to-arkham-arkham-city/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4tld.jpg",
-      "pos": 225,
+      "posFonte": 263,
+      "pos": 213,
       "grupo": "batman-arkham-city"
     },
     {
@@ -2184,7 +2377,8 @@
       "votos": 27448,
       "url": "https://backloggd.com/games/persona-4-golden/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1n1x.jpg",
-      "pos": 226,
+      "posFonte": 264,
+      "pos": 214,
       "grupo": "persona-4"
     },
     {
@@ -2194,7 +2388,8 @@
       "votos": 65935,
       "url": "https://backloggd.com/games/dark-souls-remastered/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobazz.jpg",
-      "pos": 227,
+      "posFonte": 265,
+      "pos": 215,
       "grupo": "dark-souls-prepare-to-die-edition"
     },
     {
@@ -2204,7 +2399,8 @@
       "votos": 8368,
       "url": "https://backloggd.com/games/pokemon-pokopia/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobbur.jpg",
-      "pos": 228
+      "posFonte": 266,
+      "pos": 216
     },
     {
       "titulo": "The World Ends with You",
@@ -2213,7 +2409,8 @@
       "votos": 9450,
       "url": "https://backloggd.com/games/the-world-ends-with-you/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1n67.jpg",
-      "pos": 229,
+      "posFonte": 267,
+      "pos": 217,
       "grupo": "the-world-ends-with-you"
     },
     {
@@ -2223,7 +2420,8 @@
       "votos": 157,
       "url": "https://backloggd.com/games/the-legend-of-zelda-breath-of-the-wild-and-the-legend-of-zelda-breath-of-the-wild-expansion-pass-bundle/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co67oa.jpg",
-      "pos": 230,
+      "posFonte": 268,
+      "pos": 218,
       "grupo": "the-legend-of-zelda-breath-of-the-wild-nintendo-switch-2-edition"
     },
     {
@@ -2233,7 +2431,8 @@
       "votos": 1727,
       "url": "https://backloggd.com/games/endacopia/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocnnk.jpg",
-      "pos": 231
+      "posFonte": 269,
+      "pos": 219
     },
     {
       "titulo": "Money for Girls: Amortized",
@@ -2242,7 +2441,8 @@
       "votos": 380,
       "url": "https://backloggd.com/games/money-for-girls-amortized/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocv1a.jpg",
-      "pos": 232
+      "posFonte": 270,
+      "pos": 220
     },
     {
       "titulo": "The Legend of Zelda: Twilight Princess",
@@ -2251,7 +2451,8 @@
       "votos": 15229,
       "url": "https://backloggd.com/games/the-legend-of-zelda-twilight-princess--1/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3w1h.jpg",
-      "pos": 233,
+      "posFonte": 271,
+      "pos": 221,
       "grupo": "the-legend-of-zelda-twilight-princess"
     },
     {
@@ -2261,7 +2462,9 @@
       "votos": 26086,
       "url": "https://backloggd.com/games/final-fantasy-vii-rebirth/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob9k6.jpg",
-      "pos": 234
+      "posFonte": 273,
+      "remake": true,
+      "pos": 222
     },
     {
       "titulo": "Resident Evil 2",
@@ -2270,7 +2473,8 @@
       "votos": 20429,
       "url": "https://backloggd.com/games/resident-evil-2/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2vz0.jpg",
-      "pos": 235,
+      "posFonte": 274,
+      "pos": 223,
       "grupo": "resident-evil-2-dual-shock-ver"
     },
     {
@@ -2280,7 +2484,8 @@
       "votos": 1214,
       "url": "https://backloggd.com/games/moon-remix-rpg-adventure/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5ycb.jpg",
-      "pos": 236
+      "posFonte": 275,
+      "pos": 224
     },
     {
       "titulo": "Trails in the Sky 1st Chapter",
@@ -2289,7 +2494,9 @@
       "votos": 4514,
       "url": "https://backloggd.com/games/trails-in-the-sky-1st-chapter/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co96kj.jpg",
-      "pos": 237
+      "posFonte": 276,
+      "remake": true,
+      "pos": 225
     },
     {
       "titulo": "Yume 2kki",
@@ -2298,7 +2505,8 @@
       "votos": 1488,
       "url": "https://backloggd.com/games/yume-2kki/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2vm0.jpg",
-      "pos": 238
+      "posFonte": 277,
+      "pos": 226
     },
     {
       "titulo": "System Shock 2",
@@ -2307,7 +2515,8 @@
       "votos": 4096,
       "url": "https://backloggd.com/games/system-shock-2/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4bak.jpg",
-      "pos": 239,
+      "posFonte": 278,
+      "pos": 227,
       "grupo": "system-shock-2"
     },
     {
@@ -2317,7 +2526,8 @@
       "votos": 21436,
       "url": "https://backloggd.com/games/death-stranding-directors-cut/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobksg.jpg",
-      "pos": 240,
+      "posFonte": 279,
+      "pos": 228,
       "grupo": "death-stranding"
     },
     {
@@ -2327,7 +2537,14 @@
       "votos": 64351,
       "url": "https://backloggd.com/games/nier-automata/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5pcj.jpg",
-      "pos": 241,
+      "posFonte": 280,
+      "incluidas": [
+        {
+          "titulo": "Nier: Automata - Game of the Yorha Edition",
+          "url": "https://backloggd.com/games/nier-automata-game-of-the-yorha-edition/"
+        }
+      ],
+      "pos": 229,
       "grupo": "nier-automata-the-end-of-yorha-edition"
     },
     {
@@ -2337,7 +2554,8 @@
       "votos": 1052,
       "url": "https://backloggd.com/games/lisa-the-painful-definitive-edition/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6l8w.jpg",
-      "pos": 242,
+      "posFonte": 281,
+      "pos": 230,
       "grupo": "lisa-the-painful"
     },
     {
@@ -2347,7 +2565,8 @@
       "votos": 39758,
       "url": "https://backloggd.com/games/halo-3/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1xhc.jpg",
-      "pos": 243
+      "posFonte": 282,
+      "pos": 231
     },
     {
       "titulo": "Castlevania: Aria of Sorrow",
@@ -2356,7 +2575,8 @@
       "votos": 14473,
       "url": "https://backloggd.com/games/castlevania-aria-of-sorrow/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob947.jpg",
-      "pos": 244,
+      "posFonte": 283,
+      "pos": 232,
       "grupo": "castlevania-aria-of-sorrow"
     },
     {
@@ -2366,7 +2586,8 @@
       "votos": 5664,
       "url": "https://backloggd.com/games/monster-hunter-4-ultimate/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2gkk.jpg",
-      "pos": 245,
+      "posFonte": 284,
+      "pos": 233,
       "grupo": "monster-hunter-4"
     },
     {
@@ -2376,7 +2597,8 @@
       "votos": 2634,
       "url": "https://backloggd.com/games/shin-megami-tensei-digital-devil-saga-2/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4psm.jpg",
-      "pos": 246
+      "posFonte": 285,
+      "pos": 234
     },
     {
       "titulo": "Donkey Kong Bananza",
@@ -2385,7 +2607,8 @@
       "votos": 19927,
       "url": "https://backloggd.com/games/donkey-kong-bananza/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobd1q.jpg",
-      "pos": 247
+      "posFonte": 286,
+      "pos": 235
     },
     {
       "titulo": "DoDonPachi DaiOuJou",
@@ -2394,7 +2617,8 @@
       "votos": 773,
       "url": "https://backloggd.com/games/dodonpachi-daioujou/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3c0h.jpg",
-      "pos": 248
+      "posFonte": 287,
+      "pos": 236
     },
     {
       "titulo": "Pathologic 2",
@@ -2403,7 +2627,8 @@
       "votos": 3881,
       "url": "https://backloggd.com/games/pathologic-2/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1ndy.jpg",
-      "pos": 249
+      "posFonte": 288,
+      "pos": 237
     },
     {
       "titulo": "Uncharted 4: A Thief's End",
@@ -2412,7 +2637,8 @@
       "votos": 65258,
       "url": "https://backloggd.com/games/uncharted-4-a-thief-s-end/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1r7h.jpg",
-      "pos": 250,
+      "posFonte": 289,
+      "pos": 238,
       "grupo": "uncharted-4-a-thief-s-end"
     },
     {
@@ -2422,8 +2648,9 @@
       "votos": 1661,
       "url": "https://backloggd.com/games/higurashi-when-they-cry-hou-ch-dot-5-meakashi/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co42gs.jpg",
-      "pos": 251,
-      "grupo": "higurashi-when-they-cry-kai"
+      "posFonte": 290,
+      "pos": 239,
+      "grupo": "higurashi-no-naku-koro-ni-ch-dot-5-meakashi-hen"
     },
     {
       "titulo": "Gothic II",
@@ -2432,7 +2659,8 @@
       "votos": 1847,
       "url": "https://backloggd.com/games/gothic-ii/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co25ag.jpg",
-      "pos": 252
+      "posFonte": 291,
+      "pos": 240
     },
     {
       "titulo": "Sonic the Hedgehog 3 & Knuckles",
@@ -2441,7 +2669,8 @@
       "votos": 1274,
       "url": "https://backloggd.com/games/sonic-the-hedgehog-3-and-knuckles--1/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6z4s.jpg",
-      "pos": 253,
+      "posFonte": 293,
+      "pos": 241,
       "grupo": "sonic-the-hedgehog-3-and-knuckles"
     },
     {
@@ -2451,18 +2680,9 @@
       "votos": 13511,
       "url": "https://backloggd.com/games/divinity-original-sin-ii-definitive-edition/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1y5o.jpg",
-      "pos": 254,
+      "posFonte": 294,
+      "pos": 242,
       "grupo": "divinity-original-sin-ii"
-    },
-    {
-      "titulo": "Umineko When They Cry: Question Arcs",
-      "ano": "2016",
-      "nota": 4.2809122882971105,
-      "votos": 627,
-      "url": "https://backloggd.com/games/umineko-when-they-cry-question-arcs/",
-      "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobzba.jpg",
-      "pos": 255,
-      "grupo": "umineko-no-naku-koro-ni"
     },
     {
       "titulo": "Lisa: The Painful",
@@ -2471,7 +2691,8 @@
       "votos": 6041,
       "url": "https://backloggd.com/games/lisa-the-painful/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1odr.jpg",
-      "pos": 256,
+      "posFonte": 296,
+      "pos": 243,
       "grupo": "lisa-the-painful"
     },
     {
@@ -2481,7 +2702,8 @@
       "votos": 14783,
       "url": "https://backloggd.com/games/metroid-prime/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3w4w.jpg",
-      "pos": 257,
+      "posFonte": 297,
+      "pos": 244,
       "grupo": "metroid-prime"
     },
     {
@@ -2491,7 +2713,8 @@
       "votos": 99233,
       "url": "https://backloggd.com/games/super-mario-odyssey/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1mxf.jpg",
-      "pos": 258
+      "posFonte": 298,
+      "pos": 245
     },
     {
       "titulo": "Final Fantasy Tactics: The Ivalice Chronicles",
@@ -2500,7 +2723,8 @@
       "votos": 2805,
       "url": "https://backloggd.com/games/final-fantasy-tactics-the-ivalice-chronicles/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9wwi.jpg",
-      "pos": 259,
+      "posFonte": 299,
+      "pos": 246,
       "grupo": "final-fantasy-tactics"
     },
     {
@@ -2510,7 +2734,8 @@
       "votos": 1115,
       "url": "https://backloggd.com/games/castlevania-aria-of-sorrow--1/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob949.jpg",
-      "pos": 260,
+      "posFonte": 300,
+      "pos": 247,
       "grupo": "castlevania-aria-of-sorrow"
     },
     {
@@ -2520,7 +2745,8 @@
       "votos": 836,
       "url": "https://backloggd.com/games/dwarf-fortress/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2yqt.jpg",
-      "pos": 261,
+      "posFonte": 301,
+      "pos": 248,
       "grupo": "dwarf-fortress--1"
     },
     {
@@ -2530,7 +2756,8 @@
       "votos": 23916,
       "url": "https://backloggd.com/games/final-fantasy-x/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1tr1.jpg",
-      "pos": 262,
+      "posFonte": 302,
+      "pos": 249,
       "grupo": "final-fantasy-x"
     },
     {
@@ -2540,7 +2767,8 @@
       "votos": 26471,
       "url": "https://backloggd.com/games/metaphor-refantazio/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8d9t.jpg",
-      "pos": 263
+      "posFonte": 304,
+      "pos": 250
     },
     {
       "titulo": "Spacewar",
@@ -2549,7 +2777,8 @@
       "votos": 276,
       "url": "https://backloggd.com/games/spacewar--1/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co48oo.jpg",
-      "pos": 264
+      "posFonte": 305,
+      "pos": 251
     },
     {
       "titulo": "Umineko no Naku Koro ni: Episode 3 - Banquet of the Golden Witch",
@@ -2558,8 +2787,9 @@
       "votos": 785,
       "url": "https://backloggd.com/games/umineko-no-naku-koro-ni-episode-3-banquet-of-the-golden-witch/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co78l9.jpg",
-      "pos": 265,
-      "grupo": "umineko-no-naku-koro-ni"
+      "posFonte": 306,
+      "pos": 252,
+      "grupo": "umineko-no-naku-koro-ni-episode-3-banquet-of-the-golden-witch"
     },
     {
       "titulo": "Pentiment",
@@ -2568,7 +2798,8 @@
       "votos": 7315,
       "url": "https://backloggd.com/games/pentiment/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4v1e.jpg",
-      "pos": 266
+      "posFonte": 308,
+      "pos": 253
     },
     {
       "titulo": "Yakuza: Like a Dragon",
@@ -2577,7 +2808,8 @@
       "votos": 27766,
       "url": "https://backloggd.com/games/yakuza-like-a-dragon/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2em9.jpg",
-      "pos": 267
+      "posFonte": 309,
+      "pos": 254
     },
     {
       "titulo": "Donkey Kong Country 2: Diddy's Kong Quest",
@@ -2586,7 +2818,8 @@
       "votos": 15509,
       "url": "https://backloggd.com/games/donkey-kong-country-2-diddy-s-kong-quest/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co217m.jpg",
-      "pos": 268
+      "posFonte": 310,
+      "pos": 255
     },
     {
       "titulo": "Star Wars: Knights of the Old Republic II - The Sith Lords",
@@ -2595,7 +2828,8 @@
       "votos": 8864,
       "url": "https://backloggd.com/games/star-wars-knights-of-the-old-republic-ii-the-sith-lords/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1qrj.jpg",
-      "pos": 269
+      "posFonte": 311,
+      "pos": 256
     },
     {
       "titulo": "Higurashi no Naku Koro ni: Ch.3 Tatarigoroshi-hen",
@@ -2604,8 +2838,8 @@
       "votos": 292,
       "url": "https://backloggd.com/games/higurashi-no-naku-koro-ni-ch-dot-3-tatarigoroshi-hen/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7fvl.jpg",
-      "pos": 270,
-      "grupo": "higurashi-when-they-cry"
+      "posFonte": 312,
+      "pos": 257
     },
     {
       "titulo": "Umineko no Naku Koro ni: Episode 3 - Banquet of the Golden Witch",
@@ -2614,8 +2848,10 @@
       "votos": 248,
       "url": "https://backloggd.com/games/umineko-no-naku-koro-ni-episode-3-banquet-of-the-golden-witch--1/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co78ne.jpg",
-      "pos": 271,
-      "grupo": "umineko-no-naku-koro-ni"
+      "posFonte": 313,
+      "remake": true,
+      "pos": 258,
+      "grupo": "umineko-no-naku-koro-ni-episode-3-banquet-of-the-golden-witch"
     },
     {
       "titulo": "Pokémon SoulSilver Version",
@@ -2624,7 +2860,9 @@
       "votos": 30028,
       "url": "https://backloggd.com/games/pokemon-soulsilver-version/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1z59.jpg",
-      "pos": 272,
+      "posFonte": 314,
+      "remake": true,
+      "pos": 259,
       "grupo": "pokemon-soulsilver-version"
     },
     {
@@ -2634,7 +2872,8 @@
       "votos": 900,
       "url": "https://backloggd.com/games/picross-3d-round-2/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2api.jpg",
-      "pos": 273
+      "posFonte": 315,
+      "pos": 260
     },
     {
       "titulo": "Monster Hunter Generations Ultimate",
@@ -2643,7 +2882,8 @@
       "votos": 5101,
       "url": "https://backloggd.com/games/monster-hunter-generations-ultimate/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/m0l4ma2qdh7z2m5o6m5l.jpg",
-      "pos": 274,
+      "posFonte": 316,
+      "pos": 261,
       "grupo": "monster-hunter-generations"
     },
     {
@@ -2653,7 +2893,9 @@
       "votos": 1539,
       "url": "https://backloggd.com/games/the-elder-scrolls-v-skyrim-legendary-edition/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3dcm.jpg",
-      "pos": 275
+      "posFonte": 317,
+      "pos": 262,
+      "grupo": "the-elder-scrolls-v-skyrim"
     },
     {
       "titulo": "Celeste",
@@ -2662,7 +2904,8 @@
       "votos": 84687,
       "url": "https://backloggd.com/games/celeste/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob9dh.jpg",
-      "pos": 276
+      "posFonte": 318,
+      "pos": 263
     },
     {
       "titulo": "The Legend of Zelda: Majora's Mask 3D",
@@ -2671,7 +2914,10 @@
       "votos": 17459,
       "url": "https://backloggd.com/games/the-legend-of-zelda-majoras-mask-3d/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob9x9.jpg",
-      "pos": 277
+      "posFonte": 319,
+      "remake": true,
+      "pos": 264,
+      "grupo": "the-legend-of-zelda-majora-s-mask"
     },
     {
       "titulo": "Fate/Stay Night: Réalta Nua - Heaven's Feel",
@@ -2680,8 +2926,8 @@
       "votos": 671,
       "url": "https://backloggd.com/games/fate-slash-stay-night-realta-nua-heavens-feel/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7p4b.jpg",
-      "pos": 278,
-      "grupo": "fate-slash-stay-night"
+      "posFonte": 320,
+      "pos": 265
     },
     {
       "titulo": "Higurashi When They Cry Hou: Ch.7 Minagoroshi",
@@ -2690,8 +2936,9 @@
       "votos": 1363,
       "url": "https://backloggd.com/games/higurashi-when-they-cry-hou-ch-dot-7-minagoroshi/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co47hh.jpg",
-      "pos": 279,
-      "grupo": "higurashi-when-they-cry-kai"
+      "posFonte": 321,
+      "pos": 266,
+      "grupo": "higurashi-no-naku-koro-ni-ch-dot-7-minagoroshi-hen"
     },
     {
       "titulo": "Super Mario World",
@@ -2700,7 +2947,8 @@
       "votos": 46550,
       "url": "https://backloggd.com/games/super-mario-world/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8lo8.jpg",
-      "pos": 280
+      "posFonte": 322,
+      "pos": 267
     },
     {
       "titulo": "Shadow Generations",
@@ -2709,7 +2957,8 @@
       "votos": 4279,
       "url": "https://backloggd.com/games/shadow-generations--2/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaxy9.jpg",
-      "pos": 281
+      "posFonte": 323,
+      "pos": 268
     },
     {
       "titulo": "Animal Crossing: New Leaf - Welcome Amiibo!",
@@ -2718,7 +2967,9 @@
       "votos": 687,
       "url": "https://backloggd.com/games/animal-crossing-new-leaf-welcome-amiibo/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob92u.jpg",
-      "pos": 282
+      "posFonte": 324,
+      "pos": 269,
+      "grupo": "animal-crossing-new-leaf"
     },
     {
       "titulo": "1000xResist",
@@ -2727,7 +2978,8 @@
       "votos": 7553,
       "url": "https://backloggd.com/games/1000xresist/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co87zq.jpg",
-      "pos": 283
+      "posFonte": 325,
+      "pos": 270
     },
     {
       "titulo": "Heroes of Might and Magic III: The Restoration of Erathia",
@@ -2736,7 +2988,8 @@
       "votos": 734,
       "url": "https://backloggd.com/games/heroes-of-might-and-magic-iii-the-restoration-of-erathia/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2a47.jpg",
-      "pos": 284,
+      "posFonte": 326,
+      "pos": 271,
       "grupo": "heroes-of-might-and-magic-iii-complete"
     },
     {
@@ -2746,7 +2999,8 @@
       "votos": 4295,
       "url": "https://backloggd.com/games/dragon-quest-viii-journey-of-the-cursed-king/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7vf2.jpg",
-      "pos": 285
+      "posFonte": 327,
+      "pos": 272
     },
     {
       "titulo": "Katamari Damacy",
@@ -2755,7 +3009,8 @@
       "votos": 8189,
       "url": "https://backloggd.com/games/katamari-damacy/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co67mq.jpg",
-      "pos": 286
+      "posFonte": 328,
+      "pos": 273
     },
     {
       "titulo": "Warcraft III: Reign of Chaos",
@@ -2764,7 +3019,8 @@
       "votos": 8148,
       "url": "https://backloggd.com/games/warcraft-iii-reign-of-chaos/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1xuq.jpg",
-      "pos": 287
+      "posFonte": 329,
+      "pos": 274
     },
     {
       "titulo": "The Elder Scrolls V: Skyrim - Anniversary Edition",
@@ -2773,8 +3029,9 @@
       "votos": 4616,
       "url": "https://backloggd.com/games/the-elder-scrolls-v-skyrim-anniversary-edition/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa9tq.jpg",
-      "pos": 288,
-      "grupo": "the-elder-scrolls-v-skyrim-special-edition"
+      "posFonte": 330,
+      "pos": 275,
+      "grupo": "the-elder-scrolls-v-skyrim"
     },
     {
       "titulo": "Grand Theft Auto: San Andreas",
@@ -2783,7 +3040,8 @@
       "votos": 76384,
       "url": "https://backloggd.com/games/grand-theft-auto-san-andreas/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2lb9.jpg",
-      "pos": 289
+      "posFonte": 331,
+      "pos": 276
     },
     {
       "titulo": "God of War",
@@ -2792,7 +3050,8 @@
       "votos": 131399,
       "url": "https://backloggd.com/games/god-of-war--1/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobkt6.jpg",
-      "pos": 290
+      "posFonte": 332,
+      "pos": 277
     },
     {
       "titulo": "Umineko no Naku Koro ni: Episode 4 - Alliance of the Golden Witch",
@@ -2801,8 +3060,8 @@
       "votos": 756,
       "url": "https://backloggd.com/games/umineko-no-naku-koro-ni-episode-4-alliance-of-the-golden-witch/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co78la.jpg",
-      "pos": 291,
-      "grupo": "umineko-no-naku-koro-ni"
+      "posFonte": 333,
+      "pos": 278
     },
     {
       "titulo": "Signalis",
@@ -2811,7 +3070,8 @@
       "votos": 21286,
       "url": "https://backloggd.com/games/signalis/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co62ig.jpg",
-      "pos": 292
+      "posFonte": 334,
+      "pos": 279
     },
     {
       "titulo": "Higurashi no Naku Koro ni: Ch.5 Meakashi-hen",
@@ -2820,8 +3080,9 @@
       "votos": 276,
       "url": "https://backloggd.com/games/higurashi-no-naku-koro-ni-ch-dot-5-meakashi-hen/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6g09.jpg",
-      "pos": 293,
-      "grupo": "higurashi-when-they-cry-kai"
+      "posFonte": 335,
+      "pos": 280,
+      "grupo": "higurashi-no-naku-koro-ni-ch-dot-5-meakashi-hen"
     },
     {
       "titulo": "Metroid Prime Remastered",
@@ -2830,7 +3091,8 @@
       "votos": 12076,
       "url": "https://backloggd.com/games/metroid-prime-remastered/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobbn9.jpg",
-      "pos": 294,
+      "posFonte": 336,
+      "pos": 281,
       "grupo": "metroid-prime"
     },
     {
@@ -2840,7 +3102,8 @@
       "votos": 3734,
       "url": "https://backloggd.com/games/the-silver-case/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co60ak.jpg",
-      "pos": 295,
+      "posFonte": 337,
+      "pos": 282,
       "grupo": "silver-jiken"
     },
     {
@@ -2850,7 +3113,8 @@
       "votos": 24608,
       "url": "https://backloggd.com/games/ori-and-the-will-of-the-wisps/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocjl7.jpg",
-      "pos": 296
+      "posFonte": 338,
+      "pos": 283
     },
     {
       "titulo": "Resident Evil 2",
@@ -2859,7 +3123,9 @@
       "votos": 114856,
       "url": "https://backloggd.com/games/resident-evil-2--1/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1ir3.jpg",
-      "pos": 297,
+      "posFonte": 339,
+      "remake": true,
+      "pos": 284,
       "grupo": "resident-evil-2-deluxe-edition"
     },
     {
@@ -2869,7 +3135,8 @@
       "votos": 18228,
       "url": "https://backloggd.com/games/xenoblade-chronicles-definitive-edition/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob8r4.jpg",
-      "pos": 298,
+      "posFonte": 340,
+      "pos": 285,
       "grupo": "xenoblade-chronicles"
     },
     {
@@ -2879,7 +3146,8 @@
       "votos": 1150,
       "url": "https://backloggd.com/games/our-life-beginnings-and-always/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6qjc.jpg",
-      "pos": 299
+      "posFonte": 341,
+      "pos": 286
     },
     {
       "titulo": "Grand Theft Auto IV: Complete Edition",
@@ -2888,7 +3156,9 @@
       "votos": 5168,
       "url": "https://backloggd.com/games/grand-theft-auto-iv-complete-edition/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1twe.jpg",
-      "pos": 300
+      "posFonte": 342,
+      "pos": 287,
+      "grupo": "grand-theft-auto-iv"
     },
     {
       "titulo": "Minecraft: Xbox 360 Edition",
@@ -2897,7 +3167,8 @@
       "votos": 7179,
       "url": "https://backloggd.com/games/minecraft-xbox-360-edition/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobh6x.jpg",
-      "pos": 301,
+      "posFonte": 344,
+      "pos": 288,
       "grupo": "minecraft-java-edition"
     },
     {
@@ -2907,7 +3178,8 @@
       "votos": 70300,
       "url": "https://backloggd.com/games/batman-arkham-city/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1voh.jpg",
-      "pos": 302,
+      "posFonte": 345,
+      "pos": 289,
       "grupo": "batman-arkham-city"
     },
     {
@@ -2917,7 +3189,9 @@
       "votos": 12209,
       "url": "https://backloggd.com/games/kirby-super-star-ultra/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3g9j.jpg",
-      "pos": 303
+      "posFonte": 346,
+      "remake": true,
+      "pos": 290
     },
     {
       "titulo": "Flower, Sun, and Rain: Murder and Mystery in Paradise",
@@ -2926,7 +3200,8 @@
       "votos": 1530,
       "url": "https://backloggd.com/games/flower-sun-and-rain-murder-and-mystery-in-paradise/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4ddy.jpg",
-      "pos": 304,
+      "posFonte": 347,
+      "pos": 291,
       "grupo": "flower-sun-and-rain"
     },
     {
@@ -2936,7 +3211,9 @@
       "votos": 3083,
       "url": "https://backloggd.com/games/the-elder-scrolls-iii-morrowind-game-of-the-year-edition/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1ycf.jpg",
-      "pos": 305
+      "posFonte": 348,
+      "pos": 292,
+      "grupo": "the-elder-scrolls-iii-morrowind"
     },
     {
       "titulo": "God of War III: Remastered",
@@ -2945,7 +3222,8 @@
       "votos": 14686,
       "url": "https://backloggd.com/games/god-of-war-iii-remastered/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3koh.jpg",
-      "pos": 306,
+      "posFonte": 349,
+      "pos": 293,
       "grupo": "god-of-war-iii"
     },
     {
@@ -2955,7 +3233,8 @@
       "votos": 365,
       "url": "https://backloggd.com/games/the-legend-of-zelda-ocarina-of-time-plus-the-legend-of-zelda-ocarina-of-time-master-quest-two-game-bonus-disc/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5vvd.jpg",
-      "pos": 307,
+      "posFonte": 350,
+      "pos": 294,
       "grupo": "the-legend-of-zelda-ocarina-of-time-3d"
     },
     {
@@ -2965,7 +3244,9 @@
       "votos": 640,
       "url": "https://backloggd.com/games/mega-man-star-force-3-black-ace/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3ilk.jpg",
-      "pos": 308
+      "posFonte": 351,
+      "pos": 295,
+      "grupo": "mega-man-star-force-3-black-ace"
     },
     {
       "titulo": "Ghost of Tsushima: Director's Cut",
@@ -2974,7 +3255,8 @@
       "votos": 27055,
       "url": "https://backloggd.com/games/ghost-of-tsushima-directors-cut/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3p5f.jpg",
-      "pos": 309,
+      "posFonte": 352,
+      "pos": 296,
       "grupo": "ghost-of-tsushima"
     },
     {
@@ -2984,7 +3266,8 @@
       "votos": 1080,
       "url": "https://backloggd.com/games/last-window-the-secret-of-cape-west/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1uvf.jpg",
-      "pos": 310
+      "posFonte": 353,
+      "pos": 297
     },
     {
       "titulo": "Metroid Dread",
@@ -2993,7 +3276,8 @@
       "votos": 29555,
       "url": "https://backloggd.com/games/metroid-dread/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/coba9g.jpg",
-      "pos": 311
+      "posFonte": 354,
+      "pos": 298
     },
     {
       "titulo": "Clone Hero",
@@ -3002,16 +3286,8 @@
       "votos": 1535,
       "url": "https://backloggd.com/games/clone-hero/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobyi5.jpg",
-      "pos": 312
-    },
-    {
-      "titulo": "Sonic X Shadow Generations",
-      "ano": "2024",
-      "nota": 4.255028735632184,
-      "votos": 11136,
-      "url": "https://backloggd.com/games/sonic-x-shadow-generations/",
-      "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8byo.jpg",
-      "pos": 313
+      "posFonte": 355,
+      "pos": 299
     },
     {
       "titulo": "Mahoutsukai no Yoru",
@@ -3020,7 +3296,8 @@
       "votos": 629,
       "url": "https://backloggd.com/games/mahoutsukai-no-yoru/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6acy.jpg",
-      "pos": 314,
+      "posFonte": 357,
+      "pos": 300,
       "grupo": "witch-on-the-holy-night"
     },
     {
@@ -3030,7 +3307,8 @@
       "votos": 727,
       "url": "https://backloggd.com/games/the-mermaid-mask--1/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8dvp.jpg",
-      "pos": 315
+      "posFonte": 358,
+      "pos": 301
     },
     {
       "titulo": "Fate/Hollow Ataraxia",
@@ -3039,7 +3317,8 @@
       "votos": 1210,
       "url": "https://backloggd.com/games/fate-slash-hollow-ataraxia/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob4ah.jpg",
-      "pos": 316,
+      "posFonte": 359,
+      "pos": 302,
       "grupo": "fate-slash-hollow-ataraxia--2"
     },
     {
@@ -3049,7 +3328,629 @@
       "votos": 1499,
       "url": "https://backloggd.com/games/persona-2-eternal-punishment--3/",
       "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5yg6.jpg",
-      "pos": 317
+      "posFonte": 360,
+      "remake": true,
+      "pos": 303
+    },
+    {
+      "titulo": "Cyberpunk 2077 & Phantom Liberty Bundle",
+      "ano": "",
+      "nota": 4.56426883801369,
+      "votos": 557,
+      "url": "https://backloggd.com/games/cyberpunk-2077-and-phantom-liberty-bundle/",
+      "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co73pd.jpg",
+      "posFonte": null,
+      "pos": 304,
+      "grupo": "cyberpunk-2077-and-phantom-liberty-bundle"
+    },
+    {
+      "titulo": "Resident Evil 4",
+      "ano": "",
+      "nota": 4.443872022789053,
+      "votos": 675,
+      "url": "https://backloggd.com/games/resident-evil-4--4/",
+      "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6wuc.jpg",
+      "posFonte": null,
+      "pos": 305,
+      "grupo": "resident-evil-4-ultimate-hd-edition"
+    },
+    {
+      "titulo": "Pokémon HeartGold Version",
+      "ano": "2009",
+      "nota": 4.253440491240744,
+      "votos": 27686,
+      "url": "https://backloggd.com/games/pokemon-heartgold-version/",
+      "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1z57.jpg",
+      "posFonte": null,
+      "remake": true,
+      "pos": 306,
+      "grupo": "pokemon-soulsilver-version"
+    },
+    {
+      "titulo": "The Last of Us Part II",
+      "ano": "2020",
+      "nota": 4.250533233796358,
+      "votos": 75013,
+      "url": "https://backloggd.com/games/the-last-of-us-part-ii/",
+      "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5ziw.jpg",
+      "posFonte": null,
+      "pos": 307,
+      "grupo": "the-last-of-us-part-ii"
+    },
+    {
+      "titulo": "Xenoblade Chronicles",
+      "ano": "2010",
+      "nota": 4.239548726467331,
+      "votos": 7223,
+      "url": "https://backloggd.com/games/xenoblade-chronicles/",
+      "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc8ap.jpg",
+      "posFonte": null,
+      "pos": 308,
+      "grupo": "xenoblade-chronicles"
+    },
+    {
+      "titulo": "The Legend of Zelda: Twilight Princess",
+      "ano": "2006",
+      "nota": 4.239425237513305,
+      "votos": 25373,
+      "url": "https://backloggd.com/games/the-legend-of-zelda-twilight-princess/",
+      "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3mtv.jpg",
+      "posFonte": null,
+      "pos": 309,
+      "grupo": "the-legend-of-zelda-twilight-princess"
+    },
+    {
+      "titulo": "God of War III",
+      "ano": "2010",
+      "nota": 4.232241278012478,
+      "votos": 35751,
+      "url": "https://backloggd.com/games/god-of-war-iii/",
+      "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3koi.jpg",
+      "posFonte": null,
+      "pos": 310,
+      "grupo": "god-of-war-iii"
+    },
+    {
+      "titulo": "Sonic the Hedgehog 3 & Knuckles",
+      "ano": "1994",
+      "nota": 4.230027226760016,
+      "votos": 12855,
+      "url": "https://backloggd.com/games/sonic-the-hedgehog-3-and-knuckles/",
+      "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7c0w.jpg",
+      "posFonte": null,
+      "pos": 311,
+      "grupo": "sonic-the-hedgehog-3-and-knuckles"
+    },
+    {
+      "titulo": "Dwarf Fortress",
+      "ano": "2022",
+      "nota": 4.224147891392259,
+      "votos": 1731,
+      "url": "https://backloggd.com/games/dwarf-fortress--1/",
+      "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5v53.jpg",
+      "posFonte": null,
+      "pos": 312,
+      "grupo": "dwarf-fortress--1"
+    },
+    {
+      "titulo": "Street Fighter III: 3rd Strike",
+      "ano": "2004",
+      "nota": 4.221247679466316,
+      "votos": 608,
+      "url": "https://backloggd.com/games/street-fighter-iii-3rd-strike--2/",
+      "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6bes.jpg",
+      "posFonte": null,
+      "pos": 313,
+      "grupo": "street-fighter-iii-3rd-strike"
+    },
+    {
+      "titulo": "Dragon Quest V: Tenkuu no Hanayome",
+      "ano": "2004",
+      "nota": 4.219832544014456,
+      "votos": 387,
+      "url": "https://backloggd.com/games/dragon-quest-v-tenkuu-no-hanayome--1/",
+      "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2x91.jpg",
+      "posFonte": null,
+      "remake": true,
+      "pos": 314,
+      "grupo": "dragon-quest-v-tenkuu-no-hanayome--1"
+    },
+    {
+      "titulo": "Chrono Trigger",
+      "ano": "2011",
+      "nota": 4.219468984509868,
+      "votos": 185,
+      "url": "https://backloggd.com/games/chrono-trigger--2/",
+      "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co71yh.jpg",
+      "posFonte": null,
+      "pos": 315,
+      "grupo": "chrono-trigger--2"
+    },
+    {
+      "titulo": "Fate/Hollow Ataraxia",
+      "ano": "2005",
+      "nota": 4.214184321149998,
+      "votos": 522,
+      "url": "https://backloggd.com/games/fate-slash-hollow-ataraxia--2/",
+      "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7p8t.jpg",
+      "posFonte": null,
+      "pos": 316,
+      "grupo": "fate-slash-hollow-ataraxia--2"
+    },
+    {
+      "titulo": "Cyberpunk 2077",
+      "ano": "2020",
+      "nota": 4.21347648212254,
+      "votos": 123936,
+      "url": "https://backloggd.com/games/cyberpunk-2077/",
+      "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaih8.jpg",
+      "posFonte": null,
+      "pos": 317,
+      "grupo": "cyberpunk-2077-and-phantom-liberty-bundle"
+    },
+    {
+      "titulo": "Clannad",
+      "ano": "2004",
+      "nota": 4.2041457286432165,
+      "votos": 1592,
+      "url": "https://backloggd.com/games/clannad/",
+      "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6ytz.jpg",
+      "posFonte": null,
+      "pos": 318,
+      "grupo": "clannad"
+    },
+    {
+      "titulo": "Final Fantasy VII",
+      "ano": "1997",
+      "nota": 4.1816334408192075,
+      "votos": 164,
+      "url": "https://backloggd.com/games/final-fantasy-vii--12/",
+      "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobny6.jpg",
+      "posFonte": null,
+      "pos": 319,
+      "grupo": "final-fantasy-vii--11"
+    },
+    {
+      "titulo": "Divinity: Original Sin II",
+      "ano": "2017",
+      "nota": 4.171741112123975,
+      "votos": 5485,
+      "url": "https://backloggd.com/games/divinity-original-sin-ii/",
+      "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1y5v.jpg",
+      "posFonte": null,
+      "pos": 320,
+      "grupo": "divinity-original-sin-ii"
+    },
+    {
+      "titulo": "OneShot",
+      "ano": "2016",
+      "nota": 4.169099310547161,
+      "votos": 13635,
+      "url": "https://backloggd.com/games/oneshot/",
+      "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/coduw3.jpg",
+      "posFonte": null,
+      "remake": true,
+      "pos": 321,
+      "grupo": "oneshot"
+    },
+    {
+      "titulo": "The Elder Scrolls V: Skyrim - Special Edition",
+      "ano": "2016",
+      "nota": 4.166819528714548,
+      "votos": 28349,
+      "url": "https://backloggd.com/games/the-elder-scrolls-v-skyrim-special-edition/",
+      "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1vco.jpg",
+      "posFonte": null,
+      "pos": 322,
+      "grupo": "the-elder-scrolls-v-skyrim"
+    },
+    {
+      "titulo": "Persona 5",
+      "ano": "2016",
+      "nota": 4.165529602220166,
+      "votos": 34593,
+      "url": "https://backloggd.com/games/persona-5/",
+      "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1r76.jpg",
+      "posFonte": null,
+      "pos": 323,
+      "grupo": "persona-5"
+    },
+    {
+      "titulo": "Ghost of Tsushima",
+      "ano": "2020",
+      "nota": 4.165074317828884,
+      "votos": 67622,
+      "url": "https://backloggd.com/games/ghost-of-tsushima/",
+      "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2crj.jpg",
+      "posFonte": null,
+      "pos": 324,
+      "grupo": "ghost-of-tsushima"
+    },
+    {
+      "titulo": "The World Ends with You: Solo Remix",
+      "ano": "2012",
+      "nota": 4.162243924380269,
+      "votos": 289,
+      "url": "https://backloggd.com/games/the-world-ends-with-you-solo-remix/",
+      "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8kzw.jpg",
+      "posFonte": null,
+      "pos": 325,
+      "grupo": "the-world-ends-with-you"
+    },
+    {
+      "titulo": "Higurashi no Naku Koro ni: Ch.7 Minagoroshi-hen",
+      "ano": "2005",
+      "nota": 4.161317099709958,
+      "votos": 232,
+      "url": "https://backloggd.com/games/higurashi-no-naku-koro-ni-ch-dot-7-minagoroshi-hen/",
+      "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6g0c.jpg",
+      "posFonte": null,
+      "pos": 326,
+      "grupo": "higurashi-no-naku-koro-ni-ch-dot-7-minagoroshi-hen"
+    },
+    {
+      "titulo": "Dragon Age: Origins",
+      "ano": "2009",
+      "nota": 4.157462522045855,
+      "votos": 18144,
+      "url": "https://backloggd.com/games/dragon-age-origins/",
+      "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2mvs.jpg",
+      "posFonte": null,
+      "pos": 327,
+      "grupo": "dragon-age-origins"
+    },
+    {
+      "titulo": "Devil May Cry 5",
+      "ano": "2019",
+      "nota": 4.157120127287191,
+      "votos": 52796,
+      "url": "https://backloggd.com/games/devil-may-cry-5/",
+      "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1rb4.jpg",
+      "posFonte": null,
+      "pos": 328,
+      "grupo": "devil-may-cry-5"
+    },
+    {
+      "titulo": "Final Fantasy VII",
+      "ano": "2012",
+      "nota": 4.148577231000568,
+      "votos": 151,
+      "url": "https://backloggd.com/games/final-fantasy-vii--11/",
+      "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobnm9.jpg",
+      "posFonte": null,
+      "pos": 329,
+      "grupo": "final-fantasy-vii--11"
+    },
+    {
+      "titulo": "Street Fighter III: 3rd Strike Online Edition",
+      "ano": "2011",
+      "nota": 4.147891260777693,
+      "votos": 544,
+      "url": "https://backloggd.com/games/street-fighter-iii-3rd-strike-online-edition/",
+      "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1w59.jpg",
+      "posFonte": null,
+      "pos": 330,
+      "grupo": "street-fighter-iii-3rd-strike"
+    },
+    {
+      "titulo": "Lies of P",
+      "ano": "2023",
+      "nota": 4.138930972445791,
+      "votos": 42244,
+      "url": "https://backloggd.com/games/lies-of-p/",
+      "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6lxr.jpg",
+      "posFonte": null,
+      "pos": 331,
+      "grupo": "lies-of-p"
+    },
+    {
+      "titulo": "Yo-Kai Watch 2: Fleshy Souls",
+      "ano": "2014",
+      "nota": 4.13337182448037,
+      "votos": 866,
+      "url": "https://backloggd.com/games/yo-kai-watch-2-fleshy-souls/",
+      "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6o27.jpg",
+      "posFonte": null,
+      "pos": 332,
+      "grupo": "yo-kai-watch-2-bony-spirits"
+    },
+    {
+      "titulo": "System Shock 2: 25th Anniversary Remaster",
+      "ano": "2025",
+      "nota": 4.125217374781539,
+      "votos": 552,
+      "url": "https://backloggd.com/games/system-shock-2-25th-anniversary-remaster/",
+      "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9hdg.jpg",
+      "posFonte": null,
+      "pos": 333,
+      "grupo": "system-shock-2"
+    },
+    {
+      "titulo": "The Binding of Isaac: Rebirth",
+      "ano": "2014",
+      "nota": 4.123533116753961,
+      "votos": 30168,
+      "url": "https://backloggd.com/games/the-binding-of-isaac-rebirth/",
+      "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaare.jpg",
+      "posFonte": null,
+      "remake": true,
+      "pos": 334,
+      "grupo": "the-binding-of-isaac-rebirth"
+    },
+    {
+      "titulo": "Cuphead",
+      "ano": "2017",
+      "nota": 4.120424439204454,
+      "votos": 81009,
+      "url": "https://backloggd.com/games/cuphead/",
+      "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co62ao.jpg",
+      "posFonte": null,
+      "pos": 335,
+      "grupo": "cuphead"
+    },
+    {
+      "titulo": "Persona 4",
+      "ano": "2008",
+      "nota": 4.118940918236693,
+      "votos": 10934,
+      "url": "https://backloggd.com/games/persona-4/",
+      "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1u07.jpg",
+      "posFonte": null,
+      "pos": 336,
+      "grupo": "persona-4"
+    },
+    {
+      "titulo": "Mega Man Star Force 3: Red Joker",
+      "ano": "2008",
+      "nota": 4.116929696982635,
+      "votos": 241,
+      "url": "https://backloggd.com/games/mega-man-star-force-3-red-joker/",
+      "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3z0a.jpg",
+      "posFonte": null,
+      "pos": 337,
+      "grupo": "mega-man-star-force-3-black-ace"
+    },
+    {
+      "titulo": "Fate/Stay Night",
+      "ano": "2004",
+      "nota": 4.106788344540506,
+      "votos": 3125,
+      "url": "https://backloggd.com/games/fate-slash-stay-night/",
+      "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2h3l.jpg",
+      "posFonte": null,
+      "pos": 338,
+      "grupo": "fate-slash-stay-night"
+    },
+    {
+      "titulo": "Pokémon Mystery Dungeon: Explorers of Time",
+      "ano": "2007",
+      "nota": 4.104526748971193,
+      "votos": 4860,
+      "url": "https://backloggd.com/games/pokemon-mystery-dungeon-explorers-of-time/",
+      "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1yzu.jpg",
+      "posFonte": null,
+      "pos": 339,
+      "grupo": "pokemon-mystery-dungeon-explorers-of-time"
+    },
+    {
+      "titulo": "Animal Crossing: New Leaf",
+      "ano": "2012",
+      "nota": 4.095644421803362,
+      "votos": 23557,
+      "url": "https://backloggd.com/games/animal-crossing-new-leaf/",
+      "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob8m6.jpg",
+      "posFonte": null,
+      "pos": 340,
+      "grupo": "animal-crossing-new-leaf"
+    },
+    {
+      "titulo": "Metal Gear Solid 4: Guns of the Patriots",
+      "ano": "2008",
+      "nota": 4.08869457918475,
+      "votos": 23508,
+      "url": "https://backloggd.com/games/metal-gear-solid-4-guns-of-the-patriots/",
+      "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5eju.jpg",
+      "posFonte": null,
+      "pos": 341,
+      "grupo": "metal-gear-solid-4-guns-of-the-patriots"
+    },
+    {
+      "titulo": "Super Mario Galaxy",
+      "ano": "2018",
+      "nota": 4.079407984107845,
+      "votos": 267,
+      "url": "https://backloggd.com/games/super-mario-galaxy--1/",
+      "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4hdg.jpg",
+      "posFonte": null,
+      "pos": 342,
+      "grupo": "super-mario-galaxy--3"
+    },
+    {
+      "titulo": "Mario Kart 8 Deluxe",
+      "ano": "2017",
+      "nota": 4.075999626307922,
+      "votos": 74938,
+      "url": "https://backloggd.com/games/mario-kart-8-deluxe/",
+      "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co213p.jpg",
+      "posFonte": null,
+      "pos": 343,
+      "grupo": "mario-kart-8"
+    },
+    {
+      "titulo": "Pokémon Mystery Dungeon: Explorers of Darkness",
+      "ano": "2007",
+      "nota": 4.062729273661041,
+      "votos": 2725,
+      "url": "https://backloggd.com/games/pokemon-mystery-dungeon-explorers-of-darkness/",
+      "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1yzs.jpg",
+      "posFonte": null,
+      "pos": 344,
+      "grupo": "pokemon-mystery-dungeon-explorers-of-time"
+    },
+    {
+      "titulo": "Clannad Full Voice",
+      "ano": "2008",
+      "nota": 4.0625,
+      "votos": 8,
+      "url": "https://backloggd.com/games/clannad-full-voice/",
+      "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6yuw.jpg",
+      "posFonte": null,
+      "pos": 345,
+      "grupo": "clannad"
+    },
+    {
+      "titulo": "Midnight Club 3: DUB Edition",
+      "ano": "2005",
+      "nota": 4.057909604519774,
+      "votos": 3894,
+      "url": "https://backloggd.com/games/midnight-club-3-dub-edition/",
+      "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2lco.jpg",
+      "posFonte": null,
+      "pos": 346,
+      "grupo": "midnight-club-3-dub-edition"
+    },
+    {
+      "titulo": "Yo-Kai Watch 2: Bony Spirits",
+      "ano": "2014",
+      "nota": 4.056042031523643,
+      "votos": 1142,
+      "url": "https://backloggd.com/games/yo-kai-watch-2-bony-spirits/",
+      "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co24jl.jpg",
+      "posFonte": null,
+      "pos": 347,
+      "grupo": "yo-kai-watch-2-bony-spirits"
+    },
+    {
+      "titulo": "Grand Theft Auto IV",
+      "ano": "2008",
+      "nota": 4.042019441831295,
+      "votos": 60605,
+      "url": "https://backloggd.com/games/grand-theft-auto-iv/",
+      "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2lbv.jpg",
+      "posFonte": null,
+      "pos": 348,
+      "grupo": "grand-theft-auto-iv"
+    },
+    {
+      "titulo": "The Elder Scrolls III: Morrowind",
+      "ano": "2002",
+      "nota": 4.038292736449418,
+      "votos": 9116,
+      "url": "https://backloggd.com/games/the-elder-scrolls-iii-morrowind/",
+      "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2knd.jpg",
+      "posFonte": null,
+      "pos": 349,
+      "grupo": "the-elder-scrolls-iii-morrowind"
+    },
+    {
+      "titulo": "The Legend of Heroes: Ao no Kiseki",
+      "ano": "2011",
+      "nota": 4.032674812750251,
+      "votos": 155,
+      "url": "https://backloggd.com/games/the-legend-of-heroes-ao-no-kiseki/",
+      "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7oqe.jpg",
+      "posFonte": null,
+      "pos": 350,
+      "grupo": "the-legend-of-heroes-ao-no-kiseki"
+    },
+    {
+      "titulo": "The Elder Scrolls V: Skyrim",
+      "ano": "2011",
+      "nota": 4.013687840335405,
+      "votos": 80630,
+      "url": "https://backloggd.com/games/the-elder-scrolls-v-skyrim/",
+      "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocs1l.jpg",
+      "posFonte": null,
+      "pos": 351,
+      "grupo": "the-elder-scrolls-v-skyrim"
+    },
+    {
+      "titulo": "Death Stranding",
+      "ano": "2019",
+      "nota": 4.007672220553232,
+      "votos": 43275,
+      "url": "https://backloggd.com/games/death-stranding/",
+      "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocsvh.jpg",
+      "posFonte": null,
+      "pos": 352,
+      "grupo": "death-stranding"
+    },
+    {
+      "titulo": "The Binding of Isaac: Afterbirth+",
+      "ano": "2017",
+      "nota": 4.000240384615385,
+      "votos": 4161,
+      "url": "https://backloggd.com/games/the-binding-of-isaac-afterbirth-plus/",
+      "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1to9.jpg",
+      "posFonte": null,
+      "pos": 353,
+      "grupo": "the-binding-of-isaac-rebirth"
+    },
+    {
+      "titulo": "Clannad",
+      "ano": "2006",
+      "nota": 4,
+      "votos": 6,
+      "url": "https://backloggd.com/games/clannad--1/",
+      "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6yvc.jpg",
+      "posFonte": null,
+      "pos": 354,
+      "grupo": "clannad"
+    },
+    {
+      "titulo": "Silver Jiken",
+      "ano": "1999",
+      "nota": 3.9776769487640014,
+      "votos": 123,
+      "url": "https://backloggd.com/games/silver-jiken/",
+      "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/coacz8.jpg",
+      "posFonte": null,
+      "pos": 355,
+      "grupo": "silver-jiken"
+    },
+    {
+      "titulo": "Mario Kart 8",
+      "ano": "2014",
+      "nota": 3.890232882901384,
+      "votos": 24348,
+      "url": "https://backloggd.com/games/mario-kart-8/",
+      "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co213q.jpg",
+      "posFonte": null,
+      "pos": 356,
+      "grupo": "mario-kart-8"
+    },
+    {
+      "titulo": "Gyakuten Saiban 3",
+      "ano": "2004",
+      "nota": 3.8801396021409564,
+      "votos": 107,
+      "url": "https://backloggd.com/games/gyakuten-saiban-3/",
+      "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5gpb.jpg",
+      "posFonte": null,
+      "pos": 357,
+      "grupo": "gyakuten-saiban-3"
+    },
+    {
+      "titulo": "Monster Hunter 4",
+      "ano": "2013",
+      "nota": 3.7920802329465957,
+      "votos": 254,
+      "url": "https://backloggd.com/games/monster-hunter-4/",
+      "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaxow.jpg",
+      "posFonte": null,
+      "pos": 358,
+      "grupo": "monster-hunter-4"
+    },
+    {
+      "titulo": "Monster Hunter Generations",
+      "ano": "2015",
+      "nota": 3.7848072562358275,
+      "votos": 2205,
+      "url": "https://backloggd.com/games/monster-hunter-generations/",
+      "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3xrh.jpg",
+      "posFonte": null,
+      "pos": 359,
+      "grupo": "monster-hunter-generations"
     }
   ]
 }

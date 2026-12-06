@@ -33,7 +33,8 @@ test('jogos homônimos ficam separados e as edições explícitas ficam juntas',
     jogo(4, 'Resident Evil 4: Separate Ways', 70),
   ]);
   assert.deepEqual(jogos.map(j => j.pos), [1, 2, 4]);
-  assert.deepEqual(jogos[1].versoes, [{ titulo: 'Resident Evil 4: Ultimate HD Edition', ano: '2004', url: '/games/3/' }]);
+  assert.deepEqual(jogos[1].edicoes.map(j => j.pos), [2, 3]);
+  assert.equal(jogos[1].votos, 180);
 });
 
 test('entradas com o mesmo nome permanecem distintas sem um grupo revisado', () => {
@@ -41,15 +42,20 @@ test('entradas com o mesmo nome permanecem distintas sem um grupo revisado', () 
   assert.deepEqual(jogos.map(j => j.pos), [1, 2]);
 });
 
-test('o grupo mantém a edição mais bem colocada e a mediana exclui a edição repetida', () => {
+test('a média ponderada e os votos somados determinam o ranking e a mediana local', () => {
   const jogos = preparar([
-    jogo(1, 'Outer Wilds: Archaeologist Edition', 10, 'outer-wilds'),
-    jogo(2, 'Outer Wilds', 200, 'outer-wilds'),
-    jogo(3, 'Outro jogo', 100),
+    jogo(1, 'Outer Wilds: Archaeologist Edition', 10, 'outer-wilds', 5),
+    jogo(2, 'Outro jogo', 100, null, 4.6),
+    jogo(3, 'Outer Wilds', 200, 'outer-wilds', 4),
   ]);
-  assert.deepEqual(jogos.map(j => j.pos), [1, 3]);
-  assert.equal(jogos[0].votos, 10);
-  assert.equal(jogos[0].mediana, 100);
-  assert.equal(jogos[0].conf, 0.05);
-  assert.deepEqual(jogos[0].versoes, [{ titulo: 'Outer Wilds', ano: '2004', url: '/games/2/' }]);
+  assert.deepEqual(jogos.map(j => j.pos), [2, 3]);
+  assert.equal(jogos[0].mediana, 210);
+  assert.equal(jogos[1].titulo, 'Outer Wilds');
+  assert.equal(jogos[1].votos, 210);
+  assert.equal(jogos[1].nota, (5 * 10 + 4 * 200) / 210);
+  assert.equal(jogos[1].conf, 1);
+  assert.deepEqual(jogos[1].edicoes.map(j => [j.titulo, j.nota, j.votos]), [
+    ['Outer Wilds', 4, 200],
+    ['Outer Wilds: Archaeologist Edition', 5, 10],
+  ]);
 });

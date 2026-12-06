@@ -157,7 +157,6 @@ def importar(arquivo, top):
     recorte = jogos[:top]
     for posicao, jogo in enumerate(recorte, 1):
         jogo["pos"] = posicao
-        jogo["nota"] = round(jogo["nota"], 4)
         slug = URL_JOGO.fullmatch(jogo["url"])[1]
         if slug in por_slug:
             jogo["grupo"] = por_slug[slug]

@@ -6,17 +6,12 @@ const decimal = new Intl.NumberFormat('pt-BR', { minimumFractionDigits: 2, maxim
 
 function linha(jogo, i) {
   const item = el('linha').content.cloneNode(true);
-  const original = item.querySelector('.original');
   const link = item.querySelector('.titulo');
   const ano = item.querySelector('.ano');
   const capa = item.querySelector('.capa');
   const edicoes = item.querySelector('.edicoes');
   const confianca = item.querySelector('.confianca');
   item.querySelector('.posicao').textContent = i + 1;
-  if (jogo.pos !== i + 1) {
-    original.textContent = `era ${jogo.pos}`;
-    original.hidden = false;
-  }
   link.href = jogo.url;
   link.textContent = jogo.titulo;
   if (jogo.capa) {
@@ -27,17 +22,17 @@ function linha(jogo, i) {
     ano.textContent = jogo.ano;
     ano.hidden = false;
   }
-  if (jogo.versoes.length) {
-    edicoes.querySelector('summary').textContent = jogo.versoes.length === 1
-      ? '1 outra edição'
-      : `${jogo.versoes.length} outras edições`;
+  if (jogo.edicoes.length) {
+    edicoes.querySelector('summary').textContent = `${jogo.edicoes.length} edições unificadas`;
     const lista = edicoes.querySelector('ul');
-    for (const versao of jogo.versoes) {
+    for (const versao of jogo.edicoes) {
       const edicao = document.createElement('li');
       const linkEdicao = document.createElement('a');
+      const dadosEdicao = document.createElement('small');
       linkEdicao.href = versao.url;
       linkEdicao.textContent = versao.ano ? `${versao.titulo} (${versao.ano})` : versao.titulo;
-      edicao.append(linkEdicao);
+      dadosEdicao.textContent = `Nota ${decimal.format(versao.nota)} · ${inteiro.format(versao.votos)} votos`;
+      edicao.append(linkEdicao, dadosEdicao);
       lista.append(edicao);
     }
     edicoes.hidden = false;
@@ -56,7 +51,7 @@ function iniciar(dados) {
   el('origem').href = dados.fonte.url;
   el('origem').textContent = dados.fonte.titulo;
   el('fonte').hidden = false;
-  el('escopo').textContent = `O recorte parte de ${inteiro.format(dados.totalFonte)} entradas da lista Mais bem avaliados do Backloggd. A média bruta ordena os jogos, e o agrupamento deixa ${inteiro.format(jogos.length)} entradas.`;
+  el('escopo').textContent = `O recorte parte de ${inteiro.format(dados.totalFonte)} entradas da lista Mais bem avaliados do Backloggd. Após a unificação, o recorte tem ${inteiro.format(jogos.length)} entradas.`;
   const maior = jogos.find(jogo => jogo.conf === 1);
   if (maior) {
     el('conf75').textContent = `Cerca de ${fator.format(Math.sqrt(maior.razao))} vezes os votos da mediana`;
@@ -76,7 +71,7 @@ function iniciar(dados) {
   renderizar();
 }
 
-fetch('data.json?v=3')
+fetch('data.json?v=7')
   .then(resposta => {
     if (!resposta.ok) throw new Error(`HTTP ${resposta.status}`);
     return resposta.json();

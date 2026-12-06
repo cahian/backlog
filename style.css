@@ -67,8 +67,7 @@ select {
 }
 .pos, .nota, .amostra { font-variant-numeric: tabular-nums; }
 .pos { grid-area: pos; color: var(--acento); font-size: 1.55rem; font-weight: 700; line-height: 1.05; }
-.pos small, .nota small { display: block; color: var(--suave); font-size: 0.7rem; font-weight: 400; }
-.pos small { margin-top: 0.22rem; }
+.nota small { display: block; color: var(--suave); font-size: 0.7rem; font-weight: 400; }
 .capa { grid-area: capa; display: block; width: 100%; height: auto; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 0.22rem; background: var(--painel); }
 .creditos { color: var(--suave); font-size: 0.8rem; padding-bottom: 1.25rem; }
 .jogo h2 { margin: 0; font-size: 1.1rem; line-height: 1.22; overflow-wrap: anywhere; }
@@ -76,6 +75,8 @@ select {
 .titulo:hover { text-decoration: underline; }
 .ano, .edicoes { color: var(--suave); font-size: 0.78rem; }
 .edicoes ul { margin: 0.3rem 0 0; padding-left: 1.1rem; }
+.edicoes li + li { margin-top: 0.3rem; }
+.edicoes small { display: block; font-size: inherit; }
 .descricao { grid-area: titulo; }
 .amostra { grid-area: votos; }
 .contagem-votos { font-size: 0.86rem; }

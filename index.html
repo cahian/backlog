@@ -6,9 +6,9 @@
   <meta name="description" content="Ranking de jogos com as avaliações da comunidade Backloggd, volume de votos e confiança relativa por jogo.">
   <meta name="theme-color" content="#111716">
   <title>Top Backloggd · Ranking de jogos</title>
-  <link rel="stylesheet" href="style.css?v=6">
-  <script src="rank.js?v=6" defer></script>
-  <script src="app.js?v=6" defer></script>
+  <link rel="stylesheet" href="style.css?v=7">
+  <script src="rank.js?v=7" defer></script>
+  <script src="app.js?v=7" defer></script>
 </head>
 <body>
   <header class="wrap">
@@ -17,7 +17,7 @@
     <p class="intro">Notas e votos da comunidade Backloggd, com uma entrada por jogo.</p>
     <details class="metodo">
       <summary>Como o ranking funciona</summary>
-      <p>A ordem segue a média das notas de 0,5 a 5. Empates exatos seguem a ordem alfabética.</p>
+      <p>A classificação segue a nota média de 0,5 a 5. Para um jogo com várias edições no recorte, somamos os votos e calculamos a média ponderada. Multiplicamos a nota de cada edição pelos votos dela, somamos os resultados e dividimos pelo total de votos. Empates exatos seguem a ordem alfabética.</p>
       <p>A confiança relativa compara os votos do jogo com a mediana de até 10 jogos acima e 10 abaixo no ranking sem duplicatas.</p>
       <dl class="escala">
         <div><dt>0%</dt><dd>Sem votos</dd></div>
@@ -27,7 +27,7 @@
         <div><dt>100%</dt><dd id="conf100">A maior proporção de votos do recorte</dd></div>
       </dl>
       <p>Até 50%, o índice cresce na mesma proporção dos votos. Acima de 50%, cresce em escala logarítmica para distinguir jogos com volumes altos de avaliações.</p>
-      <p>Ports, remasterizações e edições do mesmo jogo aparecem juntas. A versão com a maior nota média representa o grupo com seus próprios votos. Remakes com mudanças substanciais têm entrada própria. A lista reúne jogos e exclui DLCs, mods e coletâneas de jogos distintos.</p>
+      <p>Ports, remasterizações e edições do mesmo jogo aparecem juntas. A edição mais votada fornece o nome e a capa. A contagem soma avaliações, e uma mesma pessoa pode ter avaliado mais de uma edição. Remakes com mudanças substanciais têm entrada própria. A lista reúne jogos e exclui DLCs, mods e coletâneas de jogos distintos.</p>
       <p id="escopo"></p>
     </details>
   </header>
@@ -56,7 +56,7 @@
 
   <template id="linha">
     <li class="jogo">
-      <div class="pos"><span class="posicao"></span><small class="original" hidden></small></div>
+      <div class="pos posicao"></div>
       <img class="capa" alt="" width="54" height="72" loading="lazy" decoding="async" hidden>
       <div class="descricao">
         <h2><a class="titulo"></a></h2>

@@ -1,5 +1,6 @@
 (function (root) {
   const JANELA = 10;
+  const alfabeto = new Intl.Collator('pt-BR');
 
   function mediana(votos) {
     const ordem = [...votos].sort((a, b) => a - b);
@@ -8,7 +9,8 @@
   }
 
   function preparar(lista) {
-    const ordenados = agrupar([...lista].sort((a, b) => a.pos - b.pos));
+    const ordenados = agrupar(lista)
+      .sort((a, b) => b.nota - a.nota || alfabeto.compare(a.titulo, b.titulo) || a.pos - b.pos);
     const jogos = ordenados.map((jogo, i) => {
       const antes = ordenados.slice(Math.max(0, i - JANELA), i);
       const depois = ordenados.slice(i + 1, i + JANELA + 1);
@@ -27,20 +29,22 @@
 
   function agrupar(jogos) {
     const grupos = new Map();
-    const resultado = [];
     for (const jogo of jogos) {
-      const grupo = jogo.grupo;
-      const anterior = grupo && grupos.get(grupo);
-      if (anterior) {
-        const { titulo, ano, url } = jogo;
-        anterior.versoes.push({ titulo, ano, url });
-      } else {
-        const linha = { ...jogo, versoes: [] };
-        if (grupo) grupos.set(grupo, linha);
-        resultado.push(linha);
-      }
+      const chave = jogo.grupo || jogo;
+      const edicoes = grupos.get(chave) || [];
+      edicoes.push(jogo);
+      grupos.set(chave, edicoes);
     }
-    return resultado;
+
+    return Array.from(grupos.values(), edicoes => {
+      if (edicoes.length === 1) return { ...edicoes[0], edicoes: [] };
+
+      edicoes.sort((a, b) => b.votos - a.votos || a.pos - b.pos);
+      const principal = edicoes[0];
+      const votos = edicoes.reduce((total, edicao) => total + edicao.votos, 0);
+      const pontos = edicoes.reduce((total, edicao) => total + edicao.nota * edicao.votos, 0);
+      return { ...principal, votos, nota: votos ? pontos / votos : principal.nota, edicoes };
+    });
   }
 
   const api = { preparar };

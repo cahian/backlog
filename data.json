@@ -357,7 +357,8 @@
       "votos": 8409,
       "ano": "2021",
       "url": "https://backloggd.com/games/mass-effect-legendary-edition/",
-      "pos": 41
+      "pos": 41,
+      "grupo": "mass-effect-trilogy"
     },
     {
       "titulo": "Mother 3",
@@ -441,7 +442,8 @@
       "votos": 175,
       "ano": "2012",
       "url": "https://backloggd.com/games/mass-effect-trilogy/",
-      "pos": 51
+      "pos": 51,
+      "grupo": "mass-effect-trilogy"
     },
     {
       "titulo": "Hollow Knight: Silksong",
@@ -1969,7 +1971,8 @@
       "votos": 608,
       "ano": "2022",
       "url": "https://backloggd.com/games/minecraft-java-and-bedrock-edition/",
-      "pos": 231
+      "pos": 231,
+      "grupo": "minecraft-java-edition"
     },
     {
       "titulo": "We Love Katamari",
@@ -2234,7 +2237,8 @@
       "votos": 339,
       "ano": "2004",
       "url": "https://backloggd.com/games/street-fighter-iii-3rd-strike--2/",
-      "pos": 263
+      "pos": 263,
+      "grupo": "street-fighter-iii-3rd-strike"
     },
     {
       "titulo": "Animal Crossing: New Leaf - Welcome amiibo!",
@@ -2442,7 +2446,8 @@
       "votos": 78539,
       "ano": "2011",
       "url": "https://backloggd.com/games/minecraft-java-edition/",
-      "pos": 288
+      "pos": 288,
+      "grupo": "minecraft-java-edition"
     },
     {
       "titulo": "Moon: Remix RPG Adventure",
@@ -2640,7 +2645,8 @@
       "votos": 223,
       "ano": "2012",
       "url": "https://backloggd.com/games/the-world-ends-with-you-solo-remix/",
-      "pos": 312
+      "pos": 312,
+      "grupo": "the-world-ends-with-you"
     },
     {
       "titulo": "The Legend of Zelda: Twilight Princess HD",
@@ -2823,7 +2829,8 @@
       "votos": 3156,
       "ano": "1999",
       "url": "https://backloggd.com/games/system-shock-2/",
-      "pos": 334
+      "pos": 334,
+      "grupo": "system-shock-2"
     },
     {
       "titulo": "Dragon Quest V: Hand of the Heavenly Bride",
@@ -2914,7 +2921,8 @@
       "votos": 228,
       "ano": "2025",
       "url": "https://backloggd.com/games/system-shock-2-25th-anniversary-remaster/",
-      "pos": 345
+      "pos": 345,
+      "grupo": "system-shock-2"
     },
     {
       "titulo": "Project M",
@@ -3111,7 +3119,8 @@
       "votos": 7316,
       "ano": "2007",
       "url": "https://backloggd.com/games/the-world-ends-with-you/",
-      "pos": 369
+      "pos": 369,
+      "grupo": "the-world-ends-with-you"
     },
     {
       "titulo": "Celeste",
@@ -3264,7 +3273,8 @@
       "votos": 243,
       "ano": "2018",
       "url": "https://backloggd.com/games/super-mario-galaxy--1/",
-      "pos": 388
+      "pos": 388,
+      "grupo": "super-mario-galaxy--3"
     },
     {
       "titulo": "Fate/Hollow Ataraxia",

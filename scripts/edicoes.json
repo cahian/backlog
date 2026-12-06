@@ -162,7 +162,8 @@
   "super-mario-galaxy--3": [
     "super-mario-galaxy--3",
     "super-mario-galaxy",
-    "super-mario-galaxy--2"
+    "super-mario-galaxy--2",
+    "super-mario-galaxy--1"
   ],
   "super-mario-galaxy-2--1": [
     "super-mario-galaxy-2--1",
@@ -268,7 +269,8 @@
   "street-fighter-iii-3rd-strike": [
     "street-fighter-iii-3rd-strike",
     "street-fighter-iii-3rd-strike--1",
-    "street-fighter-iii-3rd-strike-online-edition"
+    "street-fighter-iii-3rd-strike-online-edition",
+    "street-fighter-iii-3rd-strike--2"
   ],
   "lisa-the-painful": [
     "lisa-the-painful",
@@ -290,5 +292,21 @@
   "dwarf-fortress--1": [
     "dwarf-fortress--1",
     "dwarf-fortress"
+  ],
+  "minecraft-java-edition": [
+    "minecraft-java-edition",
+    "minecraft-java-and-bedrock-edition"
+  ],
+  "mass-effect-trilogy": [
+    "mass-effect-trilogy",
+    "mass-effect-legendary-edition"
+  ],
+  "system-shock-2": [
+    "system-shock-2",
+    "system-shock-2-25th-anniversary-remaster"
+  ],
+  "the-world-ends-with-you": [
+    "the-world-ends-with-you",
+    "the-world-ends-with-you-solo-remix"
   ]
 }

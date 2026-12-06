@@ -1,14 +1,15 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
-const { preparar, filtrar } = require('./rank.js');
+const { preparar } = require('./rank.js');
 
-const jogo = (pos, titulo, votos, grupo) => ({ pos, titulo, votos, grupo });
+const jogo = (pos, titulo, votos, grupo, nota = 4.5) => ({ pos, titulo, votos, grupo, nota });
 
-test('a mediana compara vizinhos antes de qualquer filtro', () => {
-  const jogos = preparar([jogo(1, 'A', 1), jogo(2, 'B', 20), jogo(3, 'C', 2)]);
+test('a confiança mede a proporção da mediana sem teto, preservando a nota e a ordem', () => {
+  const jogos = preparar([jogo(1, 'A', 1, null, 4.6), jogo(2, 'B', 20), jogo(3, 'C', 2)]);
   assert.equal(jogos[0].mediana, 11);
   assert.equal(jogos[1].mediana, 1.5);
-  assert.deepEqual(filtrar(jogos, { min: 0.25 }).map(j => j.pos), [2]);
+  assert.equal(jogos[1].conf, 20 / 1.5);
+  assert.deepEqual(jogos.map(j => [j.pos, j.nota]), [[1, 4.6], [2, 4.5], [3, 4.5]]);
 });
 
 test('jogos homônimos ficam separados e as edições explícitas ficam juntas', () => {
@@ -18,22 +19,24 @@ test('jogos homônimos ficam separados e as edições explícitas ficam juntas',
     jogo(3, 'Resident Evil 4: Ultimate HD Edition', 80, 're4-original'),
     jogo(4, 'Resident Evil 4: Separate Ways', 70),
   ]);
-  const filtrados = filtrar(jogos);
-  assert.deepEqual(filtrados.map(j => j.pos), [1, 2, 4]);
-  assert.deepEqual(filtrados[1].versoes, ['Resident Evil 4: Ultimate HD Edition']);
+  assert.deepEqual(jogos.map(j => j.pos), [1, 2, 4]);
+  assert.deepEqual(jogos[1].versoes, ['Resident Evil 4: Ultimate HD Edition']);
 });
 
 test('entradas com o mesmo nome permanecem distintas sem um grupo revisado', () => {
   const jogos = preparar([jogo(1, 'Prey', 200), jogo(2, 'Prey', 100)]);
-  assert.deepEqual(filtrar(jogos).map(j => j.pos), [1, 2]);
+  assert.deepEqual(jogos.map(j => j.pos), [1, 2]);
 });
 
-test('o grupo mantém a edição mais bem colocada que passa pelo corte', () => {
+test('o grupo mantém a edição mais bem colocada e a mediana exclui a edição repetida', () => {
   const jogos = preparar([
     jogo(1, 'Outer Wilds: Archaeologist Edition', 10, 'outer-wilds'),
     jogo(2, 'Outer Wilds', 200, 'outer-wilds'),
     jogo(3, 'Outro jogo', 100),
   ]);
-  assert.deepEqual(filtrar(jogos, { min: 0.25 }).map(j => j.pos), [2, 3]);
-  assert.deepEqual(filtrar(jogos, { semDuplicados: false }).map(j => j.pos), [1, 2, 3]);
+  assert.deepEqual(jogos.map(j => j.pos), [1, 3]);
+  assert.equal(jogos[0].votos, 10);
+  assert.equal(jogos[0].mediana, 100);
+  assert.equal(jogos[0].conf, 0.1);
+  assert.deepEqual(jogos[0].versoes, ['Outer Wilds']);
 });

@@ -3,12 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Ranking de jogos com as avaliações da comunidade Backloggd, volume de votos e filtro de edições repetidas.">
+  <meta name="description" content="Ranking de jogos com as avaliações da comunidade Backloggd, volume de votos e confiança relativa por jogo.">
   <meta name="theme-color" content="#111716">
   <title>Top Backloggd · Ranking de jogos</title>
-  <link rel="stylesheet" href="style.css">
-  <script src="rank.js" defer></script>
-  <script src="app.js" defer></script>
+  <link rel="stylesheet" href="style.css?v=2">
+  <script src="rank.js?v=2" defer></script>
+  <script src="app.js?v=2" defer></script>
 </head>
 <body>
   <header class="wrap">
@@ -17,20 +17,15 @@
     <p class="intro">Os jogos mais bem avaliados no recorte, com a contagem de votos que sustenta cada nota.</p>
     <details class="metodo">
       <summary>Como o ranking funciona</summary>
-      <p>A posição vem da média das notas de 0,5 a 5. Em caso de empate, a entrada com mais votos aparece primeiro.</p>
-      <p>A confiabilidade divide os votos da entrada pela mediana dos votos de até 10 posições acima e 10 abaixo, com teto de 100%. Se a entrada tem metade dos votos da mediana, ela marca 50%. Alta começa em 60% e média em 25%.</p>
-      <p>O filtro de edições mantém a versão mais bem colocada entre as que passam pelo corte. Cada edição preserva sua própria nota e seus votos. Expansões e remakes distintos podem aparecer separadamente.</p>
+      <p>A ordem segue a média das notas de 0,5 a 5. Empates exatos seguem a ordem alfabética.</p>
+      <p>A confiança relativa compara os votos do jogo com a mediana de até 10 jogos acima e 10 abaixo no ranking sem duplicatas. Se a mediana for mil votos, 500 votos dão 50% e dois mil dão 200%. A nota e a posição vêm da média das avaliações.</p>
+      <p>A lista mostra uma entrada por grupo de edições. A versão com melhor nota mantém seus próprios votos. Expansões e remakes distintos podem aparecer separadamente.</p>
       <p id="escopo"></p>
     </details>
   </header>
 
   <div class="filtros" id="filtros" hidden>
     <div class="wrap controles">
-      <label class="controle-min">
-        <span>Confiabilidade mínima <output id="minv" for="min">25%</output></span>
-        <input id="min" type="range" min="0" max="100" step="5" value="25" aria-valuetext="25%">
-      </label>
-      <label class="controle-dup"><input id="dup" type="checkbox" checked> Agrupar edições</label>
       <label class="controle-top">
         Mostrar
         <select id="top">
@@ -45,7 +40,7 @@
 
   <main class="wrap">
     <p id="cont" role="status">Carregando ranking…</p>
-    <noscript>Ative o JavaScript para abrir o ranking e usar os filtros.</noscript>
+    <noscript>Ative o JavaScript para abrir o ranking.</noscript>
     <ol id="lista" aria-label="Ranking de jogos" role="list"></ol>
     <p id="fim" hidden><a href="#">Voltar ao topo ↑</a></p>
   </main>
@@ -63,10 +58,7 @@
       </div>
       <div class="amostra">
         <div class="contagem-votos"></div>
-        <div class="confianca">
-          <meter min="0" max="100" value="0" aria-label="Confiabilidade relativa"></meter>
-          <span class="percentual"></span>
-        </div>
+        <div class="confianca"><span>Confiança</span> <strong class="percentual"></strong></div>
       </div>
       <div class="nota"><strong></strong><small>/ 5</small></div>
     </li>

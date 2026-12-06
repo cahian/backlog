@@ -58,7 +58,7 @@ def importar(arquivo, top):
             por_slug[slug] = grupo
 
     jogos = ler_jogos(arquivo)
-    jogos.sort(key=lambda j: (-j["nota"], -j["votos"], j["url"]))
+    jogos.sort(key=lambda j: (-j["nota"], j["titulo"].casefold(), j["url"]))
     recorte = jogos[:top]
     for posicao, jogo in enumerate(recorte, 1):
         jogo["pos"] = posicao

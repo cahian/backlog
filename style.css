@@ -39,14 +39,7 @@ summary { cursor: pointer; }
   padding-block: 0.7rem;
   font-size: 0.875rem;
 }
-.controle-min { display: grid; min-width: 12rem; }
-.controle-min span { display: flex; justify-content: space-between; gap: 0.5rem; }
-.controle-min output { color: var(--acento); font-weight: 700; }
-input { accent-color: var(--acento); }
-input[type="range"] { width: 100%; margin: 0; min-height: 1.35rem; }
-input[type="checkbox"] { width: 1.1rem; height: 1.1rem; margin: 0; }
-.controle-dup, .controle-top { display: flex; gap: 0.6rem; align-items: center; }
-.controle-top { margin-left: auto; }
+.controle-top { display: flex; gap: 0.6rem; align-items: center; }
 select {
   padding: 0.36rem 0.45rem;
   border: 1px solid var(--linha);
@@ -67,7 +60,7 @@ select {
   min-height: 4.65rem;
   border-bottom: 1px solid var(--linha);
 }
-.pos, .nota, .amostra, output { font-variant-numeric: tabular-nums; }
+.pos, .nota, .amostra { font-variant-numeric: tabular-nums; }
 .pos { color: var(--acento); font-size: 1.55rem; font-weight: 700; line-height: 1.05; }
 .pos small, .nota small { display: block; color: var(--suave); font-size: 0.7rem; font-weight: 400; }
 .pos small { margin-top: 0.22rem; }
@@ -77,22 +70,12 @@ select {
 .ano, .edicoes { color: var(--suave); font-size: 0.78rem; }
 .edicoes ul { margin: 0.3rem 0 0; padding-left: 1.1rem; }
 .contagem-votos { font-size: 0.86rem; }
-.confianca { display: flex; align-items: center; gap: 0.38rem; font-size: 0.7rem; white-space: nowrap; }
-.alta { --grau: #b6db74; }
-.media { --grau: #efc775; }
-.baixa { --grau: #f4a59d; }
-.confianca { color: var(--grau); }
-meter { width: 3.35rem; height: 0.45rem; }
-meter::-webkit-meter-bar { background: var(--linha); border: 0; border-radius: 1rem; }
-meter::-webkit-meter-optimum-value { background: var(--grau); border-radius: 1rem; }
-meter::-moz-meter-bar { background: var(--grau); border-radius: 1rem; }
+.confianca { color: var(--suave); font-size: 0.75rem; white-space: nowrap; }
+.confianca strong { color: var(--texto); font-weight: 600; }
 .nota { text-align: right; font-size: 1.45rem; line-height: 1.05; }
 
 @media (max-width: 600px) {
   .wrap { width: calc(100% - 1.5rem); }
-  .controles { justify-content: space-between; }
-  .controle-min { flex-basis: 100%; }
-  .controle-top { margin-left: 0; }
   .jogo {
     grid-template-columns: 2.35rem minmax(0, 1fr) 3.4rem;
     grid-template-areas: "pos titulo nota" ". votos votos";

@@ -8,6 +8,7 @@ function linha(jogo, i) {
   const original = item.querySelector('.original');
   const link = item.querySelector('.titulo');
   const ano = item.querySelector('.ano');
+  const capa = item.querySelector('.capa');
   const edicoes = item.querySelector('.edicoes');
   const confianca = item.querySelector('.confianca');
   item.querySelector('.posicao').textContent = i + 1;
@@ -17,6 +18,10 @@ function linha(jogo, i) {
   }
   link.href = jogo.url;
   link.textContent = jogo.titulo;
+  if (jogo.capa) {
+    capa.src = jogo.capa;
+    capa.hidden = false;
+  }
   if (jogo.ano) {
     ano.textContent = jogo.ano;
     ano.hidden = false;
@@ -26,9 +31,12 @@ function linha(jogo, i) {
       ? '1 outra edição'
       : `${jogo.versoes.length} outras edições`;
     const lista = edicoes.querySelector('ul');
-    for (const titulo of jogo.versoes) {
+    for (const versao of jogo.versoes) {
       const edicao = document.createElement('li');
-      edicao.textContent = titulo;
+      const linkEdicao = document.createElement('a');
+      linkEdicao.href = versao.url;
+      linkEdicao.textContent = versao.ano ? `${versao.titulo} (${versao.ano})` : versao.titulo;
+      edicao.append(linkEdicao);
       lista.append(edicao);
     }
     edicoes.hidden = false;
@@ -43,14 +51,16 @@ function linha(jogo, i) {
 
 function iniciar(dados) {
   const jogos = Rank.preparar(dados.jogos);
-  el('mes').textContent = dados.fonte.mes;
+  el('mes').textContent = dados.fonte.data || dados.fonte.mes;
   el('origem').href = dados.fonte.url;
+  el('origem').textContent = dados.fonte.titulo;
   el('fonte').hidden = false;
-  el('escopo').textContent = `Seleção de ${inteiro.format(jogos.length)} entradas após agrupar edições, entre ${inteiro.format(dados.totalFonte)} com nota e votos no recorte de ${dados.fonte.titulo}.`;
+  el('escopo').textContent = `O recorte parte de ${inteiro.format(dados.totalFonte)} entradas da lista Mais bem avaliados do Backloggd. A média bruta ordena os jogos, e o agrupamento deixa ${inteiro.format(jogos.length)} entradas.`;
   el('filtros').hidden = false;
 
   function renderizar() {
-    const exibidos = jogos.slice(0, Number(el('top').value));
+    const limite = el('top').value;
+    const exibidos = limite === 'tudo' ? jogos : jogos.slice(0, Number(limite));
     el('cont').textContent = `${inteiro.format(exibidos.length)} de ${inteiro.format(jogos.length)} entradas`;
     el('lista').replaceChildren(...exibidos.map(linha));
     el('fim').hidden = exibidos.length === 0;
@@ -60,7 +70,7 @@ function iniciar(dados) {
   renderizar();
 }
 
-fetch('data.json?v=2')
+fetch('data.json?v=3')
   .then(resposta => {
     if (!resposta.ok) throw new Error(`HTTP ${resposta.status}`);
     return resposta.json();

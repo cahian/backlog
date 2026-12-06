@@ -6,20 +6,20 @@
   <meta name="description" content="Ranking de jogos com as avaliações da comunidade Backloggd, volume de votos e confiança relativa por jogo.">
   <meta name="theme-color" content="#111716">
   <title>Top Backloggd · Ranking de jogos</title>
-  <link rel="stylesheet" href="style.css?v=2">
-  <script src="rank.js?v=2" defer></script>
-  <script src="app.js?v=2" defer></script>
+  <link rel="stylesheet" href="style.css?v=3">
+  <script src="rank.js?v=3" defer></script>
+  <script src="app.js?v=3" defer></script>
 </head>
 <body>
   <header class="wrap">
-    <p class="fonte" id="fonte" hidden>Dados de <span id="mes"></span> · <a id="origem">Fonte no Kaggle</a></p>
+    <p class="fonte" id="fonte" hidden>Dados de <span id="mes"></span> · <a id="origem">Fonte</a></p>
     <h1>Top Backloggd</h1>
-    <p class="intro">Os jogos mais bem avaliados no recorte, com a contagem de votos que sustenta cada nota.</p>
+    <p class="intro">Notas e votos da comunidade Backloggd, com uma entrada por jogo.</p>
     <details class="metodo">
       <summary>Como o ranking funciona</summary>
       <p>A ordem segue a média das notas de 0,5 a 5. Empates exatos seguem a ordem alfabética.</p>
-      <p>A confiança relativa compara os votos do jogo com a mediana de até 10 jogos acima e 10 abaixo no ranking sem duplicatas. Se a mediana for mil votos, 500 votos dão 50% e dois mil dão 200%. A nota e a posição vêm da média das avaliações.</p>
-      <p>A lista mostra uma entrada por grupo de edições. A versão com melhor nota mantém seus próprios votos. Expansões e remakes distintos podem aparecer separadamente.</p>
+      <p>A confiança relativa compara os votos do jogo com a mediana de até 10 jogos acima e 10 abaixo no ranking sem duplicatas. Se a mediana for mil votos, 500 votos dão 50% e dois mil dão 200%.</p>
+      <p>Ports, remasterizações e edições do mesmo jogo aparecem juntas. A versão com a maior nota média representa o grupo com seus próprios votos. Remakes com mudanças substanciais têm entrada própria. A lista reúne jogos e exclui DLCs, mods e coletâneas de jogos distintos.</p>
       <p id="escopo"></p>
     </details>
   </header>
@@ -32,7 +32,7 @@
           <option value="50">Top 50</option>
           <option value="100" selected>Top 100</option>
           <option value="200">Top 200</option>
-          <option value="400">Tudo</option>
+          <option value="tudo">Tudo</option>
         </select>
       </label>
     </div>
@@ -43,11 +43,13 @@
     <noscript>Ative o JavaScript para abrir o ranking.</noscript>
     <ol id="lista" aria-label="Ranking de jogos" role="list"></ol>
     <p id="fim" hidden><a href="#">Voltar ao topo ↑</a></p>
+    <footer class="creditos">Capas de <a href="https://www.igdb.com/">IGDB</a>, exibidas no Backloggd.</footer>
   </main>
 
   <template id="linha">
     <li class="jogo">
       <div class="pos"><span class="posicao"></span><small class="original" hidden></small></div>
+      <img class="capa" alt="" width="54" height="72" loading="lazy" decoding="async" hidden>
       <div class="descricao">
         <h2><a class="titulo"></a></h2>
         <span class="ano" hidden></span>

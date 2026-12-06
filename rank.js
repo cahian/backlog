@@ -29,7 +29,8 @@
       const grupo = jogo.grupo;
       const anterior = grupo && grupos.get(grupo);
       if (anterior) {
-        anterior.versoes.push(jogo.titulo);
+        const { titulo, ano, url } = jogo;
+        anterior.versoes.push({ titulo, ano, url });
       } else {
         const linha = { ...jogo, versoes: [] };
         if (grupo) grupos.set(grupo, linha);

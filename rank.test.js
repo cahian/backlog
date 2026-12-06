@@ -2,7 +2,7 @@ const test = require('node:test');
 const assert = require('node:assert/strict');
 const { preparar } = require('./rank.js');
 
-const jogo = (pos, titulo, votos, grupo, nota = 4.5) => ({ pos, titulo, votos, grupo, nota });
+const jogo = (pos, titulo, votos, grupo, nota = 4.5) => ({ pos, titulo, votos, grupo, nota, ano: "2004", url: `/games/${pos}/` });
 
 test('a confiança mede a proporção da mediana sem teto, preservando a nota e a ordem', () => {
   const jogos = preparar([jogo(1, 'A', 1, null, 4.6), jogo(2, 'B', 20), jogo(3, 'C', 2)]);
@@ -20,7 +20,7 @@ test('jogos homônimos ficam separados e as edições explícitas ficam juntas',
     jogo(4, 'Resident Evil 4: Separate Ways', 70),
   ]);
   assert.deepEqual(jogos.map(j => j.pos), [1, 2, 4]);
-  assert.deepEqual(jogos[1].versoes, ['Resident Evil 4: Ultimate HD Edition']);
+  assert.deepEqual(jogos[1].versoes, [{ titulo: 'Resident Evil 4: Ultimate HD Edition', ano: '2004', url: '/games/3/' }]);
 });
 
 test('entradas com o mesmo nome permanecem distintas sem um grupo revisado', () => {
@@ -38,5 +38,5 @@ test('o grupo mantém a edição mais bem colocada e a mediana exclui a edição
   assert.equal(jogos[0].votos, 10);
   assert.equal(jogos[0].mediana, 100);
   assert.equal(jogos[0].conf, 0.1);
-  assert.deepEqual(jogos[0].versoes, ['Outer Wilds']);
+  assert.deepEqual(jogos[0].versoes, [{ titulo: 'Outer Wilds', ano: '2004', url: '/games/2/' }]);
 });

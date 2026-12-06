@@ -53,7 +53,8 @@ select {
 #fim { color: var(--suave); font-size: 0.9rem; margin-block: 1.5rem 3rem; }
 .jogo {
   display: grid;
-  grid-template-columns: 3.6rem minmax(0, 1fr) 9rem 4.15rem;
+  grid-template-columns: 3.35rem 3.375rem minmax(0, 1fr) 8.5rem 4.15rem;
+  grid-template-areas: "pos capa titulo votos nota";
   align-items: center;
   gap: clamp(0.45rem, 2vw, 1.35rem);
   padding-block: 0.8rem;
@@ -61,30 +62,33 @@ select {
   border-bottom: 1px solid var(--linha);
 }
 .pos, .nota, .amostra { font-variant-numeric: tabular-nums; }
-.pos { color: var(--acento); font-size: 1.55rem; font-weight: 700; line-height: 1.05; }
+.pos { grid-area: pos; color: var(--acento); font-size: 1.55rem; font-weight: 700; line-height: 1.05; }
 .pos small, .nota small { display: block; color: var(--suave); font-size: 0.7rem; font-weight: 400; }
 .pos small { margin-top: 0.22rem; }
+.capa { grid-area: capa; display: block; width: 100%; height: auto; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 0.22rem; background: var(--painel); }
+.creditos { color: var(--suave); font-size: 0.8rem; padding-bottom: 1.25rem; }
 .jogo h2 { margin: 0; font-size: 1.1rem; line-height: 1.22; overflow-wrap: anywhere; }
 .titulo { text-decoration: none; }
 .titulo:hover { text-decoration: underline; }
 .ano, .edicoes { color: var(--suave); font-size: 0.78rem; }
 .edicoes ul { margin: 0.3rem 0 0; padding-left: 1.1rem; }
+.descricao { grid-area: titulo; }
+.amostra { grid-area: votos; }
 .contagem-votos { font-size: 0.86rem; }
 .confianca { color: var(--suave); font-size: 0.75rem; white-space: nowrap; }
 .confianca strong { color: var(--texto); font-weight: 600; }
-.nota { text-align: right; font-size: 1.45rem; line-height: 1.05; }
+.nota { grid-area: nota; text-align: right; font-size: 1.45rem; line-height: 1.05; }
 
 @media (max-width: 600px) {
   .wrap { width: calc(100% - 1.5rem); }
   .jogo {
-    grid-template-columns: 2.35rem minmax(0, 1fr) 3.4rem;
-    grid-template-areas: "pos titulo nota" ". votos votos";
+    grid-template-columns: 1.9rem 2.625rem minmax(0, 1fr) 3rem;
+    grid-template-areas: "pos capa titulo nota" ". capa votos votos";
     align-items: start;
     gap: 0.28rem 0.6rem;
   }
-  .pos { grid-area: pos; font-size: 1.25rem; }
-  .descricao { grid-area: titulo; }
-  .nota { grid-area: nota; font-size: 1.21rem; }
-  .amostra { grid-area: votos; display: flex; align-items: center; flex-wrap: wrap; gap: 0.15rem 0.7rem; }
+  .pos { font-size: 1.15rem; }
+  .nota { font-size: 1.21rem; }
+  .amostra { display: flex; align-items: center; flex-wrap: wrap; gap: 0.15rem 0.7rem; }
   .jogo h2 { font-size: 1rem; }
 }

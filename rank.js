@@ -17,7 +17,7 @@
       return {
         ...jogo,
         mediana: referencia,
-        conf: referencia ? jogo.votos / referencia : 1,
+        conf: referencia ? Math.min(1, jogo.votos / referencia) : 1,
       };
     });
   }

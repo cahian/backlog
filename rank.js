@@ -14,10 +14,11 @@
       const depois = jogos.slice(i + 1, i + JANELA + 1);
       const vizinhos = [...antes, ...depois].map(j => j.votos);
       const referencia = vizinhos.length ? mediana(vizinhos) : jogo.votos;
+      const total = jogo.votos + referencia;
       return {
         ...jogo,
         mediana: referencia,
-        conf: referencia ? Math.min(1, jogo.votos / referencia) : 1,
+        conf: total ? jogo.votos / total : 0.5,
       };
     });
   }

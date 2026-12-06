@@ -7,7 +7,7 @@
   <meta name="theme-color" content="#111716">
   <title>Top Backloggd · Ranking de jogos</title>
   <link rel="stylesheet" href="style.css?v=3">
-  <script src="rank.js?v=4" defer></script>
+  <script src="rank.js?v=5" defer></script>
   <script src="app.js?v=3" defer></script>
 </head>
 <body>
@@ -18,7 +18,7 @@
     <details class="metodo">
       <summary>Como o ranking funciona</summary>
       <p>A ordem segue a média das notas de 0,5 a 5. Empates exatos seguem a ordem alfabética.</p>
-      <p>A confiança relativa compara os votos do jogo com a mediana de até 10 jogos acima e 10 abaixo no ranking sem duplicatas. Se a mediana for mil votos, 500 votos dão 50%. A partir de mil votos, o índice fica em 100%.</p>
+      <p>A confiança relativa compara os votos do jogo com a mediana de até 10 jogos acima e 10 abaixo no ranking sem duplicatas. O índice divide os votos do jogo pela soma dos votos com essa mediana. Igualar a mediana dá 50%, ter o dobro dá 66,7% e ter quatro vezes mais dá 80%.</p>
       <p>Ports, remasterizações e edições do mesmo jogo aparecem juntas. A versão com a maior nota média representa o grupo com seus próprios votos. Remakes com mudanças substanciais têm entrada própria. A lista reúne jogos e exclui DLCs, mods e coletâneas de jogos distintos.</p>
       <p id="escopo"></p>
     </details>

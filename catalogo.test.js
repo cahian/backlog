@@ -6,10 +6,10 @@ const { indexar, selecionar, abrirEdicoes, sugestaoFisicaBR } = require('./catal
 const fichas = [
   { titulo: 'Pétala', ano: '2000', nota: 4.8, votos: 100, pos: 1, grupo: 'petala', generos: ['Adventure'],
     empresas: ['Ateliê Azul'], plataformas: ['PC'], incluidas: [{ titulo: 'Pétala Deluxe' }],
-    ptbr: 'legenda', fisica: ['Nintendo Switch', 'PlayStation 4'] },
+    ptbr: 'legenda', fisica: ['Switch'] },
   { titulo: 'Pétala HD', ano: '2015', nota: 4.4, votos: 50, pos: 2, grupo: 'petala', plataformas: ['Switch'] },
   { titulo: 'Voo', ano: '2020', nota: 4.3, votos: 500, pos: 3, generos: ['RPG'], plataformas: ['Switch'], remake: true,
-    ptbr: 'dublagem', fisica: ['PlayStation 5', 'Nintendo Switch'] },
+    ptbr: 'dublagem', fisica: ['PlayStation 5', 'Switch'] },
   { titulo: 'Roda', ano: '', nota: 4.1, votos: 20, pos: 4, generos: ['Racing'] },
 ];
 const padrao = { q: '', ordem: 'nota', genero: [], plataforma: [], empresa: '', de: '', ate: '',
@@ -56,6 +56,10 @@ test('a contagem de uma faceta respeita os outros filtros e permite somar altern
   const f = { ...padrao, genero: ['Adventure'], plataforma: ['Switch'] };
   assert.deepEqual([...contagens(catalogo, f, 'genero')], [['Adventure', 1], ['RPG', 1]]);
   assert.deepEqual([...contagens(catalogo, f, 'plataforma')], [['PC', 1], ['Switch', 1]]);
+  const fFisica = { ...padrao, fisica: 'sim' };
+  assert.deepEqual([...contagens(catalogo, fFisica, 'plataforma')], [['Switch', 2], ['PlayStation 5', 1]]);
+  assert.equal(consultar({ fisica: 'sim', plataforma: ['PC'] }).length, 0);
+  assert.deepEqual(consultar({ fisica: 'sim', plataforma: ['PlayStation 5'] }).map(c => c.jogo.titulo), ['Voo']);
 });
 
 test('filtra por PT-BR, mídia física e sugere plataforma e console no Brasil', () => {

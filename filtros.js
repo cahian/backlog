@@ -48,9 +48,12 @@ const Filtros = (() => {
     restaurar(new URLSearchParams(), false);
   }
 
+  const numericos = new Set(['nota', 'votos', 'confianca']);
+  const campoAtivo = (f, nome) => f[nome] !== '' && (!numericos.has(nome) || Number(f[nome]) > 0);
+
   function ler() {
     const f = Object.fromEntries(simples.map(nome => [nome, controle(nome).value.trim()]));
-    let ativos = simples.filter(nome => nome !== 'ordem' && nome !== 'q' && f[nome] !== '').length;
+    let ativos = simples.filter(nome => nome !== 'ordem' && nome !== 'q' && campoAtivo(f, nome)).length;
     for (const [nome, titulo] of Object.entries(multiplos)) {
       f[nome] = selecionados(nome);
       ativos += f[nome].length;
@@ -96,7 +99,7 @@ const Filtros = (() => {
       top: id('top').selectedOptions[0].textContent,
       tipo: id('tipo').selectedOptions[0].textContent };
     for (const [nome, texto] of Object.entries(textos)) {
-      if (f[nome]) opcao(texto, () => { const campo = id(nome); campo.value = ''; return campo; });
+      if (campoAtivo(f, nome)) opcao(texto, () => { const campo = id(nome); campo.value = ''; return campo; });
     }
     id('ativos').replaceChildren(...itens);
     id('ativos').hidden = !itens.length;

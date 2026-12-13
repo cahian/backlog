@@ -13,7 +13,7 @@ A coleta de 6 de dezembro de 2026 identificou 1.795 fichas distintas nas primeir
 
 ## Explorar o Top 1.000
 
-A busca aceita títulos, edições, anos, gêneros, empresas e nomes ou siglas de plataformas. Os filtros permitem combinar gênero, plataforma, empresa, intervalo de anos, nota, votos, confiança, tipo de ficha e posição geral. Dentro de uma mesma lista de gêneros ou plataformas, qualquer opção marcada é suficiente. A contagem ao lado de cada opção considera os outros filtros ativos.
+A busca aceita títulos, edições, anos, gêneros, empresas, idioma em português e nomes ou siglas de plataformas. Os filtros permitem combinar gênero, plataforma, empresa, intervalo de anos, nota, votos, confiança, idioma PT-BR (legenda ou dublagem), mídia física, tipo de ficha e posição geral. Por padrão, a página abre filtrando confiança mínima de 15%, ao menos legenda em PT-BR e jogos com mídia física, destacando em cada jogo a plataforma e o console recomendados para comprar a mídia física no Brasil. Dentro de uma mesma lista de gêneros ou plataformas, qualquer opção marcada é suficiente. A contagem ao lado de cada opção considera os outros filtros ativos (e contabiliza apenas edições físicas quando o filtro de mídia física está ativo).
 
 A ordenação pode seguir a nota, o volume de votos, a confiança, o ano ou o título. A posição ao lado da capa mostra a classificação geral por nota em todas as visualizações. O endereço preserva a seleção. [Exemplo com aventuras de PlayStation 2 ordenadas por votos](https://cahian.github.io/backlog/?genero=Adventure&plataforma=PlayStation+2&ordem=votos)
 

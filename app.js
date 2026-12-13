@@ -38,8 +38,8 @@ function mostrarEdicoes(detalhes, versoes, abrir) {
   detalhes.open = abrir;
 }
 
-function linha(ficha, abrir, plataformasFiltro = []) {
-  const { jogo, generos, plataformas, empresas, fisica, ptbr, anoInicial, anoFinal } = ficha;
+function linha(ficha, abrir, plataformasFiltro = [], ptbrAtivo = '') {
+  const { jogo, generos, plataformas, empresas, fisica, fisicaSemPtbr, ptbr, anoInicial, anoFinal } = ficha;
   const item = el('linha').content.cloneNode(true);
   item.querySelector('li').value = jogo.colocacao;
   item.querySelector('.posicao').textContent = jogo.colocacao;
@@ -68,7 +68,7 @@ function linha(ficha, abrir, plataformasFiltro = []) {
     seloPt.textContent = ptbr === 'dublagem' ? 'Dublado PT-BR' : 'Legendado PT-BR';
     selos.append(seloPt);
   }
-  if (sugestao) {
+  if (sugestao && (!fisicaSemPtbr || !ptbrAtivo)) {
     const seloCompra = document.createElement('span');
     seloCompra.className = 'selo selo-compra';
     const rotulo = document.createElement('span');
@@ -83,6 +83,10 @@ function linha(ficha, abrir, plataformasFiltro = []) {
     const cons = document.createElement('strong');
     cons.className = 'selo-console';
     cons.textContent = sugestao.console;
+    const outrosFisicos = fisica.filter(p => p !== sugestao.original);
+    if (outrosFisicos.length) {
+      seloCompra.title = 'Também com mídia física em: ' + outrosFisicos.join(', ');
+    }
     seloCompra.append(rotulo, ' ', plat, ' ', seta, ' ', cons);
     selos.append(seloCompra);
   }
@@ -137,13 +141,13 @@ function iniciar(dados) {
   }
 
   const lista = el('lista'), painel = el('painel'), alternar = el('alternar');
-  let resultados = [], exibidos = 0, consulta = '', plataformasAtivas = [];
+  let resultados = [], exibidos = 0, consulta = '', plataformasAtivas = [], ptbrAtivo = '';
   const lote = 50;
   Filtros.montar(catalogo);
 
   function anexar() {
     const proximo = resultados.slice(exibidos, exibidos + lote);
-    lista.append(...proximo.map(item => linha(item, Catalogo.abrirEdicoes(item, consulta), plataformasAtivas)));
+    lista.append(...proximo.map(item => linha(item, Catalogo.abrirEdicoes(item, consulta), plataformasAtivas, ptbrAtivo)));
     exibidos += proximo.length;
     el('mais').hidden = exibidos >= resultados.length;
   }
@@ -152,6 +156,7 @@ function iniciar(dados) {
     const f = Filtros.ler();
     consulta = f.q;
     plataformasAtivas = f.plataforma;
+    ptbrAtivo = f.ptbr;
     const erro = Filtros.mensagemDeErro(f);
     resultados = erro ? [] : Catalogo.selecionar(catalogo, f);
     exibidos = 0;
@@ -205,7 +210,7 @@ function iniciar(dados) {
   atualizar(false);
 }
 
-fetch('data.json?v=10')
+fetch('data.json?v=11')
   .then(resposta => {
     if (!resposta.ok) throw new Error('HTTP ' + resposta.status);
     return resposta.json();

@@ -1,14 +1,15 @@
 {
   "the-legend-of-zelda-ocarina-of-time--1": {
+    "ptbr": "dublagem",
     "fisica": [
       "Nintendo Switch 2"
     ]
   },
   "trails-in-the-sky-2nd-chapter": {
     "fisica": [
-      "Nintendo Switch",
+      "PlayStation 5",
       "Nintendo Switch 2",
-      "PlayStation 5"
+      "Nintendo Switch"
     ]
   },
   "red-dead-redemption-ii-ultimate-edition": {
@@ -27,29 +28,29 @@
   },
   "metal-gear-solid-3-subsistence": {
     "fisica": [
-      "Nintendo 3DS",
-      "Nintendo Switch",
-      "Nintendo Switch 2",
       "PlayStation 2",
       "PlayStation 3",
+      "Xbox 360",
+      "PlayStation Vita",
+      "Nintendo 3DS",
+      "Nintendo Switch",
       "PlayStation 4",
       "PlayStation 5",
-      "PlayStation Vita",
-      "Xbox 360",
       "Xbox Series X|S"
     ]
   },
   "silent-hill-2": {
     "fisica": [
       "PlayStation 2",
-      "PlayStation 3",
       "Xbox",
+      "PlayStation 3",
       "Xbox 360"
     ]
   },
   "outer-wilds-archaeologist-edition": {
     "ptbr": "legenda",
     "fisica": [
+      "PlayStation 4",
       "PlayStation 5",
       "Nintendo Switch"
     ]
@@ -64,17 +65,16 @@
   "disco-elysium-the-final-cut": {
     "ptbr": "legenda",
     "fisica": [
-      "PlayStation 5",
       "PlayStation 4",
+      "PlayStation 5",
       "Nintendo Switch",
-      "Xbox Series X|S",
-      "Xbox One"
+      "Xbox One",
+      "Xbox Series X|S"
     ]
   },
   "mother-3": {
     "fisica": [
-      "Game Boy Advance",
-      "Wii U"
+      "Game Boy Advance"
     ]
   },
   "grand-theft-auto-vi": {
@@ -94,10 +94,11 @@
   "elden-ring-shadow-of-the-erdtree-edition": {
     "ptbr": "legenda",
     "fisica": [
-      "PlayStation 5",
       "PlayStation 4",
+      "PlayStation 5",
+      "Xbox One",
       "Xbox Series X|S",
-      "Xbox One"
+      "Nintendo Switch 2"
     ]
   },
   "kingdom-come-deliverance-ii": {
@@ -132,46 +133,39 @@
   "hollow-knight-silksong": {
     "ptbr": "legenda",
     "fisica": [
-      "Nintendo Switch",
+      "PlayStation 5",
       "Nintendo Switch 2",
-      "PlayStation 5"
+      "Nintendo Switch"
     ]
   },
   "chrono-trigger--2": {
     "fisica": [
-      "Nintendo DS",
-      "PlayStation",
-      "PlayStation 3",
-      "PlayStation Portable",
       "Super Famicom",
       "Super Nintendo Entertainment System",
-      "Wii"
+      "PlayStation",
+      "Nintendo DS"
     ]
   },
   "metal-gear-solid-2-sons-of-liberty": {
     "fisica": [
-      "Nintendo Switch",
-      "Nintendo Switch 2",
       "PlayStation 2",
+      "Xbox",
       "PlayStation 3",
+      "Xbox 360",
+      "PlayStation Vita",
+      "Nintendo Switch",
       "PlayStation 4",
       "PlayStation 5",
-      "PlayStation Vita",
-      "Xbox",
-      "Xbox 360",
       "Xbox Series X|S"
     ]
   },
   "kingdom-hearts-ii-final-mix": {
     "fisica": [
-      "Nintendo Switch",
-      "Nintendo Switch 2",
       "PlayStation 2",
       "PlayStation 3",
       "PlayStation 4",
       "PlayStation 5",
-      "Xbox One",
-      "Xbox Series X|S"
+      "Nintendo Switch 2"
     ]
   },
   "sekiro-shadows-die-twice-game-of-the-year-edition": {
@@ -183,26 +177,25 @@
   },
   "the-legend-of-heroes-ao-no-kiseki": {
     "fisica": [
-      "Nintendo Switch",
-      "Nintendo Switch 2",
+      "PlayStation Portable",
       "PlayStation 4",
+      "Nintendo Switch",
       "PlayStation 5",
-      "PlayStation Portable"
+      "Nintendo Switch 2"
     ]
   },
   "gyakuten-kenji-2": {
     "fisica": [
       "Nintendo DS",
       "Nintendo Switch",
-      "PlayStation 4",
-      "Xbox One"
+      "PlayStation 4"
     ]
   },
   "resident-evil-4--1": {
     "ptbr": "dublagem",
     "fisica": [
-      "PlayStation 5",
       "PlayStation 4",
+      "PlayStation 5",
       "Xbox Series X|S"
     ]
   },
@@ -214,10 +207,10 @@
   },
   "utawarerumono-mask-of-truth": {
     "fisica": [
-      "Nintendo Switch",
       "PlayStation 3",
       "PlayStation 4",
-      "PlayStation Vita"
+      "PlayStation Vita",
+      "Nintendo Switch"
     ]
   },
   "portal-2": {
@@ -230,34 +223,28 @@
   "the-legend-of-zelda-breath-of-the-wild-nintendo-switch-2-edition": {
     "ptbr": "legenda",
     "fisica": [
+      "Wii U",
       "Nintendo Switch",
-      "Nintendo Switch 2",
-      "Wii U"
+      "Nintendo Switch 2"
     ]
   },
   "gyakuten-saiban-3": {
     "fisica": [
       "Game Boy Advance",
-      "Nintendo 3DS",
       "Nintendo DS",
-      "Nintendo Switch",
-      "PlayStation 4",
-      "Wii",
-      "Wii U",
-      "Xbox One"
+      "Nintendo 3DS"
     ]
   },
   "resident-evil-4-ultimate-hd-edition": {
     "fisica": [
       "Nintendo GameCube",
-      "Nintendo Switch",
       "PlayStation 2",
-      "PlayStation 3",
-      "PlayStation 4",
       "Wii",
-      "Wii U",
+      "PlayStation 3",
       "Xbox 360",
-      "Xbox One"
+      "PlayStation 4",
+      "Xbox One",
+      "Nintendo Switch"
     ]
   },
   "shadow-of-the-colossus": {
@@ -269,38 +256,41 @@
   "castlevania-symphony-of-the-night--2": {
     "fisica": [
       "PlayStation",
-      "PlayStation 3",
-      "PlayStation 4",
-      "PlayStation Portable",
       "Sega Saturn",
-      "Xbox 360"
+      "PlayStation Portable",
+      "Xbox 360",
+      "PlayStation 4"
     ]
   },
   "the-legend-of-heroes-trails-in-the-sky-sc": {
     "fisica": [
-      "PlayStation 3",
-      "PlayStation Portable"
+      "PlayStation Portable",
+      "PlayStation 3"
     ]
   },
   "the-legend-of-zelda-ocarina-of-time-3d": {
     "fisica": [
-      "Nintendo 3DS",
       "Nintendo 64",
       "Nintendo GameCube",
-      "Wii",
-      "Wii U"
+      "Nintendo 3DS"
     ]
   },
   "mass-effect-2--1": {
     "fisica": [
       "PlayStation 3",
-      "PlayStation 4",
       "Xbox 360",
+      "PlayStation 4",
       "Xbox One"
     ]
   },
   "the-house-in-fata-morgana-dreams-of-the-revenants-edition": {
-    "ptbr": "legenda"
+    "ptbr": "legenda",
+    "fisica": [
+      "Nintendo 3DS",
+      "PlayStation 4",
+      "PlayStation Vita",
+      "Nintendo Switch"
+    ]
   },
   "alan-wake-ii-deluxe-edition": {
     "ptbr": "legenda",
@@ -311,15 +301,16 @@
   },
   "umineko-no-naku-koro-ni-chiru-episode-7-requiem-of-the-golden-witch": {
     "fisica": [
-      "Nintendo Switch",
       "PlayStation 3",
-      "PlayStation 4"
+      "PlayStation 4",
+      "Nintendo Switch"
     ]
   },
   "yakuza-0-digital-deluxe-edition": {
-    "ptbr": "legenda",
     "fisica": [
-      "PlayStation 4"
+      "PlayStation 3",
+      "PlayStation 4",
+      "Xbox One"
     ]
   },
   "paper-mario-the-thousand-year-door": {
@@ -331,29 +322,36 @@
     "ptbr": "legenda",
     "fisica": [
       "Nintendo Switch",
-      "PlayStation 4"
+      "PlayStation 4",
+      "PlayStation 5",
+      "Nintendo Switch 2"
     ]
   },
   "the-legend-of-heroes-trails-beyond-the-horizon--1": {
     "fisica": [
-      "Nintendo Switch",
-      "Nintendo Switch 2",
       "PlayStation 4",
-      "PlayStation 5"
+      "PlayStation 5",
+      "Nintendo Switch",
+      "Nintendo Switch 2"
     ]
   },
   "ghost-trick-phantom-detective": {
     "fisica": [
       "Nintendo DS",
       "Nintendo Switch",
-      "PlayStation 4",
-      "Xbox One"
+      "PlayStation 4"
     ]
   },
   "death-stranding-2-on-the-beach": {
     "ptbr": "dublagem",
     "fisica": [
       "PlayStation 5"
+    ]
+  },
+  "library-of-ruina": {
+    "fisica": [
+      "Nintendo Switch",
+      "PlayStation 4"
     ]
   },
   "xenosaga-episode-iii-also-sprach-zarathustra": {
@@ -364,23 +362,21 @@
   "the-last-of-us": {
     "ptbr": "dublagem",
     "fisica": [
-      "PlayStation 4",
-      "PlayStation 3"
+      "PlayStation 3",
+      "PlayStation 4"
     ]
   },
   "super-mario-galaxy--3": {
     "ptbr": "legenda",
     "fisica": [
-      "Nintendo Switch",
-      "Wii"
+      "Wii",
+      "Nintendo Switch"
     ]
   },
   "the-legend-of-zelda-majora-s-mask": {
     "fisica": [
-      "Nintendo 3DS",
       "Nintendo 64",
-      "Wii",
-      "Wii U"
+      "Nintendo 3DS"
     ]
   },
   "tsukihime-a-piece-of-blue-glass-moon": {
@@ -392,11 +388,11 @@
   "the-witcher-3-wild-hunt-complete-edition--1": {
     "ptbr": "dublagem",
     "fisica": [
-      "PlayStation 5",
       "PlayStation 4",
+      "Xbox One",
       "Nintendo Switch",
-      "Xbox Series X|S",
-      "Xbox One"
+      "PlayStation 5",
+      "Xbox Series X|S"
     ]
   },
   "return-of-the-obra-dinn": {
@@ -408,29 +404,35 @@
   },
   "the-25th-ward-the-silver-case": {
     "fisica": [
-      "Nintendo Switch",
-      "PlayStation 4"
+      "PlayStation 4",
+      "Nintendo Switch"
     ]
   },
   "super-mario-galaxy-2--1": {
     "ptbr": "legenda",
     "fisica": [
-      "Nintendo Switch",
-      "Wii"
+      "Wii",
+      "Nintendo Switch"
     ]
   },
   "rhythm-heaven-fever": {
     "fisica": [
-      "Wii",
-      "Wii U"
+      "Wii"
+    ]
+  },
+  "until-then": {
+    "fisica": [
+      "PlayStation 5",
+      "Nintendo Switch"
     ]
   },
   "final-fantasy-iii--7": {
     "ptbr": "legenda",
     "fisica": [
       "Super Nintendo Entertainment System",
-      "Game Boy Advance",
+      "Super Famicom",
       "PlayStation",
+      "Game Boy Advance",
       "Nintendo Switch",
       "PlayStation 4"
     ]
@@ -441,17 +443,12 @@
       "PlayStation 5"
     ]
   },
-  "heroes-of-might-and-magic-iii-complete": {
-    "fisica": [
-      "Dreamcast"
-    ]
-  },
   "persona-5": {
     "fisica": [
-      "Nintendo Switch",
       "PlayStation 3",
       "PlayStation 4",
       "PlayStation 5",
+      "Nintendo Switch",
       "Xbox One",
       "Xbox Series X|S"
     ]
@@ -465,11 +462,10 @@
   },
   "devil-may-cry-3-dantes-awakening-special-edition": {
     "fisica": [
-      "Nintendo Switch",
       "PlayStation 2",
       "PlayStation 3",
-      "PlayStation 4",
       "Xbox 360",
+      "PlayStation 4",
       "Xbox One"
     ]
   },
@@ -480,20 +476,20 @@
     ]
   },
   "planescape-torment": {
-    "ptbr": "legenda",
     "fisica": [
-      "PlayStation 4",
       "Nintendo Switch",
+      "PlayStation 4",
       "Xbox One"
     ]
   },
   "half-life-2": {
     "ptbr": "legenda",
     "fisica": [
-      "PlayStation 3",
+      "Xbox",
       "Xbox 360",
-      "Xbox"
-    ]
+      "PlayStation 3"
+    ],
+    "fisicaSemPtbr": true
   },
   "paper-mario-the-thousand-year-door--1": {
     "fisica": [
@@ -511,26 +507,17 @@
   },
   "suikoden-ii": {
     "fisica": [
+      "PlayStation",
       "Nintendo Switch",
       "Nintendo Switch 2",
-      "PlayStation",
-      "PlayStation 3",
-      "PlayStation 4",
       "PlayStation 5",
-      "PlayStation Portable",
-      "PlayStation Vita",
-      "Xbox One",
       "Xbox Series X|S"
     ]
   },
   "final-fantasy-ix--3": {
     "fisica": [
-      "Nintendo Switch",
       "PlayStation",
-      "PlayStation 3",
-      "PlayStation 4",
-      "PlayStation Portable",
-      "Xbox One"
+      "Nintendo Switch"
     ]
   },
   "witch-on-the-holy-night": {
@@ -553,30 +540,22 @@
   },
   "steins-gate": {
     "fisica": [
-      "PlayStation 3",
-      "PlayStation 4",
+      "Xbox 360",
       "PlayStation Portable",
-      "PlayStation Vita",
-      "Xbox 360"
+      "PlayStation 3",
+      "PlayStation Vita"
     ]
   },
   "final-fantasy-vii--11": {
     "fisica": [
-      "Nintendo Switch",
       "PlayStation",
-      "PlayStation 3",
-      "PlayStation 4",
-      "PlayStation Portable",
-      "Xbox One"
+      "Nintendo Switch"
     ]
   },
   "super-metroid": {
     "fisica": [
-      "New Nintendo 3DS",
-      "Super Famicom",
       "Super Nintendo Entertainment System",
-      "Wii",
-      "Wii U"
+      "Super Famicom"
     ]
   },
   "lost-judgment": {
@@ -605,49 +584,49 @@
   },
   "13-sentinels-aegis-rim": {
     "fisica": [
-      "Nintendo Switch",
-      "PlayStation 4"
+      "PlayStation 4",
+      "Nintendo Switch"
     ]
   },
   "persona-3-reload": {
     "ptbr": "legenda",
     "fisica": [
-      "PlayStation 5",
       "PlayStation 4",
-      "Xbox Series X|S"
+      "PlayStation 5",
+      "Xbox One",
+      "Xbox Series X|S",
+      "Nintendo Switch 2"
     ]
   },
   "mega-man-zero-3": {
     "fisica": [
-      "Game Boy Advance",
-      "Wii U"
+      "Game Boy Advance"
     ]
   },
   "final-fantasy-tactics": {
     "fisica": [
-      "Nintendo Switch",
-      "Nintendo Switch 2",
       "PlayStation",
-      "PlayStation 3",
-      "PlayStation 4",
-      "PlayStation 5",
       "PlayStation Portable",
-      "Xbox Series X|S"
+      "Nintendo Switch",
+      "PlayStation 4",
+      "PlayStation 5"
     ]
   },
   "minecraft-java-edition": {
     "ptbr": "legenda",
     "fisica": [
+      "Xbox 360",
+      "PlayStation 3",
+      "Xbox One",
       "PlayStation 4",
       "Nintendo Switch",
-      "Xbox One"
+      "PlayStation 5",
+      "Nintendo Switch 2"
     ]
   },
   "ace-combat-zero-the-belkan-war": {
     "fisica": [
-      "PlayStation 2",
-      "PlayStation 5",
-      "Xbox Series X|S"
+      "PlayStation 2"
     ]
   },
   "killer7": {
@@ -657,12 +636,12 @@
     ]
   },
   "the-walking-dead-the-complete-first-season": {
-    "ptbr": "legenda",
     "fisica": [
-      "PlayStation 4",
       "PlayStation 3",
-      "Xbox One",
-      "Xbox 360"
+      "Xbox 360",
+      "PlayStation Vita",
+      "PlayStation 4",
+      "Xbox One"
     ]
   },
   "the-legend-of-zelda-the-wind-waker": {
@@ -673,11 +652,10 @@
   },
   "persona-4": {
     "fisica": [
-      "Nintendo Switch",
       "PlayStation 2",
-      "PlayStation 3",
-      "PlayStation 4",
       "PlayStation Vita",
+      "PlayStation 4",
+      "Nintendo Switch",
       "Xbox One",
       "Xbox Series X|S"
     ]
@@ -690,11 +668,11 @@
   "dark-souls-prepare-to-die-edition": {
     "ptbr": "legenda",
     "fisica": [
-      "PlayStation 4",
-      "Nintendo Switch",
-      "Xbox One",
       "PlayStation 3",
-      "Xbox 360"
+      "Xbox 360",
+      "PlayStation 4",
+      "Xbox One",
+      "Nintendo Switch"
     ]
   },
   "big-walk": {
@@ -702,8 +680,8 @@
   },
   "flower-sun-and-rain": {
     "fisica": [
-      "Nintendo DS",
-      "PlayStation 2"
+      "PlayStation 2",
+      "Nintendo DS"
     ]
   },
   "the-legend-of-zelda-tears-of-the-kingdom-nintendo-switch-2-edition": {
@@ -715,25 +693,29 @@
   },
   "metal-gear-solid": {
     "fisica": [
-      "PlayStation",
-      "PlayStation 3",
-      "PlayStation Portable"
+      "PlayStation"
     ]
   },
   "the-legend-of-heroes-trails-into-reverie": {
     "fisica": [
+      "PlayStation 4",
+      "PlayStation 5",
+      "Nintendo Switch"
+    ]
+  },
+  "undertale": {
+    "fisica": [
       "Nintendo Switch",
       "PlayStation 4",
-      "PlayStation 5"
+      "PlayStation Vita",
+      "Xbox One"
     ]
   },
   "earthbound": {
     "fisica": [
-      "Game Boy Advance",
-      "New Nintendo 3DS",
-      "Super Famicom",
       "Super Nintendo Entertainment System",
-      "Wii U"
+      "Super Famicom",
+      "Game Boy Advance"
     ]
   },
   "armored-core-for-answer": {
@@ -744,8 +726,8 @@
   },
   "dragon-quest-v-tenkuu-no-hanayome--1": {
     "fisica": [
-      "Nintendo DS",
-      "PlayStation 2"
+      "PlayStation 2",
+      "Nintendo DS"
     ]
   },
   "silent-hill-3": {
@@ -757,9 +739,7 @@
   },
   "xenogears": {
     "fisica": [
-      "PlayStation",
-      "PlayStation 3",
-      "PlayStation Portable"
+      "PlayStation"
     ]
   },
   "panzer-dragoon-saga": {
@@ -769,9 +749,8 @@
   },
   "nier-automata-the-end-of-yorha-edition": {
     "fisica": [
-      "Nintendo Switch",
       "PlayStation 4",
-      "Xbox One"
+      "Nintendo Switch"
     ]
   },
   "pokemon-pokopia": {
@@ -782,8 +761,8 @@
   "the-last-of-us-part-ii": {
     "ptbr": "dublagem",
     "fisica": [
-      "PlayStation 5",
-      "PlayStation 4"
+      "PlayStation 4",
+      "PlayStation 5"
     ]
   },
   "uncharted-4-a-thief-s-end": {
@@ -796,38 +775,36 @@
   "street-fighter-iii-3rd-strike": {
     "fisica": [
       "Dreamcast",
-      "PlayStation 2",
-      "PlayStation 3",
-      "Xbox 360"
+      "PlayStation 2"
     ]
   },
   "final-fantasy-vii-rebirth": {
     "ptbr": "legenda",
     "fisica": [
-      "PlayStation 5"
+      "PlayStation 5",
+      "Nintendo Switch 2"
     ]
   },
   "trails-in-the-sky-1st-chapter": {
     "fisica": [
       "Nintendo Switch",
-      "Nintendo Switch 2",
       "PlayStation 5"
     ]
   },
   "halo-3": {
     "ptbr": "dublagem",
     "fisica": [
-      "Xbox 360"
+      "Xbox 360",
+      "Xbox One"
     ]
   },
   "shin-megami-tensei-digital-devil-saga-2": {
     "fisica": [
-      "PlayStation 2",
-      "PlayStation 3"
+      "PlayStation 2"
     ]
   },
   "donkey-kong-bananza": {
-    "ptbr": "legenda",
+    "ptbr": "dublagem",
     "fisica": [
       "Nintendo Switch 2"
     ]
@@ -837,7 +814,6 @@
       "Game Boy Advance",
       "Nintendo Switch",
       "PlayStation 4",
-      "Wii U",
       "Xbox One"
     ]
   },
@@ -846,74 +822,73 @@
   },
   "final-fantasy-x": {
     "fisica": [
-      "Nintendo Switch",
       "PlayStation 2",
       "PlayStation 3",
       "PlayStation 4",
       "PlayStation Vita",
+      "Nintendo Switch",
       "Xbox One"
     ]
   },
   "lisa-the-painful": {
-    "ptbr": "legenda"
+    "ptbr": "legenda",
+    "fisica": [
+      "Nintendo Switch",
+      "PlayStation 5"
+    ]
   },
   "resident-evil-2-dual-shock-ver": {
     "fisica": [
-      "Dreamcast",
-      "Nintendo 64",
-      "Nintendo GameCube",
       "PlayStation",
-      "PlayStation 3",
-      "PlayStation 4",
-      "PlayStation 5",
-      "PlayStation Portable"
+      "Nintendo 64",
+      "Dreamcast",
+      "Nintendo GameCube"
     ]
   },
   "super-mario-odyssey": {
     "fisica": [
-      "Nintendo Switch",
-      "Nintendo Switch 2"
+      "Nintendo Switch"
     ]
   },
   "metaphor-refantazio": {
     "ptbr": "legenda",
     "fisica": [
+      "PlayStation 4",
       "PlayStation 5",
-      "Xbox Series X|S"
+      "Xbox Series X|S",
+      "Nintendo Switch 2"
     ]
-  },
-  "spacewar--1": {
-    "ptbr": "legenda"
   },
   "pentiment": {
     "ptbr": "legenda",
     "fisica": [
       "Nintendo Switch",
       "PlayStation 5",
+      "Xbox One",
       "Xbox Series X|S"
     ]
   },
   "yakuza-like-a-dragon": {
     "ptbr": "legenda",
     "fisica": [
-      "PlayStation 5",
       "PlayStation 4",
-      "Xbox Series X|S",
-      "Xbox One"
+      "PlayStation 5",
+      "Xbox One",
+      "Xbox Series X|S"
     ]
   },
   "umineko-no-naku-koro-ni-episode-3-banquet-of-the-golden-witch": {
     "fisica": [
-      "Nintendo Switch",
       "PlayStation 3",
+      "PlayStation Portable",
       "PlayStation 4",
-      "PlayStation Portable"
+      "Nintendo Switch"
     ]
   },
   "star-wars-knights-of-the-old-republic-ii-the-sith-lords": {
     "fisica": [
-      "Nintendo Switch",
-      "Xbox"
+      "Xbox",
+      "Nintendo Switch"
     ]
   },
   "the-legend-of-zelda-twilight-princess": {
@@ -929,20 +904,17 @@
     ]
   },
   "system-shock-2": {
+    "ptbr": "legenda",
     "fisica": [
       "Nintendo Switch",
-      "Nintendo Switch 2",
-      "PlayStation 4",
-      "PlayStation 5",
-      "Xbox One",
-      "Xbox Series X|S"
+      "PlayStation 5"
     ]
   },
   "metroid-prime": {
     "fisica": [
       "Nintendo GameCube",
-      "Nintendo Switch",
-      "Wii"
+      "Wii",
+      "Nintendo Switch"
     ]
   },
   "celeste": {
@@ -955,19 +927,22 @@
   "batman-arkham-city-game-of-the-year-edition": {
     "ptbr": "legenda",
     "fisica": [
-      "PlayStation 4",
       "PlayStation 3",
       "Xbox 360",
       "Wii U",
+      "PlayStation 4",
+      "Xbox One",
       "Nintendo Switch"
     ]
   },
   "shadow-generations--2": {
     "ptbr": "legenda",
     "fisica": [
-      "PlayStation 5",
-      "PlayStation 4",
       "Nintendo Switch",
+      "Nintendo Switch 2",
+      "PlayStation 4",
+      "PlayStation 5",
+      "Xbox One",
       "Xbox Series X|S"
     ]
   },
@@ -977,15 +952,20 @@
   "grand-theft-auto-san-andreas": {
     "fisica": [
       "PlayStation 2",
-      "PlayStation 3",
-      "PlayStation 4",
       "Xbox",
-      "Xbox 360"
+      "Xbox 360",
+      "PlayStation 3"
     ]
   },
   "god-of-war--1": {
     "ptbr": "dublagem",
     "fisica": [
+      "PlayStation 4"
+    ]
+  },
+  "signalis": {
+    "fisica": [
+      "Nintendo Switch",
       "PlayStation 4"
     ]
   },
@@ -997,19 +977,16 @@
   "resident-evil-2-deluxe-edition": {
     "ptbr": "legenda",
     "fisica": [
-      "PlayStation 5",
       "PlayStation 4",
+      "PlayStation 5",
       "Xbox One"
     ]
   },
   "donkey-kong-country-2-diddy-s-kong-quest": {
     "fisica": [
-      "Game Boy Advance",
-      "New Nintendo 3DS",
-      "Super Famicom",
       "Super Nintendo Entertainment System",
-      "Wii",
-      "Wii U"
+      "Super Famicom",
+      "Game Boy Advance"
     ]
   },
   "ori-and-the-will-of-the-wisps": {
@@ -1026,12 +1003,9 @@
   },
   "super-mario-world": {
     "fisica": [
-      "Game Boy Advance",
-      "New Nintendo 3DS",
-      "Super Famicom",
       "Super Nintendo Entertainment System",
-      "Wii",
-      "Wii U"
+      "Super Famicom",
+      "Game Boy Advance"
     ]
   },
   "kirby-super-star-ultra": {
@@ -1041,10 +1015,10 @@
   },
   "umineko-no-naku-koro-ni-episode-4-alliance-of-the-golden-witch": {
     "fisica": [
-      "Nintendo Switch",
       "PlayStation 3",
+      "PlayStation Portable",
       "PlayStation 4",
-      "PlayStation Portable"
+      "Nintendo Switch"
     ]
   },
   "last-window-the-secret-of-cape-west": {
@@ -1054,8 +1028,7 @@
   },
   "pokemon-mystery-dungeon-explorers-of-time": {
     "fisica": [
-      "Nintendo DS",
-      "Wii U"
+      "Nintendo DS"
     ]
   },
   "metroid-dread": {
@@ -1068,12 +1041,9 @@
   },
   "silver-jiken": {
     "fisica": [
-      "Nintendo DS",
-      "Nintendo Switch",
       "PlayStation",
-      "PlayStation 3",
       "PlayStation 4",
-      "PlayStation Portable"
+      "Nintendo Switch"
     ]
   },
   "persona-2-eternal-punishment--3": {
@@ -1083,22 +1053,28 @@
   },
   "dragon-quest-viii-journey-of-the-cursed-king": {
     "fisica": [
-      "Nintendo 3DS",
-      "PlayStation 2"
+      "PlayStation 2",
+      "Nintendo 3DS"
     ]
   },
   "zero-escape-the-nonary-games": {
     "fisica": [
       "PlayStation 4",
-      "PlayStation Vita",
-      "Xbox One"
+      "PlayStation Vita"
+    ]
+  },
+  "in-stars-and-time": {
+    "fisica": [
+      "Nintendo Switch",
+      "PlayStation 5"
     ]
   },
   "divinity-original-sin-ii": {
     "ptbr": "legenda",
     "fisica": [
       "PlayStation 4",
-      "Xbox One"
+      "Xbox One",
+      "Nintendo Switch"
     ]
   },
   "monomoon": {
@@ -1106,22 +1082,23 @@
   },
   "the-legend-of-heroes-trails-in-the-sky-the-3rd": {
     "fisica": [
-      "PlayStation 3",
-      "PlayStation Portable"
+      "PlayStation Portable",
+      "PlayStation 3"
     ]
   },
   "god-of-war-ragnarok": {
     "ptbr": "dublagem",
     "fisica": [
-      "PlayStation 5",
-      "PlayStation 4"
+      "PlayStation 4",
+      "PlayStation 5"
     ]
   },
   "like-a-dragon-infinite-wealth": {
     "ptbr": "legenda",
     "fisica": [
-      "PlayStation 5",
       "PlayStation 4",
+      "PlayStation 5",
+      "Xbox One",
       "Xbox Series X|S"
     ]
   },
@@ -1138,36 +1115,33 @@
   },
   "xenoblade-chronicles": {
     "fisica": [
-      "New Nintendo 3DS",
-      "Nintendo 3DS",
-      "Nintendo Switch",
-      "Nintendo Switch 2",
       "Wii",
-      "Wii U"
+      "New Nintendo 3DS",
+      "Nintendo Switch",
+      "Nintendo Switch 2"
     ]
   },
   "we-love-katamari": {
     "fisica": [
-      "Nintendo Switch",
       "PlayStation 2",
+      "Nintendo Switch",
       "PlayStation 4",
       "PlayStation 5",
-      "Xbox One",
-      "Xbox Series X|S"
+      "Xbox Series X|S",
+      "Xbox One"
     ]
   },
   "dodonpachi-daioujou": {
     "fisica": [
-      "Nintendo Switch",
       "PlayStation 2",
+      "Nintendo Switch",
       "PlayStation 4"
     ]
   },
   "moon-remix-rpg-adventure": {
     "fisica": [
-      "Nintendo Switch",
       "PlayStation",
-      "PlayStation 4"
+      "Nintendo Switch"
     ]
   },
   "the-world-ends-with-you": {
@@ -1179,10 +1153,10 @@
   "cyberpunk-2077-and-phantom-liberty-bundle": {
     "ptbr": "dublagem",
     "fisica": [
-      "PlayStation 5",
       "PlayStation 4",
-      "Xbox Series X|S",
       "Xbox One",
+      "PlayStation 5",
+      "Xbox Series X|S",
       "Nintendo Switch 2"
     ]
   },
@@ -1191,7 +1165,8 @@
     "fisica": [
       "PlayStation 5",
       "PlayStation 4",
-      "Xbox Series X|S"
+      "Xbox Series X|S",
+      "Xbox One"
     ]
   },
   "baldurs-gate-ii-shadows-of-amn": {
@@ -1212,8 +1187,8 @@
   "umineko-no-naku-koro-ni-episode-8-twilight-of-the-golden-witch": {
     "fisica": [
       "Nintendo Switch",
-      "PlayStation 3",
-      "PlayStation 4"
+      "PlayStation 4",
+      "PlayStation 3"
     ]
   },
   "shadow-hearts-covenant": {
@@ -1222,7 +1197,7 @@
     ]
   },
   "god-of-war-iii": {
-    "ptbr": "dublagem",
+    "ptbr": "legenda",
     "fisica": [
       "PlayStation 4",
       "PlayStation 3"
@@ -1233,8 +1208,8 @@
   },
   "muv-luv-alternative": {
     "fisica": [
-      "PlayStation 3",
       "PlayStation Vita",
+      "PlayStation 3",
       "Xbox 360"
     ]
   },
@@ -1253,72 +1228,66 @@
   },
   "fate-slash-stay-night": {
     "fisica": [
-      "Nintendo Switch",
       "PlayStation 2",
       "PlayStation Vita"
     ]
   },
   "the-legend-of-heroes-trails-through-daybreak": {
     "fisica": [
-      "Nintendo Switch",
+      "PlayStation 5",
       "PlayStation 4",
-      "PlayStation 5"
+      "Nintendo Switch"
     ]
   },
   "the-walking-dead": {
     "fisica": [
-      "Nintendo Switch",
-      "PlayStation 3",
       "PlayStation 4",
+      "PlayStation 3",
       "PlayStation Vita",
-      "Xbox 360",
-      "Xbox One"
+      "Xbox One",
+      "Xbox 360"
     ]
   },
   "fate-slash-hollow-ataraxia--2": {
     "fisica": [
-      "Nintendo Switch",
       "PlayStation Vita"
     ]
   },
   "mega-man-x4": {
     "fisica": [
       "PlayStation",
-      "PlayStation 3",
-      "PlayStation Portable",
       "Sega Saturn"
     ]
   },
   "sonic-the-hedgehog-3-and-knuckles": {
+    "ptbr": "legenda",
     "fisica": [
-      "Nintendo Switch",
-      "PlayStation 4",
-      "PlayStation 5",
       "Sega Mega Drive/Genesis",
+      "PlayStation 5",
+      "PlayStation 4",
+      "Nintendo Switch",
       "Xbox One",
       "Xbox Series X|S"
     ]
   },
   "sonic-mania-plus": {
-    "ptbr": "legenda",
     "fisica": [
-      "PlayStation 4",
       "Nintendo Switch",
+      "PlayStation 4",
       "Xbox One"
     ]
   },
   "hades--1": {
     "ptbr": "legenda",
     "fisica": [
+      "Nintendo Switch",
       "PlayStation 5",
       "PlayStation 4",
-      "Nintendo Switch",
-      "Xbox Series X|S",
-      "Xbox One"
+      "Xbox One",
+      "Xbox Series X|S"
     ]
   },
   "littlebigplanet-2": {
-    "ptbr": "dublagem",
     "fisica": [
       "PlayStation 3"
     ]
@@ -1329,30 +1298,24 @@
       "PlayStation 4"
     ]
   },
-  "pt": {
-    "fisica": [
-      "PlayStation 4"
-    ]
-  },
   "the-legend-of-heroes-zero-no-kiseki": {
     "fisica": [
-      "Nintendo Switch",
-      "Nintendo Switch 2",
+      "PlayStation Portable",
       "PlayStation 4",
+      "Nintendo Switch",
       "PlayStation 5",
-      "PlayStation Portable"
+      "Nintendo Switch 2"
     ]
   },
   "god-hand": {
     "fisica": [
-      "PlayStation 2",
-      "PlayStation 3"
+      "PlayStation 2"
     ]
   },
   "halo-reach": {
+    "ptbr": "dublagem",
     "fisica": [
-      "Xbox 360",
-      "Xbox One"
+      "Xbox 360"
     ]
   },
   "jet-set-radio-future": {
@@ -1363,10 +1326,11 @@
   "red-dead-redemption": {
     "ptbr": "legenda",
     "fisica": [
+      "PlayStation 3",
+      "Xbox 360",
       "PlayStation 4",
       "Nintendo Switch",
-      "PlayStation 3",
-      "Xbox 360"
+      "PlayStation 5"
     ]
   },
   "clannad": {
@@ -1383,16 +1347,16 @@
     "fisica": [
       "Nintendo DS",
       "PlayStation 4",
-      "PlayStation Vita",
-      "Xbox One"
+      "PlayStation Vita"
     ]
   },
   "balatro": {
     "ptbr": "legenda",
     "fisica": [
-      "PlayStation 5",
       "Nintendo Switch",
-      "Xbox Series X|S"
+      "PlayStation 5",
+      "Xbox Series X|S",
+      "Xbox One"
     ]
   },
   "jack-jeanne": {
@@ -1406,21 +1370,19 @@
     ]
   },
   "ufo-50": {
-    "ptbr": "legenda"
-  },
-  "phantom-blade-zero": {
     "ptbr": "legenda",
     "fisica": [
-      "PlayStation 5"
+      "Nintendo Switch"
     ]
+  },
+  "phantom-blade-zero": {
+    "ptbr": "legenda"
   },
   "metal-gear-solid-master-collection-version--6": {
     "fisica": [
-      "Nintendo Switch",
-      "Nintendo Switch 2",
-      "PlayStation 4",
       "PlayStation 5",
-      "Xbox Series X|S"
+      "PlayStation 4",
+      "Nintendo Switch"
     ]
   },
   "gitaroo-man": {
@@ -1431,15 +1393,12 @@
   },
   "r4-ridge-racer-type-4--1": {
     "fisica": [
-      "PlayStation",
-      "PlayStation 3",
-      "PlayStation Portable"
+      "PlayStation"
     ]
   },
   "sin-punishment-star-successor": {
     "fisica": [
-      "Wii",
-      "Wii U"
+      "Wii"
     ]
   },
   "nier-replicant": {
@@ -1473,7 +1432,11 @@
     "ptbr": "legenda"
   },
   "nine-sols": {
-    "ptbr": "legenda"
+    "ptbr": "legenda",
+    "fisica": [
+      "Nintendo Switch",
+      "PlayStation 5"
+    ]
   },
   "shin-megami-tensei-iv": {
     "fisica": [
@@ -1484,12 +1447,18 @@
     "ptbr": "legenda"
   },
   "pikmin-4": {
+    "ptbr": "legenda",
     "fisica": [
       "Nintendo Switch"
     ]
   },
   "psychonauts-2": {
-    "ptbr": "legenda"
+    "ptbr": "legenda",
+    "fisica": [
+      "PlayStation 4",
+      "Xbox One",
+      "Xbox Series X|S"
+    ]
   },
   "fire-emblem-path-of-radiance": {
     "fisica": [
@@ -1499,15 +1468,15 @@
   "umineko-no-naku-koro-ni-episode-6-dawn-of-the-golden-witch": {
     "fisica": [
       "Nintendo Switch",
-      "PlayStation 3",
-      "PlayStation 4"
+      "PlayStation 4",
+      "PlayStation 3"
     ]
   },
   "umineko-no-naku-koro-ni-episode-5-end-of-the-golden-witch": {
     "fisica": [
       "Nintendo Switch",
-      "PlayStation 3",
-      "PlayStation 4"
+      "PlayStation 4",
+      "PlayStation 3"
     ]
   },
   "ketsui-kizuna-jigoku-tachi": {
@@ -1518,41 +1487,39 @@
   "resident-evil--1": {
     "fisica": [
       "Nintendo GameCube",
-      "Nintendo Switch",
+      "Wii",
       "PlayStation 3",
       "PlayStation 4",
-      "Wii",
-      "Xbox 360",
       "Xbox One"
     ]
   },
   "fatal-frame-ii-crimson-butterfly": {
     "fisica": [
       "PlayStation 2",
-      "PlayStation 3",
       "Xbox"
     ]
   },
   "ghost-of-tsushima": {
     "ptbr": "dublagem",
     "fisica": [
-      "PlayStation 5",
-      "PlayStation 4"
+      "PlayStation 4",
+      "PlayStation 5"
     ]
   },
   "428-shibuya-scramble": {
     "fisica": [
+      "Wii",
       "PlayStation 3",
-      "PlayStation 4",
       "PlayStation Portable",
-      "Wii"
+      "PlayStation 4"
     ]
   },
   "doom-eternal": {
     "ptbr": "dublagem",
     "fisica": [
       "PlayStation 4",
-      "Xbox One"
+      "Xbox One",
+      "Nintendo Switch"
     ]
   },
   "theatrhythm-final-bar-line": {
@@ -1566,22 +1533,24 @@
       "Nintendo 3DS"
     ]
   },
+  "the-curse-of-monkey-island": {
+    "ptbr": "legenda"
+  },
   "okami": {
     "fisica": [
-      "Nintendo Switch",
       "PlayStation 2",
+      "Wii",
       "PlayStation 3",
       "PlayStation 4",
-      "Wii",
-      "Xbox One"
+      "Nintendo Switch"
     ]
   },
   "dragon-quest-xi-echoes-of-an-elusive-age": {
     "fisica": [
-      "Nintendo Switch",
-      "Nintendo Switch 2",
       "PlayStation 4",
-      "Xbox One"
+      "Nintendo Switch",
+      "Xbox One",
+      "Nintendo Switch 2"
     ]
   },
   "shadow-of-the-colossus--1": {
@@ -1608,7 +1577,11 @@
     ]
   },
   "oneshot": {
-    "ptbr": "legenda"
+    "ptbr": "legenda",
+    "fisica": [
+      "Nintendo Switch",
+      "PlayStation 4"
+    ]
   },
   "enigma-of-fear": {
     "ptbr": "dublagem"
@@ -1622,10 +1595,11 @@
   "devil-may-cry-5-special-edition": {
     "ptbr": "legenda",
     "fisica": [
-      "PlayStation 5",
       "PlayStation 4",
+      "Xbox One",
+      "PlayStation 5",
       "Xbox Series X|S",
-      "Xbox One"
+      "Nintendo Switch 2"
     ]
   },
   "pokemon-white-version": {
@@ -1644,14 +1618,13 @@
       "PlayStation Portable"
     ]
   },
+  "before-your-eyes": {
+    "ptbr": "legenda"
+  },
   "mega-man-x": {
     "fisica": [
-      "New Nintendo 3DS",
-      "Nintendo 3DS",
-      "Super Famicom",
       "Super Nintendo Entertainment System",
-      "Wii",
-      "Wii U"
+      "Super Famicom"
     ]
   },
   "dead-space-2": {
@@ -1664,16 +1637,16 @@
     "fisica": [
       "Nintendo GameCube",
       "PlayStation 2",
-      "PlayStation 3",
-      "Xbox"
+      "Xbox",
+      "PlayStation 3"
     ]
   },
   "ys-viii-lacrimosa-of-dana": {
     "fisica": [
-      "Nintendo Switch",
+      "PlayStation Vita",
       "PlayStation 4",
-      "PlayStation 5",
-      "PlayStation Vita"
+      "Nintendo Switch",
+      "PlayStation 5"
     ]
   },
   "need-for-speed-most-wanted": {
@@ -1685,6 +1658,7 @@
     ]
   },
   "apotris--1": {
+    "ptbr": "legenda",
     "fisica": [
       "Game Boy Advance"
     ]
@@ -1706,21 +1680,25 @@
     ]
   },
   "titanfall-2": {
+    "ptbr": "dublagem",
     "fisica": [
       "PlayStation 4",
       "Xbox One"
     ]
   },
   "pipistrello-and-the-cursed-yoyo": {
-    "ptbr": "legenda"
+    "ptbr": "legenda",
+    "fisica": [
+      "Nintendo Switch",
+      "PlayStation 5"
+    ]
   },
   "katamari-damacy": {
     "fisica": [
       "Nintendo Switch",
-      "PlayStation 2",
-      "PlayStation 3",
       "PlayStation 4",
-      "Xbox One"
+      "Xbox One",
+      "PlayStation 2"
     ]
   },
   "inazuma-eleven-go-chrono-stones-thunderflash": {
@@ -1729,7 +1707,10 @@
     ]
   },
   "pizza-tower": {
-    "ptbr": "legenda"
+    "ptbr": "legenda",
+    "fisica": [
+      "Nintendo Switch"
+    ]
   },
   "metal-gear-solid-delta-snake-eater": {
     "ptbr": "legenda",
@@ -1742,27 +1723,25 @@
     "fisica": [
       "PlayStation 2",
       "PlayStation 3",
-      "PlayStation 4",
-      "PlayStation 5",
       "PlayStation Vita"
     ]
   },
   "capcom-vs-snk-2-mark-of-the-millennium-2001": {
     "fisica": [
       "Dreamcast",
-      "PlayStation 2",
-      "PlayStation 3"
+      "PlayStation 2"
     ]
   },
   "astro-bot-rescue-mission": {
     "ptbr": "legenda",
     "fisica": [
-      "PlayStation 4"
+      "PlayStation VR"
     ]
   },
   "onimusha-way-of-the-sword": {
     "ptbr": "dublagem",
     "fisica": [
+      "Nintendo Switch 2",
       "PlayStation 5",
       "Xbox Series X|S"
     ]
@@ -1770,16 +1749,17 @@
   "kingdom-hearts-iii-plus-re-mind": {
     "fisica": [
       "Nintendo Switch 2",
-      "PlayStation 5",
-      "Xbox Series X|S"
+      "PlayStation 5"
     ]
   },
   "it-takes-two": {
     "ptbr": "legenda",
     "fisica": [
-      "PlayStation 4",
       "Nintendo Switch",
-      "Xbox One"
+      "Nintendo Switch 2",
+      "PlayStation 4",
+      "Xbox One",
+      "Xbox Series X|S"
     ]
   },
   "burnout-3-takedown": {
@@ -1791,8 +1771,14 @@
   "skies-of-arcadia": {
     "fisica": [
       "Dreamcast",
-      "Nintendo GameCube",
-      "PlayStation 2"
+      "Nintendo GameCube"
+    ]
+  },
+  "va-11-hall-a-cyberpunk-bartender-action": {
+    "fisica": [
+      "Nintendo Switch",
+      "PlayStation 4",
+      "PlayStation Vita"
     ]
   },
   "stardew-valley": {
@@ -1810,6 +1796,9 @@
       "PlayStation 5"
     ]
   },
+  "vintage-story": {
+    "ptbr": "legenda"
+  },
   "splatoon-raiders": {
     "fisica": [
       "Nintendo Switch 2"
@@ -1821,7 +1810,11 @@
     ]
   },
   "rhythm-doctor": {
-    "ptbr": "legenda"
+    "ptbr": "legenda",
+    "fisica": [
+      "Nintendo Switch",
+      "Nintendo Switch 2"
+    ]
   },
   "the-legend-of-zelda-a-link-between-worlds": {
     "fisica": [
@@ -1830,30 +1823,31 @@
   },
   "outrun-2": {
     "fisica": [
+      "Xbox",
       "PlayStation 2",
-      "PlayStation Portable",
-      "Xbox"
+      "PlayStation Portable"
     ]
+  },
+  "mega-man-x8-16-bit": {
+    "ptbr": "legenda"
   },
   "donkey-kong-country-tropical-freeze": {
     "fisica": [
-      "Nintendo Switch",
-      "Wii U"
+      "Wii U",
+      "Nintendo Switch"
     ]
   },
   "marvel-vs-capcom-2-new-age-of-heroes": {
     "fisica": [
       "Dreamcast",
       "PlayStation 2",
-      "PlayStation 3",
-      "Xbox",
-      "Xbox 360"
+      "Xbox"
     ]
   },
   "tales-of-the-abyss": {
     "fisica": [
-      "Nintendo 3DS",
-      "PlayStation 2"
+      "PlayStation 2",
+      "Nintendo 3DS"
     ]
   },
   "final-fantasy-vii-remake-intergrade": {
@@ -1870,7 +1864,7 @@
     ]
   },
   "halo-2": {
-    "ptbr": "dublagem",
+    "ptbr": "legenda",
     "fisica": [
       "Xbox",
       "Xbox One"
@@ -1879,23 +1873,20 @@
   "midnight-club-3-dub-edition": {
     "fisica": [
       "PlayStation 2",
-      "PlayStation 3",
       "PlayStation Portable",
       "Xbox"
     ]
   },
   "sakura-taisen-2-kimi-shinitamou-koto-nakare--1": {
     "fisica": [
-      "Dreamcast",
-      "Sega Saturn"
+      "Sega Saturn",
+      "Dreamcast"
     ]
   },
   "super-mario-64": {
     "fisica": [
       "Nintendo 64",
-      "Nintendo Switch",
-      "Wii",
-      "Wii U"
+      "Nintendo Switch"
     ]
   },
   "the-king-of-fighters-2002-unlimited-match": {
@@ -1906,7 +1897,7 @@
     ]
   },
   "dressmaker--1": {
-    "ptbr": "dublagem"
+    "ptbr": "legenda"
   },
   "ncaa-football-14": {
     "fisica": [
@@ -1917,8 +1908,8 @@
   "chaos-child": {
     "fisica": [
       "Nintendo Switch",
-      "PlayStation 3",
       "PlayStation 4",
+      "PlayStation 3",
       "PlayStation Vita",
       "Xbox One"
     ]
@@ -1931,10 +1922,9 @@
     ]
   },
   "split-fiction": {
-    "ptbr": "legenda",
+    "ptbr": "dublagem",
     "fisica": [
       "PlayStation 5",
-      "Nintendo Switch 2",
       "Xbox Series X|S"
     ]
   },
@@ -1946,14 +1936,16 @@
     ]
   },
   "chants-of-sennaar": {
-    "ptbr": "legenda"
+    "ptbr": "legenda",
+    "fisica": [
+      "Nintendo Switch",
+      "PlayStation 4"
+    ]
   },
   "baroque--1": {
     "fisica": [
       "Nintendo Switch",
       "PlayStation",
-      "PlayStation 3",
-      "PlayStation Portable",
       "Sega Saturn"
     ]
   },
@@ -1962,20 +1954,16 @@
   },
   "the-legend-of-zelda-a-link-to-the-past": {
     "fisica": [
-      "Game Boy Advance",
-      "New Nintendo 3DS",
-      "Super Famicom",
       "Super Nintendo Entertainment System",
-      "Wii",
-      "Wii U"
+      "Super Famicom",
+      "Game Boy Advance"
     ]
   },
   "final-fantasy-resonance": {
     "fisica": [
-      "Nintendo Switch",
-      "Nintendo Switch 2",
       "PlayStation 5",
-      "Xbox Series X|S"
+      "Nintendo Switch",
+      "Nintendo Switch 2"
     ]
   },
   "sakura-taisen-3-paris-ha-moeteiru-ka": {
@@ -1999,14 +1987,14 @@
     "fisica": [
       "PlayStation 5",
       "PlayStation 4",
-      "Xbox Series X|S"
+      "Xbox Series X|S",
+      "Xbox One",
+      "Nintendo Switch 2"
     ]
   },
   "harvest-moon-back-to-nature": {
     "fisica": [
-      "PlayStation",
-      "PlayStation 3",
-      "PlayStation Portable"
+      "PlayStation"
     ]
   },
   "the-hundred-line-last-defense-academy": {
@@ -2015,10 +2003,18 @@
     ]
   },
   "ooo--1": {
-    "ptbr": "legenda"
+    "ptbr": "legenda",
+    "fisica": [
+      "Nintendo Switch"
+    ]
   },
   "portal": {
-    "ptbr": "legenda"
+    "ptbr": "legenda",
+    "fisica": [
+      "PlayStation 3",
+      "Xbox 360"
+    ],
+    "fisicaSemPtbr": true
   },
   "wwe-smackdown-here-comes-the-pain": {
     "fisica": [
@@ -2044,6 +2040,12 @@
       "Wii U"
     ]
   },
+  "omori": {
+    "fisica": [
+      "Nintendo Switch",
+      "PlayStation 4"
+    ]
+  },
   "guitar-hero-iii-legends-of-rock": {
     "fisica": [
       "PlayStation 2",
@@ -2065,6 +2067,11 @@
       "Xbox One"
     ]
   },
+  "caves-of-qud": {
+    "fisica": [
+      "Nintendo Switch 2"
+    ]
+  },
   "style-savvy-styling-star": {
     "fisica": [
       "Nintendo 3DS"
@@ -2081,12 +2088,13 @@
     ]
   },
   "gyakuten-saiban": {
-    "ptbr": "legenda",
+    "ptbr": "dublagem",
     "fisica": [
+      "Nintendo Switch",
+      "PlayStation 4",
       "Nintendo DS",
       "Game Boy Advance",
-      "Nintendo Switch",
-      "PlayStation 4"
+      "Nintendo 3DS"
     ]
   },
   "ico": {
@@ -2097,35 +2105,38 @@
   },
   "terranigma": {
     "fisica": [
-      "Super Famicom",
-      "Super Nintendo Entertainment System"
+      "Super Nintendo Entertainment System",
+      "Super Famicom"
     ]
   },
   "beastieball": {
     "ptbr": "legenda"
   },
   "riven-the-sequel-to-myst": {
+    "ptbr": "dublagem",
     "fisica": [
-      "PlayStation",
       "Sega Saturn"
     ]
   },
   "spaceengine": {
     "ptbr": "legenda"
   },
+  "freedom-planet-2": {
+    "fisica": [
+      "Nintendo Switch",
+      "PlayStation 5"
+    ]
+  },
   "transformers-fall-of-cybertron": {
     "fisica": [
       "PlayStation 3",
-      "PlayStation 4",
-      "Xbox 360",
-      "Xbox One"
+      "Xbox 360"
     ]
   },
   "shin-megami-tensei-iii-nocturne": {
     "fisica": [
-      "Nintendo Switch",
       "PlayStation 2",
-      "PlayStation 3",
+      "Nintendo Switch",
       "PlayStation 4"
     ]
   },
@@ -2138,25 +2149,27 @@
   "marvels-spider-man": {
     "ptbr": "dublagem",
     "fisica": [
-      "PlayStation 4",
-      "PlayStation 5"
+      "PlayStation 4"
     ]
   },
   "dispatch--3": {
-    "ptbr": "legenda"
+    "ptbr": "legenda",
+    "fisica": [
+      "PlayStation 5",
+      "Xbox Series X|S"
+    ]
   },
   "uncharted-2-among-thieves": {
     "ptbr": "dublagem",
     "fisica": [
-      "PlayStation 4",
-      "PlayStation 3"
+      "PlayStation 3",
+      "PlayStation 4"
     ]
   },
   "nier": {
     "fisica": [
       "PlayStation 3",
-      "Xbox 360",
-      "Xbox One"
+      "Xbox 360"
     ]
   },
   "nba-street-vol-2": {
@@ -2168,24 +2181,18 @@
   },
   "castlevania-rondo-of-blood--2": {
     "fisica": [
-      "PlayStation Portable",
-      "Wii"
+      "TurboGrafx-16/PC Engine",
+      "PlayStation Portable"
     ]
   },
   "super-mario-3d-world-plus-bowsers-fury": {
     "fisica": [
-      "Nintendo Switch",
-      "Nintendo Switch 2"
+      "Nintendo Switch"
     ]
-  },
-  "batman-arkham-shadow": {
-    "ptbr": "legenda"
   },
   "klonoa-door-to-phantomile": {
     "fisica": [
-      "PlayStation",
-      "PlayStation 3",
-      "PlayStation Portable"
+      "PlayStation"
     ]
   },
   "ratchet-clank-future-a-crack-in-time": {
@@ -2200,26 +2207,30 @@
   },
   "bioshock": {
     "fisica": [
-      "Nintendo Switch",
       "PlayStation 3",
-      "PlayStation 4",
       "Xbox 360",
-      "Xbox One"
+      "PlayStation 4",
+      "Xbox One",
+      "Nintendo Switch"
     ]
   },
   "paper-mario": {
     "fisica": [
-      "Nintendo 64",
-      "Wii",
-      "Wii U"
+      "Nintendo 64"
     ]
   },
   "max-payne-2-the-fall-of-max-payne": {
     "fisica": [
       "PlayStation 2",
-      "PlayStation 3",
-      "Xbox",
-      "Xbox 360"
+      "Xbox"
+    ]
+  },
+  "the-binding-of-isaac-rebirth": {
+    "fisica": [
+      "PlayStation 4",
+      "PlayStation 5",
+      "Nintendo Switch",
+      "Xbox Series X|S"
     ]
   },
   "gran-turismo-4": {
@@ -2231,7 +2242,11 @@
     "ptbr": "legenda"
   },
   "hi-fi-rush": {
-    "ptbr": "dublagem"
+    "ptbr": "dublagem",
+    "fisica": [
+      "PlayStation 5",
+      "Xbox Series X|S"
+    ]
   },
   "diablo-ii": {
     "ptbr": "dublagem"
@@ -2239,16 +2254,12 @@
   "vampire-savior-the-lord-of-vampire": {
     "fisica": [
       "PlayStation",
-      "PlayStation 3",
-      "PlayStation Portable",
       "Sega Saturn"
     ]
   },
   "silent-hill": {
     "fisica": [
-      "PlayStation",
-      "PlayStation 3",
-      "PlayStation Portable"
+      "PlayStation"
     ]
   },
   "dies-irae-amantes-amentes": {
@@ -2257,7 +2268,11 @@
     ]
   },
   "age-of-empires-ii-the-age-of-kings": {
-    "ptbr": "dublagem"
+    "ptbr": "dublagem",
+    "fisica": [
+      "PlayStation 2"
+    ],
+    "fisicaSemPtbr": true
   },
   "metal-gear-rising-revengeance": {
     "ptbr": "legenda",
@@ -2269,8 +2284,7 @@
   "skate-3": {
     "fisica": [
       "PlayStation 3",
-      "Xbox 360",
-      "Xbox One"
+      "Xbox 360"
     ]
   },
   "dragon-quest-iii-soshite-densetsu-he-dot-dot-dot": {
@@ -2279,7 +2293,10 @@
     ]
   },
   "the-case-of-the-golden-idol": {
-    "ptbr": "legenda"
+    "ptbr": "legenda",
+    "fisica": [
+      "Nintendo Switch"
+    ]
   },
   "hotel-dusk-room-215": {
     "fisica": [
@@ -2288,17 +2305,12 @@
   },
   "shin-megami-tensei-digital-devil-saga": {
     "fisica": [
-      "PlayStation 2",
-      "PlayStation 3"
+      "PlayStation 2"
     ]
   },
   "fire-emblem-genealogy-of-the-holy-war": {
     "fisica": [
-      "New Nintendo 3DS",
-      "Nintendo Switch",
-      "Super Famicom",
-      "Wii",
-      "Wii U"
+      "Super Famicom"
     ]
   },
   "metal-gear-solid-4-guns-of-the-patriots": {
@@ -2306,7 +2318,14 @@
     "fisica": [
       "PlayStation 3",
       "PlayStation 5",
+      "Xbox Series X|S",
+      "Nintendo Switch",
       "Nintendo Switch 2"
+    ]
+  },
+  "hypnospace-outlaw": {
+    "fisica": [
+      "Nintendo Switch"
     ]
   },
   "tactics-ogre-let-us-cling-together--1": {
@@ -2324,14 +2343,22 @@
   "death-stranding": {
     "ptbr": "dublagem",
     "fisica": [
-      "PlayStation 5",
-      "PlayStation 4"
+      "PlayStation 4",
+      "PlayStation 5"
+    ]
+  },
+  "magical-girl-witch-trials": {
+    "fisica": [
+      "Nintendo Switch"
     ]
   },
   "animal-crossing-new-leaf": {
     "fisica": [
       "Nintendo 3DS"
     ]
+  },
+  "butterfly-soup-2": {
+    "ptbr": "legenda"
   },
   "danganronpa-1-2-reload": {
     "fisica": [
@@ -2346,8 +2373,7 @@
   },
   "punch-out": {
     "fisica": [
-      "Wii",
-      "Wii U"
+      "Wii"
     ]
   },
   "shin-megami-tensei-devil-survivor": {
@@ -2358,13 +2384,16 @@
   },
   "super-mario-world-2-yoshi-s-island": {
     "fisica": [
-      "Game Boy Advance",
+      "Super Nintendo Entertainment System",
       "Super Famicom",
-      "Super Nintendo Entertainment System"
+      "Game Boy Advance"
     ]
   },
   "soma": {
-    "ptbr": "legenda"
+    "ptbr": "legenda",
+    "fisica": [
+      "Nintendo Switch"
+    ]
   },
   "unreal-tournament": {
     "fisica": [
@@ -2384,9 +2413,7 @@
   },
   "tokimeki-memorial-2": {
     "fisica": [
-      "PlayStation",
-      "PlayStation 3",
-      "PlayStation Portable"
+      "PlayStation"
     ]
   },
   "animal-well": {
@@ -2399,13 +2426,13 @@
   "pragmata": {
     "ptbr": "dublagem",
     "fisica": [
+      "Nintendo Switch 2",
       "PlayStation 5",
-      "Xbox Series X|S",
-      "Nintendo Switch 2"
+      "Xbox Series X|S"
     ]
   },
   "kirby-air-riders": {
-    "ptbr": "legenda",
+    "ptbr": "dublagem",
     "fisica": [
       "Nintendo Switch 2"
     ]
@@ -2422,8 +2449,7 @@
   },
   "phantasy-star-iv-the-end-of-the-millennium": {
     "fisica": [
-      "Sega Mega Drive/Genesis",
-      "Wii"
+      "Sega Mega Drive/Genesis"
     ]
   },
   "yo-kai-watch-3-sushi": {
@@ -2443,9 +2469,8 @@
   },
   "pikmin-3": {
     "fisica": [
-      "Nintendo Switch",
-      "Nintendo Switch 2",
-      "Wii U"
+      "Wii U",
+      "Nintendo Switch"
     ]
   },
   "rhythm-heaven": {
@@ -2454,7 +2479,11 @@
     ]
   },
   "bug-fables-the-everlasting-sapling": {
-    "ptbr": "legenda"
+    "ptbr": "legenda",
+    "fisica": [
+      "Nintendo Switch",
+      "PlayStation 4"
+    ]
   },
   "dead-space": {
     "fisica": [
@@ -2469,19 +2498,17 @@
   },
   "super-mario-world-super-mario-advance-2": {
     "fisica": [
-      "Game Boy Advance",
-      "Wii U"
+      "Game Boy Advance"
     ]
   },
   "ace-combat-5-the-unsung-war": {
     "fisica": [
-      "PlayStation 2",
-      "PlayStation 4"
+      "PlayStation 2"
     ]
   },
   "cave-story": {
     "fisica": [
-      "Wii"
+      "Nintendo Switch"
     ]
   },
   "okaeri-chibi-robo-happy-richie-oosouji": {
@@ -2504,17 +2531,14 @@
     "ptbr": "legenda",
     "fisica": [
       "PlayStation 4",
-      "Xbox One"
+      "Xbox One",
+      "PlayStation 5",
+      "Nintendo Switch 2"
     ]
   },
   "fire-emblem-radiant-dawn": {
     "fisica": [
       "Wii"
-    ]
-  },
-  "paranormasight-the-mermaids-curse": {
-    "fisica": [
-      "Nintendo Switch"
     ]
   },
   "super-monkey-ball-2": {
@@ -2530,10 +2554,7 @@
   "sly-3-honor-among-thieves": {
     "fisica": [
       "PlayStation 2",
-      "PlayStation 3",
-      "PlayStation 4",
-      "PlayStation 5",
-      "PlayStation Vita"
+      "PlayStation 3"
     ]
   },
   "dragon-quest-i-and-ii-hd-2d-remake": {
@@ -2546,12 +2567,10 @@
   },
   "persona-3": {
     "fisica": [
-      "Nintendo Switch",
       "PlayStation 2",
-      "PlayStation 3",
-      "PlayStation 4",
       "PlayStation Portable",
-      "PlayStation Vita",
+      "Nintendo Switch",
+      "PlayStation 4",
       "Xbox One",
       "Xbox Series X|S"
     ]
@@ -2572,6 +2591,8 @@
     "fisica": [
       "Nintendo Switch",
       "PlayStation 5",
+      "PlayStation 4",
+      "Xbox One",
       "Xbox Series X|S"
     ]
   },
@@ -2580,18 +2601,27 @@
       "Nintendo DS"
     ]
   },
+  "tetris-effect": {
+    "fisica": [
+      "PlayStation 4",
+      "PlayStation 5",
+      "Nintendo Switch",
+      "Xbox One",
+      "Xbox Series X|S"
+    ]
+  },
   "batman-arkham-knight": {
     "ptbr": "dublagem",
     "fisica": [
       "PlayStation 4",
-      "Xbox One"
+      "Xbox One",
+      "Nintendo Switch"
     ]
   },
   "radiant-silvergun": {
     "fisica": [
-      "Nintendo Switch",
       "Sega Saturn",
-      "Xbox 360"
+      "Nintendo Switch"
     ]
   },
   "the-silver-case-2425": {
@@ -2603,25 +2633,26 @@
   "zero-escape-virtue-s-last-reward": {
     "fisica": [
       "Nintendo 3DS",
-      "PlayStation 4",
       "PlayStation Vita",
-      "Xbox One"
+      "PlayStation 4"
     ]
   },
   "terraria": {
     "ptbr": "legenda",
     "fisica": [
-      "PlayStation 4",
+      "Nintendo 3DS",
       "Nintendo Switch",
-      "Xbox One",
       "PlayStation 3",
-      "Xbox 360"
+      "PlayStation 4",
+      "PlayStation Vita",
+      "Wii U",
+      "Xbox 360",
+      "Xbox One"
     ]
   },
   "metroid-zero-mission": {
     "fisica": [
-      "Game Boy Advance",
-      "Wii U"
+      "Game Boy Advance"
     ]
   },
   "the-elder-scrolls-iv-oblivion-game-of-the-year-edition": {
@@ -2639,8 +2670,8 @@
   "dishonored": {
     "fisica": [
       "PlayStation 3",
-      "PlayStation 4",
       "Xbox 360",
+      "PlayStation 4",
       "Xbox One"
     ]
   },
@@ -2660,8 +2691,7 @@
   },
   "advance-wars-2-black-hole-rising": {
     "fisica": [
-      "Game Boy Advance",
-      "Wii U"
+      "Game Boy Advance"
     ]
   },
   "super-mario-bros-wonder": {
@@ -2672,22 +2702,25 @@
     ]
   },
   "ib--1": {
-    "ptbr": "legenda"
+    "ptbr": "legenda",
+    "fisica": [
+      "Nintendo Switch",
+      "PlayStation 4",
+      "PlayStation 5"
+    ]
   },
   "garou-mark-of-the-wolves": {
     "fisica": [
-      "Dreamcast",
       "Neo Geo AES",
+      "Dreamcast",
       "PlayStation 2",
       "PlayStation 4",
-      "PlayStation Vita",
-      "Xbox 360"
+      "PlayStation Vita"
     ]
   },
   "bully": {
     "fisica": [
       "PlayStation 2",
-      "PlayStation 4",
       "Wii",
       "Xbox 360"
     ]
@@ -2695,23 +2728,35 @@
   "rune-factory-4": {
     "fisica": [
       "Nintendo 3DS",
+      "Nintendo Switch"
+    ]
+  },
+  "la-mulana-2": {
+    "fisica": [
       "Nintendo Switch",
       "PlayStation 4",
       "Xbox One"
     ]
   },
+  "citizen-sleeper-2-starward-vector": {
+    "fisica": [
+      "Nintendo Switch 2",
+      "PlayStation 5"
+    ]
+  },
   "super-mario-rpg-legend-of-the-seven-stars": {
     "fisica": [
       "Super Famicom",
-      "Super Nintendo Entertainment System",
-      "Wii",
-      "Wii U"
+      "Super Nintendo Entertainment System"
     ]
   },
   "hamtaro-ham-ham-heartbreak": {
     "fisica": [
       "Game Boy Advance"
     ]
+  },
+  "type-help": {
+    "ptbr": "legenda"
   },
   "neo-the-world-ends-with-you": {
     "fisica": [
@@ -2741,30 +2786,26 @@
   },
   "the-wolf-among-us": {
     "fisica": [
-      "Nintendo Switch",
-      "PlayStation 3",
       "PlayStation 4",
-      "PlayStation 5",
+      "PlayStation 3",
       "PlayStation Vita",
-      "Xbox 360",
-      "Xbox One"
+      "Xbox One",
+      "Xbox 360"
     ]
   },
   "super-mario-bros-3": {
     "fisica": [
-      "Game Boy Advance",
-      "Nintendo 3DS",
+      "Nintendo Entertainment System",
       "Super Famicom",
       "Super Nintendo Entertainment System",
-      "Wii",
-      "Wii U"
+      "Game Boy Advance"
     ]
   },
   "blasphemous-ii": {
     "ptbr": "legenda",
     "fisica": [
-      "PlayStation 5",
       "Nintendo Switch",
+      "PlayStation 5",
       "Xbox Series X|S"
     ]
   },
@@ -2781,11 +2822,28 @@
     ]
   },
   "ender-magnolia-bloom-in-the-mist": {
-    "ptbr": "legenda"
+    "ptbr": "legenda",
+    "fisica": [
+      "Nintendo Switch",
+      "PlayStation 4",
+      "PlayStation 5"
+    ]
+  },
+  "touhou-koumakyou-new-classic-the-embodiment-of-scarlet-devil": {
+    "ptbr": "legenda",
+    "fisica": [
+      "Nintendo Switch",
+      "Nintendo Switch 2"
+    ]
   },
   "serial-experiments-lain": {
     "fisica": [
       "PlayStation"
+    ]
+  },
+  "touhou-mystias-izakaya": {
+    "fisica": [
+      "Nintendo Switch"
     ]
   },
   "impostor-factory": {
@@ -2811,7 +2869,8 @@
     "ptbr": "legenda",
     "fisica": [
       "Nintendo Switch",
-      "PlayStation 4"
+      "PlayStation 4",
+      "Xbox One"
     ]
   },
   "rock-band-2": {
@@ -2829,8 +2888,8 @@
   },
   "monster-hunter-portable-3rd": {
     "fisica": [
-      "PlayStation 3",
-      "PlayStation Portable"
+      "PlayStation Portable",
+      "PlayStation 3"
     ]
   },
   "unicorn-overlord--1": {
@@ -2843,14 +2902,11 @@
   },
   "the-elder-scrolls-v-skyrim": {
     "fisica": [
-      "Nintendo Switch",
-      "Nintendo Switch 2",
       "PlayStation 3",
-      "PlayStation 4",
-      "PlayStation 5",
       "Xbox 360",
+      "PlayStation 4",
       "Xbox One",
-      "Xbox Series X|S"
+      "Nintendo Switch"
     ]
   },
   "the-legend-of-zelda-a-link-to-the-past-and-four-swords": {
@@ -2902,16 +2958,16 @@
   "pikmin-2": {
     "fisica": [
       "Nintendo GameCube",
-      "Nintendo Switch",
       "Wii",
-      "Wii U"
+      "Nintendo Switch"
     ]
   },
   "final-fantasy-vii-remake": {
     "ptbr": "legenda",
     "fisica": [
       "PlayStation 4",
-      "PlayStation 5"
+      "PlayStation 5",
+      "Nintendo Switch 2"
     ]
   },
   "monkey-island-2-special-edition-lechuck-s-revenge": {
@@ -2920,28 +2976,29 @@
       "Xbox 360"
     ]
   },
+  "twinsens-little-big-adventure-2-classic": {
+    "ptbr": "legenda"
+  },
   "little-nightmares-ii": {
     "ptbr": "legenda",
     "fisica": [
-      "PlayStation 5",
       "PlayStation 4",
+      "Xbox One",
       "Nintendo Switch",
-      "Xbox One"
+      "PlayStation 5",
+      "Nintendo Switch 2"
     ]
   },
   "007-first-light": {
     "ptbr": "legenda",
     "fisica": [
       "PlayStation 5",
-      "Xbox Series X|S",
-      "Nintendo Switch 2"
+      "Xbox Series X|S"
     ]
   },
   "breath-of-fire-iv": {
     "fisica": [
-      "PlayStation",
-      "PlayStation 3",
-      "PlayStation Portable"
+      "PlayStation"
     ]
   },
   "fossil-fighters-champions": {
@@ -2952,61 +3009,54 @@
   "hitman-blood-money": {
     "fisica": [
       "PlayStation 2",
-      "PlayStation 3",
-      "PlayStation 4",
       "Xbox",
       "Xbox 360",
-      "Xbox One"
+      "PlayStation 3"
     ]
   },
   "resident-evil-3-nemesis": {
     "fisica": [
-      "Dreamcast",
-      "Nintendo GameCube",
       "PlayStation",
-      "PlayStation 3",
-      "PlayStation 4",
-      "PlayStation 5",
-      "PlayStation Portable"
+      "Dreamcast",
+      "Nintendo GameCube"
     ]
   },
   "mario-luigi-superstar-saga": {
     "fisica": [
-      "Game Boy Advance",
-      "Wii U"
+      "Game Boy Advance"
     ]
   },
   "banjo-kazooie": {
     "fisica": [
-      "Nintendo 64",
-      "Xbox 360"
+      "Nintendo 64"
     ]
   },
   "wario-land-4": {
     "fisica": [
-      "Game Boy Advance",
-      "Nintendo 3DS",
-      "Wii U"
+      "Game Boy Advance"
+    ]
+  },
+  "sally-face": {
+    "ptbr": "legenda",
+    "fisica": [
+      "Nintendo Switch"
     ]
   },
   "patapon-2": {
     "fisica": [
-      "PlayStation Portable",
-      "PlayStation Vita"
+      "PlayStation Portable"
     ]
   },
   "space-channel-5-part-2": {
     "fisica": [
       "Dreamcast",
       "PlayStation 2",
-      "PlayStation 3",
       "Xbox 360"
     ]
   },
   "chulip": {
     "fisica": [
-      "PlayStation 2",
-      "PlayStation 3"
+      "PlayStation 2"
     ]
   },
   "yakuza-2": {
@@ -3014,6 +3064,11 @@
       "PlayStation 2",
       "PlayStation 3",
       "Wii U"
+    ]
+  },
+  "seabed": {
+    "fisica": [
+      "Nintendo Switch"
     ]
   },
   "well-dweller": {
@@ -3026,46 +3081,44 @@
   },
   "fatal-frame-iii-the-tormented": {
     "fisica": [
-      "PlayStation 2",
-      "PlayStation 3"
+      "PlayStation 2"
     ]
   },
   "crash-bandicoot-warped": {
     "fisica": [
-      "PlayStation",
-      "PlayStation 3",
-      "PlayStation Portable"
+      "PlayStation"
     ]
   },
   "assassin-s-creed-ii": {
+    "ptbr": "legenda",
     "fisica": [
-      "Nintendo Switch",
       "PlayStation 3",
-      "PlayStation 4",
       "Xbox 360",
-      "Xbox One"
+      "PlayStation 4",
+      "Xbox One",
+      "Nintendo Switch"
     ]
   },
   "metroid-fusion": {
     "fisica": [
-      "Game Boy Advance",
-      "Nintendo 3DS",
-      "Wii U"
+      "Game Boy Advance"
     ]
   },
   "digimon-story-time-stranger": {
     "ptbr": "legenda",
     "fisica": [
       "PlayStation 5",
-      "Xbox Series X|S"
+      "Xbox Series X|S",
+      "Nintendo Switch",
+      "Nintendo Switch 2"
     ]
   },
   "monster-hunter-stories-3-twisted-reflection": {
     "ptbr": "legenda",
     "fisica": [
       "PlayStation 5",
-      "Nintendo Switch 2",
-      "Xbox Series X|S"
+      "Xbox Series X|S",
+      "Nintendo Switch 2"
     ]
   },
   "wwf-no-mercy": {
@@ -3080,14 +3133,15 @@
     "fisica": [
       "PlayStation 3",
       "Wii",
-      "Xbox 360"
+      "Xbox 360",
+      "Nintendo DS"
     ]
   },
   "off": {
-    "ptbr": "legenda"
-  },
-  "ib": {
-    "ptbr": "legenda"
+    "ptbr": "legenda",
+    "fisica": [
+      "Nintendo Switch"
+    ]
   },
   "kingdom-hearts-hd-1-dot-5-remix": {
     "fisica": [
@@ -3095,7 +3149,7 @@
     ]
   },
   "kenshi": {
-    "ptbr": "dublagem"
+    "ptbr": "legenda"
   },
   "endless-ocean-blue-world": {
     "fisica": [
@@ -3105,8 +3159,7 @@
   "little-goody-two-shoes": {
     "fisica": [
       "Nintendo Switch",
-      "PlayStation 5",
-      "Xbox Series X|S"
+      "PlayStation 5"
     ]
   },
   "tekken-5--1": {
@@ -3122,12 +3175,12 @@
   "grand-theft-auto-v": {
     "ptbr": "legenda",
     "fisica": [
-      "PlayStation 5",
-      "PlayStation 4",
-      "Xbox Series X|S",
-      "Xbox One",
       "PlayStation 3",
-      "Xbox 360"
+      "PlayStation 4",
+      "PlayStation 5",
+      "Xbox 360",
+      "Xbox One",
+      "Xbox Series X|S"
     ]
   },
   "dragon-quest-heroes-rocket-slime": {
@@ -3137,16 +3190,16 @@
   },
   "crash-team-racing": {
     "fisica": [
-      "PlayStation",
-      "PlayStation 3",
-      "PlayStation Portable"
+      "PlayStation"
     ]
+  },
+  "butterfly-soup": {
+    "ptbr": "legenda"
   },
   "the-legend-of-zelda-links-awakening": {
     "fisica": [
       "Game Boy",
-      "Game Boy Color",
-      "Nintendo 3DS"
+      "Game Boy Color"
     ]
   },
   "flowers-le-volume-sur-ete": {
@@ -3161,6 +3214,7 @@
     ]
   },
   "dragons-dogma-ii-dark-arisen--1": {
+    "ptbr": "legenda",
     "fisica": [
       "Nintendo Switch 2",
       "PlayStation 5",
@@ -3168,7 +3222,12 @@
     ]
   },
   "riven": {
-    "ptbr": "legenda"
+    "ptbr": "legenda",
+    "fisica": [
+      "PlayStation 5",
+      "PlayStation VR2",
+      "Xbox Series X|S"
+    ]
   },
   "tekken-3": {
     "fisica": [
@@ -3182,29 +3241,31 @@
   },
   "fire-emblem-thracia-776": {
     "fisica": [
-      "New Nintendo 3DS",
-      "Super Famicom",
-      "Wii",
-      "Wii U"
+      "Super Famicom"
     ]
   },
   "sanabi": {
-    "ptbr": "legenda"
+    "ptbr": "legenda",
+    "fisica": [
+      "Nintendo Switch"
+    ]
   },
   "a-short-hike": {
-    "ptbr": "legenda"
+    "ptbr": "legenda",
+    "fisica": [
+      "Nintendo Switch",
+      "PlayStation 4"
+    ]
   },
   "super-mario-advance-4-super-mario-bros-3": {
     "fisica": [
-      "Game Boy Advance",
-      "Wii U"
+      "Game Boy Advance"
     ]
   },
   "neo-turf-masters": {
     "fisica": [
       "Neo Geo AES",
-      "Neo Geo CD",
-      "Wii"
+      "Neo Geo CD"
     ]
   },
   "consume-me": {
@@ -3214,8 +3275,7 @@
     "fisica": [
       "Nintendo Switch",
       "Nintendo Switch 2",
-      "PlayStation 5",
-      "Xbox Series X|S"
+      "PlayStation 5"
     ]
   },
   "mad-rat-dead": {
@@ -3225,12 +3285,11 @@
     ]
   },
   "call-of-duty-black-ops-ii": {
+    "ptbr": "dublagem",
     "fisica": [
       "PlayStation 3",
-      "PlayStation 4",
-      "PlayStation 5",
-      "Wii U",
-      "Xbox 360"
+      "Xbox 360",
+      "Wii U"
     ]
   },
   "creature-kitchen": {
@@ -3238,8 +3297,7 @@
   },
   "picross-3d": {
     "fisica": [
-      "Nintendo DS",
-      "Wii U"
+      "Nintendo DS"
     ]
   },
   "timesplitters-future-perfect": {
@@ -3252,20 +3310,21 @@
   "shovel-knight": {
     "ptbr": "legenda",
     "fisica": [
+      "Nintendo 3DS",
       "Nintendo Switch",
       "PlayStation 4",
+      "PlayStation Vita",
       "Wii U",
-      "Nintendo 3DS"
+      "Xbox One"
     ]
   },
   "the-legend-of-zelda-breath-of-the-wild-expansion-pass": {
     "ptbr": "legenda"
   },
   "mario-kart-8": {
-    "ptbr": "legenda",
     "fisica": [
-      "Nintendo Switch",
-      "Wii U"
+      "Wii U",
+      "Nintendo Switch"
     ]
   },
   "x-com-ufo-defense": {
@@ -3278,19 +3337,30 @@
       "PlayStation 2"
     ]
   },
+  "crosscode": {
+    "fisica": [
+      "Nintendo Switch",
+      "PlayStation 4"
+    ]
+  },
   "ai-the-somnium-files": {
     "fisica": [
       "Nintendo Switch",
-      "PlayStation 4",
-      "Xbox One",
-      "Xbox Series X|S"
+      "PlayStation 4"
     ]
   },
   "grim-fandango": {
     "ptbr": "dublagem",
     "fisica": [
+      "Nintendo Switch",
       "PlayStation 4",
-      "Nintendo Switch"
+      "Xbox One"
+    ]
+  },
+  "night-in-the-woods": {
+    "fisica": [
+      "Nintendo Switch",
+      "PlayStation 4"
     ]
   },
   "championship-manager-season-01-02": {
@@ -3306,7 +3376,12 @@
     ]
   },
   "anodyne-2-return-to-dust": {
-    "ptbr": "legenda"
+    "ptbr": "legenda",
+    "fisica": [
+      "Nintendo Switch",
+      "PlayStation 4",
+      "PlayStation 5"
+    ]
   },
   "a-plague-tale-requiem": {
     "ptbr": "legenda",
@@ -3321,16 +3396,14 @@
   "shenmue-ii": {
     "fisica": [
       "Dreamcast",
-      "PlayStation 4",
       "Xbox",
+      "PlayStation 4",
       "Xbox One"
     ]
   },
   "chrono-cross": {
     "fisica": [
-      "PlayStation",
-      "PlayStation 3",
-      "PlayStation Portable"
+      "PlayStation"
     ]
   },
   "the-great-ace-attorney-adventures--1": {
@@ -3370,11 +3443,9 @@
     ]
   },
   "s-dot-t-a-dot-l-k-dot-e-r-dot-call-of-pripyat": {
-    "ptbr": "legenda",
     "fisica": [
       "Nintendo Switch",
-      "PlayStation 4",
-      "Xbox One"
+      "PlayStation 4"
     ]
   },
   "odin-sphere-leifthrasir": {
@@ -3384,25 +3455,27 @@
       "PlayStation Vita"
     ]
   },
+  "tetris": {
+    "fisica": [
+      "Nintendo Entertainment System"
+    ]
+  },
   "mushihimesama": {
     "fisica": [
-      "Nintendo Switch",
       "PlayStation 2",
-      "Xbox 360"
+      "Xbox 360",
+      "Nintendo Switch"
     ]
   },
   "blazblue-central-fiction": {
     "fisica": [
       "PlayStation 3",
-      "PlayStation 4",
-      "PlayStation 5"
+      "PlayStation 4"
     ]
   },
   "spyro-2-ripto-s-rage": {
     "fisica": [
-      "PlayStation",
-      "PlayStation 3",
-      "PlayStation Portable"
+      "PlayStation"
     ]
   },
   "virche-evermore-error-salvation": {
@@ -3411,10 +3484,10 @@
     ]
   },
   "kirbys-return-to-dream-land": {
+    "ptbr": "legenda",
     "fisica": [
-      "Nintendo Switch",
       "Wii",
-      "Wii U"
+      "Nintendo Switch"
     ]
   },
   "tetris-ds": {
@@ -3425,35 +3498,54 @@
   "age-of-mythology": {
     "ptbr": "dublagem"
   },
+  "unbeatable": {
+    "fisica": [
+      "PlayStation 5",
+      "Xbox Series X|S",
+      "Nintendo Switch 2"
+    ]
+  },
   "like-a-dragon-gaiden-the-man-who-erased-his-name": {
-    "ptbr": "legenda"
+    "ptbr": "legenda",
+    "fisica": [
+      "PlayStation 4",
+      "PlayStation 5"
+    ]
   },
   "satisfactory": {
     "ptbr": "legenda"
   },
   "call-of-duty-modern-warfare-2": {
+    "ptbr": "legenda",
     "fisica": [
       "PlayStation 3",
-      "PlayStation 4",
-      "Xbox 360",
-      "Xbox One"
-    ]
+      "Xbox 360"
+    ],
+    "fisicaSemPtbr": true
   },
   "hotline-miami": {
     "ptbr": "legenda",
     "fisica": [
       "Nintendo Switch",
-      "PlayStation 4"
+      "PlayStation 4",
+      "PlayStation Vita"
     ]
   },
   "oneshot--2": {
     "ptbr": "legenda"
   },
   "crow-country": {
-    "ptbr": "legenda"
+    "ptbr": "legenda",
+    "fisica": [
+      "Nintendo Switch",
+      "PlayStation 5"
+    ]
   },
   "to-the-moon": {
-    "ptbr": "legenda"
+    "ptbr": "legenda",
+    "fisica": [
+      "Nintendo Switch"
+    ]
   },
   "collar-x-malice": {
     "fisica": [
@@ -3466,12 +3558,13 @@
     "fisica": [
       "PlayStation 2",
       "Xbox"
-    ]
+    ],
+    "fisicaSemPtbr": true
   },
   "inazuma-eleven-3-lightning-bolt": {
     "fisica": [
-      "Nintendo 3DS",
-      "Nintendo DS"
+      "Nintendo DS",
+      "Nintendo 3DS"
     ]
   },
   "mario-kart-wii": {
@@ -3480,21 +3573,24 @@
     ]
   },
   "rayman-legends--1": {
-    "ptbr": "dublagem",
+    "ptbr": "legenda",
     "fisica": [
-      "PlayStation 4",
-      "Nintendo Switch",
-      "Xbox One",
-      "PlayStation 3",
       "Wii U",
-      "Xbox 360"
+      "PlayStation 3",
+      "Xbox 360",
+      "PlayStation Vita",
+      "PlayStation 4",
+      "Xbox One",
+      "Nintendo Switch"
     ]
   },
   "tunic": {
     "ptbr": "legenda",
     "fisica": [
       "Nintendo Switch",
-      "PlayStation 4"
+      "PlayStation 4",
+      "Xbox One",
+      "Xbox Series X|S"
     ]
   },
   "ar-tonelico-ii-melody-of-metafalica": {
@@ -3508,7 +3604,11 @@
     ]
   },
   "sektori": {
-    "ptbr": "legenda"
+    "ptbr": "legenda",
+    "fisica": [
+      "PlayStation 5",
+      "Nintendo Switch 2"
+    ]
   },
   "just-a-to-the-moon-series-beach-episode": {
     "ptbr": "legenda"
@@ -3521,11 +3621,6 @@
   "melty-blood-actress-again": {
     "fisica": [
       "PlayStation 2"
-    ]
-  },
-  "indiana-jones-and-the-fate-of-atlantis--1": {
-    "fisica": [
-      "Wii"
     ]
   },
   "tony-hawk-s-pro-skater-3": {
@@ -3545,9 +3640,6 @@
       "PlayStation 5"
     ]
   },
-  "hello-charlotte-ep-dot-2-requiem-aeternam-deo": {
-    "ptbr": "legenda"
-  },
   "tony-hawk-s-pro-skater-2": {
     "fisica": [
       "Dreamcast",
@@ -3563,16 +3655,21 @@
     ]
   },
   "minishoot-adventures": {
-    "ptbr": "legenda"
+    "ptbr": "legenda",
+    "fisica": [
+      "Nintendo Switch 2",
+      "PlayStation 5"
+    ]
   },
   "what-remains-of-edith-finch": {
-    "ptbr": "legenda"
+    "ptbr": "legenda",
+    "fisica": [
+      "PlayStation 4"
+    ]
   },
   "the-legend-of-zelda-the-minish-cap": {
     "fisica": [
-      "Game Boy Advance",
-      "Nintendo 3DS",
-      "Wii U"
+      "Game Boy Advance"
     ]
   },
   "hatsune-miku-project-diva-mega-mix": {
@@ -3583,8 +3680,7 @@
   "warhammer-40000-rogue-trader": {
     "fisica": [
       "Nintendo Switch 2",
-      "PlayStation 5",
-      "Xbox Series X|S"
+      "PlayStation 5"
     ]
   },
   "god-of-war-saga": {
@@ -3595,15 +3691,16 @@
   "slay-the-princess": {
     "ptbr": "legenda",
     "fisica": [
-      "PlayStation 5",
-      "Nintendo Switch"
+      "Nintendo Switch",
+      "PlayStation 5"
     ]
   },
   "a-space-for-the-unbound": {
     "ptbr": "legenda",
     "fisica": [
-      "PlayStation 5",
-      "Nintendo Switch"
+      "Nintendo Switch",
+      "PlayStation 4",
+      "PlayStation 5"
     ]
   },
   "mouthwashing": {
@@ -3616,9 +3713,7 @@
   },
   "oddworld-abe-s-exoddus": {
     "fisica": [
-      "PlayStation",
-      "PlayStation 3",
-      "PlayStation Portable"
+      "PlayStation"
     ]
   },
   "saturn-bomberman": {
@@ -3633,24 +3728,22 @@
   },
   "psychonauts": {
     "fisica": [
-      "PlayStation 2",
-      "PlayStation 3",
       "PlayStation 4",
-      "Xbox",
-      "Xbox 360",
-      "Xbox One"
+      "PlayStation 2",
+      "Xbox"
     ]
   },
   "grandia": {
     "fisica": [
       "PlayStation",
-      "PlayStation 3",
-      "PlayStation Portable",
       "Sega Saturn"
     ]
   },
   "the-rise-of-the-golden-idol": {
-    "ptbr": "legenda"
+    "ptbr": "legenda",
+    "fisica": [
+      "Nintendo Switch"
+    ]
   },
   "mario-kart-double-dash": {
     "fisica": [
@@ -3659,25 +3752,18 @@
   },
   "vagrant-story": {
     "fisica": [
-      "PlayStation",
-      "PlayStation 3",
-      "PlayStation Portable"
+      "PlayStation"
     ]
   },
   "sin-and-punishment": {
     "fisica": [
-      "Nintendo 64",
-      "Wii",
-      "Wii U"
+      "Nintendo 64"
     ]
   },
   "panel-de-pon": {
     "fisica": [
-      "New Nintendo 3DS",
-      "Super Famicom",
       "Super Nintendo Entertainment System",
-      "Wii",
-      "Wii U"
+      "Super Famicom"
     ]
   },
   "project-justice": {
@@ -3690,15 +3776,11 @@
       "Xbox"
     ]
   },
-  "reverse-collapse-code-name-bakery": {
-    "fisica": [
-      "Nintendo Switch"
-    ]
-  },
   "a-hat-in-time": {
     "ptbr": "legenda",
     "fisica": [
-      "Nintendo Switch"
+      "Nintendo Switch",
+      "PlayStation 4"
     ]
   },
   "dying-light-the-following-enhanced-edition": {
@@ -3716,6 +3798,12 @@
   "mewgenics": {
     "ptbr": "legenda"
   },
+  "blue-prince": {
+    "fisica": [
+      "PlayStation 5",
+      "Nintendo Switch 2"
+    ]
+  },
   "dishonored-2": {
     "ptbr": "dublagem",
     "fisica": [
@@ -3725,12 +3813,9 @@
   },
   "rez": {
     "fisica": [
-      "Dreamcast",
-      "PlayStation 2",
       "PlayStation 4",
-      "PlayStation 5",
-      "PlayStation VR",
-      "PlayStation VR2"
+      "PlayStation 2",
+      "Dreamcast"
     ]
   },
   "the-lord-of-the-rings-the-battle-for-middle-earth-ii": {
@@ -3740,13 +3825,15 @@
   },
   "quake-iii-arena": {
     "fisica": [
-      "Dreamcast",
       "PlayStation 2",
-      "Xbox 360"
+      "Dreamcast"
     ]
   },
   "fran-bow": {
-    "ptbr": "legenda"
+    "ptbr": "legenda",
+    "fisica": [
+      "Nintendo Switch"
+    ]
   },
   "zone-of-the-enders-the-2nd-runner": {
     "fisica": [
@@ -3755,19 +3842,21 @@
   },
   "the-legend-of-heroes-trails-of-cold-steel-iii": {
     "fisica": [
-      "Nintendo Switch",
+      "PlayStation 5",
       "PlayStation 4",
-      "PlayStation 5"
+      "Nintendo Switch"
     ]
   },
   "indiana-jones-and-the-great-circle": {
     "ptbr": "dublagem",
     "fisica": [
+      "Nintendo Switch 2",
       "PlayStation 5",
       "Xbox Series X|S"
     ]
   },
   "desperados-iii": {
+    "ptbr": "legenda",
     "fisica": [
       "PlayStation 4",
       "Xbox One"
@@ -3778,11 +3867,21 @@
       "Game Boy Advance"
     ]
   },
+  "party-house": {
+    "ptbr": "legenda",
+    "fisica": [
+      "Nintendo Switch"
+    ]
+  },
   "yoshis-island-super-mario-advance-3": {
     "fisica": [
-      "Game Boy Advance",
-      "Nintendo 3DS",
-      "Wii U"
+      "Game Boy Advance"
+    ]
+  },
+  "citizen-sleeper": {
+    "fisica": [
+      "Nintendo Switch",
+      "PlayStation 5"
     ]
   },
   "elite-beat-agents": {
@@ -3801,33 +3900,39 @@
     ]
   },
   "doom": {
+    "ptbr": "legenda",
     "fisica": [
-      "Nintendo Switch",
-      "PlayStation 4",
       "PlayStation 5",
-      "Xbox One",
-      "Xbox Series X|S"
+      "PlayStation 4",
+      "Nintendo Switch",
+      "Xbox Series X|S",
+      "Xbox One"
     ]
   },
   "assassins-creed-iv-black-flag": {
     "ptbr": "dublagem",
     "fisica": [
       "PlayStation 4",
-      "Xbox One",
-      "Nintendo Switch",
       "PlayStation 3",
-      "Xbox 360"
+      "Xbox One",
+      "Xbox 360",
+      "Wii U",
+      "Nintendo Switch"
     ]
   },
   "darkwood": {
-    "ptbr": "legenda"
+    "ptbr": "legenda",
+    "fisica": [
+      "PlayStation 5",
+      "PlayStation 4",
+      "Nintendo Switch"
+    ]
   },
   "pikmin": {
     "fisica": [
       "Nintendo GameCube",
-      "Nintendo Switch",
       "Wii",
-      "Wii U"
+      "Nintendo Switch"
     ]
   },
   "panzer-dragoon-ii-zwei": {
@@ -3850,25 +3955,19 @@
   },
   "spyro-year-of-the-dragon": {
     "fisica": [
-      "PlayStation",
-      "PlayStation 3",
-      "PlayStation Portable"
+      "PlayStation"
     ]
   },
   "gunstar-heroes": {
     "fisica": [
-      "PlayStation 3",
-      "Sega Mega Drive/Genesis",
-      "Wii",
-      "Xbox 360"
+      "Sega Mega Drive/Genesis"
     ]
   },
   "tactics-ogre-let-us-cling-together": {
     "fisica": [
-      "PlayStation",
-      "Sega Saturn",
       "Super Famicom",
-      "Wii"
+      "Sega Saturn",
+      "PlayStation"
     ]
   },
   "sonic-mania": {
@@ -3890,11 +3989,8 @@
   },
   "donkey-kong-country": {
     "fisica": [
-      "New Nintendo 3DS",
-      "Super Famicom",
       "Super Nintendo Entertainment System",
-      "Wii",
-      "Wii U"
+      "Super Famicom"
     ]
   },
   "prey--1": {
@@ -3903,6 +3999,15 @@
       "PlayStation 4",
       "Xbox One"
     ]
+  },
+  "superhot-vr": {
+    "ptbr": "legenda",
+    "fisica": [
+      "PlayStation VR"
+    ]
+  },
+  "stronghold-crusader": {
+    "ptbr": "dublagem"
   },
   "starcraft-ii-wings-of-liberty": {
     "ptbr": "dublagem"
@@ -3921,26 +4026,38 @@
   },
   "tetris--1": {
     "fisica": [
-      "Game Boy",
-      "Nintendo 3DS"
+      "Game Boy"
     ]
   },
   "mega-man-zero-4": {
     "fisica": [
-      "Game Boy Advance",
-      "Wii U"
+      "Game Boy Advance"
+    ]
+  },
+  "mini-and-max": {
+    "ptbr": "legenda",
+    "fisica": [
+      "Nintendo Switch"
+    ]
+  },
+  "faith-the-unholy-trinity": {
+    "fisica": [
+      "Nintendo Switch",
+      "PlayStation 5"
     ]
   },
   "chicory-a-colorful-tale": {
-    "ptbr": "legenda"
+    "ptbr": "legenda",
+    "fisica": [
+      "Nintendo Switch",
+      "PlayStation 5"
+    ]
   },
   "romancing-saga-2-revenge-of-the-seven": {
     "fisica": [
       "Nintendo Switch",
-      "Nintendo Switch 2",
       "PlayStation 4",
-      "PlayStation 5",
-      "Xbox Series X|S"
+      "PlayStation 5"
     ]
   },
   "mount-blade-warband": {
@@ -3952,19 +4069,22 @@
   "tales-of-symphonia": {
     "fisica": [
       "Nintendo GameCube",
+      "PlayStation 2",
       "PlayStation 3"
     ]
   },
   "prince-of-persia-the-lost-crown": {
     "ptbr": "legenda",
     "fisica": [
-      "PlayStation 5",
-      "PlayStation 4",
       "Nintendo Switch",
+      "PlayStation 4",
+      "PlayStation 5",
+      "Xbox One",
       "Xbox Series X|S"
     ]
   },
   "saros": {
+    "ptbr": "dublagem",
     "fisica": [
       "PlayStation 5"
     ]
@@ -3972,17 +4092,21 @@
   "metro-exodus": {
     "ptbr": "legenda",
     "fisica": [
-      "PlayStation 5",
       "PlayStation 4",
-      "Xbox Series X|S",
-      "Xbox One"
+      "PlayStation 5",
+      "Xbox One",
+      "Xbox Series X|S"
+    ]
+  },
+  "chained-echoes": {
+    "fisica": [
+      "Nintendo Switch",
+      "PlayStation 4"
     ]
   },
   "star-fox-64": {
     "fisica": [
-      "Nintendo 64",
-      "Wii",
-      "Wii U"
+      "Nintendo 64"
     ]
   },
   "the-blood-of-dawnwalker": {
@@ -3994,9 +4118,7 @@
   },
   "parasite-eve": {
     "fisica": [
-      "PlayStation",
-      "PlayStation 3",
-      "PlayStation Portable"
+      "PlayStation"
     ]
   },
   "danganronpa-2-goodbye-despair": {
@@ -4007,11 +4129,18 @@
       "PlayStation Vita"
     ]
   },
-  "the-walking-dead-the-final-season": {
-    "ptbr": "legenda",
+  "azure-striker-gunvolt-2": {
     "fisica": [
-      "PlayStation 4",
+      "Nintendo 3DS",
       "Nintendo Switch",
+      "PlayStation 4"
+    ]
+  },
+  "the-walking-dead-the-final-season": {
+    "ptbr": "dublagem",
+    "fisica": [
+      "Nintendo Switch",
+      "PlayStation 4",
       "Xbox One"
     ]
   },
@@ -4041,7 +4170,12 @@
     ]
   },
   "smile-for-me": {
-    "ptbr": "legenda"
+    "ptbr": "legenda",
+    "fisica": [
+      "Nintendo Switch",
+      "PlayStation 4",
+      "PlayStation 5"
+    ]
   },
   "shining-force-iii": {
     "fisica": [
@@ -4050,12 +4184,20 @@
   },
   "winning-eleven-pro-evolution-soccer-2007--3": {
     "fisica": [
-      "PlayStation 2"
+      "PlayStation 2",
+      "Xbox 360",
+      "PlayStation Portable",
+      "Nintendo DS"
     ]
   },
   "etrian-odyssey-v-beyond-the-myth": {
     "fisica": [
       "Nintendo 3DS"
+    ]
+  },
+  "great-god-grove": {
+    "fisica": [
+      "Nintendo Switch"
     ]
   },
   "blue-reflection-second-light": {
@@ -4068,24 +4210,20 @@
     "fisica": [
       "Nintendo GameCube",
       "PlayStation 2",
-      "PlayStation 3",
-      "Xbox",
-      "Xbox 360"
+      "Xbox"
     ]
   },
   "subnautica": {
     "ptbr": "legenda",
     "fisica": [
-      "PlayStation 5",
-      "PlayStation 4",
       "Nintendo Switch",
+      "PlayStation 4",
       "Xbox One"
     ]
   },
   "parappa-the-rapper-2": {
     "fisica": [
-      "PlayStation 2",
-      "PlayStation 4"
+      "PlayStation 2"
     ]
   },
   "demon-s-souls": {
@@ -4100,22 +4238,20 @@
   },
   "shin-megami-tensei-devil-summoner-2-raidou-kuzunoha-vs-king-abaddon": {
     "fisica": [
-      "PlayStation 2",
-      "PlayStation 3"
+      "PlayStation 2"
     ]
   },
   "street-fighter-6": {
     "ptbr": "legenda",
     "fisica": [
-      "PlayStation 5",
       "PlayStation 4",
+      "PlayStation 5",
       "Xbox Series X|S"
     ]
   },
   "soulcalibur": {
     "fisica": [
-      "Dreamcast",
-      "Xbox 360"
+      "Dreamcast"
     ]
   },
   "the-neverhood--1": {
@@ -4139,8 +4275,8 @@
   "risk-of-rain-2": {
     "ptbr": "legenda",
     "fisica": [
-      "PlayStation 4",
       "Nintendo Switch",
+      "PlayStation 4",
       "Xbox One"
     ]
   },
@@ -4159,8 +4295,7 @@
   },
   "shining-force-ii": {
     "fisica": [
-      "Sega Mega Drive/Genesis",
-      "Wii"
+      "Sega Mega Drive/Genesis"
     ]
   },
   "assassins-creed-black-flag-resynced": {
@@ -4208,12 +4343,15 @@
     ]
   },
   "the-alters": {
-    "ptbr": "legenda"
+    "ptbr": "legenda",
+    "fisica": [
+      "PlayStation 5",
+      "Xbox Series X|S"
+    ]
   },
   "harvest-moon-friends-of-mineral-town": {
     "fisica": [
-      "Game Boy Advance",
-      "Wii U"
+      "Game Boy Advance"
     ]
   },
   "ys-x-nordics": {
@@ -4229,9 +4367,6 @@
       "Nintendo 3DS"
     ]
   },
-  "system-shock": {
-    "ptbr": "legenda"
-  },
   "forza-horizon-3": {
     "ptbr": "dublagem",
     "fisica": [
@@ -4241,8 +4376,6 @@
   "lunar-2-eternal-blue-complete": {
     "fisica": [
       "PlayStation",
-      "PlayStation 3",
-      "PlayStation Portable",
       "Sega Saturn"
     ]
   },
@@ -4252,12 +4385,16 @@
     ]
   },
   "absolum": {
-    "ptbr": "legenda"
+    "ptbr": "legenda",
+    "fisica": [
+      "Nintendo Switch",
+      "Nintendo Switch 2",
+      "PlayStation 5"
+    ]
   },
   "final-fantasy-tactics-advance": {
     "fisica": [
-      "Game Boy Advance",
-      "Wii U"
+      "Game Boy Advance"
     ]
   },
   "ys-the-oath-in-felghana": {
@@ -4288,20 +4425,13 @@
       "Nintendo 3DS"
     ]
   },
-  "brutal-orchestra": {
-    "ptbr": "legenda"
-  },
   "the-king-of-fighters-98": {
     "fisica": [
       "Neo Geo AES",
       "Neo Geo CD",
       "PlayStation",
       "PlayStation 2",
-      "PlayStation 3",
-      "PlayStation 4",
-      "PlayStation Portable",
-      "Wii",
-      "Xbox 360"
+      "PlayStation 4"
     ]
   },
   "higurashi-no-naku-koro-ni-ch-dot-1-onikakushi-hen": {
@@ -4312,7 +4442,6 @@
   "tokimeki-memorial-forever-with-you": {
     "fisica": [
       "PlayStation",
-      "PlayStation 3",
       "PlayStation Portable",
       "Sega Saturn"
     ]
@@ -4320,9 +4449,10 @@
   "alien-isolation": {
     "ptbr": "dublagem",
     "fisica": [
+      "Nintendo Switch",
       "PlayStation 4",
-      "Xbox One",
       "PlayStation 3",
+      "Xbox One",
       "Xbox 360"
     ]
   },
@@ -4338,15 +4468,22 @@
       "Wii"
     ]
   },
+  "rabbit-and-steel": {
+    "ptbr": "legenda"
+  },
   "viva-pinata-trouble-in-paradise": {
+    "ptbr": "legenda",
     "fisica": [
       "Xbox 360"
     ]
   },
+  "moss-book-ii": {
+    "ptbr": "legenda"
+  },
   "beyond-good-evil": {
     "fisica": [
-      "Nintendo GameCube",
       "PlayStation 2",
+      "Nintendo GameCube",
       "Xbox",
       "Xbox 360"
     ]
@@ -4359,9 +4496,9 @@
   },
   "the-caligula-effect-2": {
     "fisica": [
-      "Nintendo Switch",
+      "PlayStation 5",
       "PlayStation 4",
-      "PlayStation 5"
+      "Nintendo Switch"
     ]
   },
   "warioware-twisted": {
@@ -4370,14 +4507,19 @@
     ]
   },
   "the-banner-saga-2": {
-    "ptbr": "legenda"
+    "ptbr": "legenda",
+    "fisica": [
+      "Nintendo Switch",
+      "PlayStation 4",
+      "Xbox One"
+    ]
   },
   "metal-gear-solid-v-the-phantom-pain": {
     "ptbr": "legenda",
     "fisica": [
       "PlayStation 4",
-      "Xbox One",
       "PlayStation 3",
+      "Xbox One",
       "Xbox 360"
     ]
   },
@@ -4413,21 +4555,17 @@
   "kirby-super-star": {
     "fisica": [
       "Super Famicom",
-      "Super Nintendo Entertainment System",
-      "Wii",
-      "Wii U"
+      "Super Nintendo Entertainment System"
     ]
   },
   "front-mission-3": {
     "fisica": [
-      "PlayStation",
-      "PlayStation 3",
-      "PlayStation Portable"
+      "PlayStation"
     ]
   },
-  "xenoblade-chronicles-3-expansion-pass--1": {
+  "pyre": {
     "fisica": [
-      "Nintendo Switch"
+      "PlayStation 4"
     ]
   },
   "bayonetta": {
@@ -4442,8 +4580,7 @@
   },
   "warioware-smooth-moves": {
     "fisica": [
-      "Wii",
-      "Wii U"
+      "Wii"
     ]
   },
   "inazuma-eleven-go-galaxy-supernova": {
@@ -4454,6 +4591,7 @@
   "the-talos-principle": {
     "ptbr": "dublagem",
     "fisica": [
+      "Nintendo Switch",
       "PlayStation 4"
     ]
   },
@@ -4465,31 +4603,28 @@
   },
   "metal-slug-3": {
     "fisica": [
-      "Neo Geo AES",
-      "Wii",
-      "Xbox 360",
-      "Xbox One"
+      "Neo Geo AES"
     ]
+  },
+  "super-mario-bros-remastered": {
+    "ptbr": "legenda"
   },
   "style-savvy": {
     "fisica": [
-      "Nintendo DS",
-      "Wii U"
+      "Nintendo DS"
     ]
   },
   "guilty-gear-x2": {
     "fisica": [
       "Nintendo Switch",
       "PlayStation 2",
-      "PlayStation 3",
       "PlayStation Portable",
-      "PlayStation Vita",
       "Wii",
-      "Xbox",
-      "Xbox 360"
+      "Xbox"
     ]
   },
   "batman-arkham-asylum": {
+    "ptbr": "legenda",
     "fisica": [
       "Nintendo Switch",
       "PlayStation 3",
@@ -4511,32 +4646,25 @@
   "super-mario-3d-world": {
     "fisica": [
       "Nintendo Switch",
-      "Nintendo Switch 2",
       "Wii U"
     ]
   },
   "pokemon-gold-version": {
     "fisica": [
-      "Game Boy Color",
-      "Nintendo 3DS"
+      "Game Boy Color"
     ]
   },
   "streets-of-rage-2": {
     "fisica": [
-      "PlayStation 3",
-      "Sega Mega Drive/Genesis",
-      "Wii",
-      "Xbox 360"
+      "Sega Mega Drive/Genesis"
     ]
   },
   "age-of-mythology-retold": {
-    "ptbr": "dublagem"
+    "ptbr": "legenda"
   },
   "crash-bandicoot-2-cortex-strikes-back": {
     "fisica": [
-      "PlayStation",
-      "PlayStation 3",
-      "PlayStation Portable"
+      "PlayStation"
     ]
   },
   "bravely-second-end-layer": {
@@ -4547,31 +4675,41 @@
   "neva": {
     "ptbr": "legenda",
     "fisica": [
-      "PlayStation 5",
-      "Nintendo Switch"
+      "Nintendo Switch",
+      "PlayStation 5"
     ]
   },
   "forza-horizon-6": {
     "ptbr": "dublagem",
     "fisica": [
-      "Xbox Series X|S",
-      "PlayStation 5"
-    ]
-  },
-  "tetris-the-grand-master-4-absolute-eye": {
-    "fisica": [
-      "Nintendo Switch"
+      "Xbox Series X|S"
     ]
   },
   "lumines-arise": {
     "ptbr": "legenda"
   },
-  "dusk": {
+  "club-penguin": {
     "ptbr": "legenda"
   },
+  "dusk": {
+    "ptbr": "legenda",
+    "fisica": [
+      "Nintendo Switch",
+      "PlayStation 4"
+    ]
+  },
   "circle-of-blood": {
+    "ptbr": "legenda",
     "fisica": [
       "PlayStation"
+    ],
+    "fisicaSemPtbr": true
+  },
+  "gravity-circuit": {
+    "fisica": [
+      "Nintendo Switch",
+      "PlayStation 4",
+      "PlayStation 5"
     ]
   },
   "fire-emblem-echoes-shadows-of-valentia": {
@@ -4580,14 +4718,12 @@
     ]
   },
   "far-cry-3": {
+    "ptbr": "legenda",
     "fisica": [
-      "Nintendo Switch 2",
       "PlayStation 3",
-      "PlayStation 4",
-      "PlayStation 5",
       "Xbox 360",
-      "Xbox One",
-      "Xbox Series X|S"
+      "PlayStation 4",
+      "Xbox One"
     ]
   },
   "etrian-odyssey-iii-the-drowned-city": {
@@ -4597,8 +4733,7 @@
   },
   "dark-cloud-2": {
     "fisica": [
-      "PlayStation 2",
-      "PlayStation 4"
+      "PlayStation 2"
     ]
   },
   "total-war-warhammer-ii": {
@@ -4617,13 +4752,22 @@
       "Xbox Series X|S"
     ]
   },
+  "snatcher--1": {
+    "fisica": [
+      "TurboGrafx-16/PC Engine"
+    ]
+  },
   "kentucky-route-zero": {
-    "ptbr": "legenda"
+    "ptbr": "legenda",
+    "fisica": [
+      "Nintendo Switch",
+      "PlayStation 4",
+      "PlayStation 5"
+    ]
   },
   "alien-soldier": {
     "fisica": [
-      "Sega Mega Drive/Genesis",
-      "Wii"
+      "Sega Mega Drive/Genesis"
     ]
   },
   "ssx-tricky": {
@@ -4643,20 +4787,16 @@
       "Dreamcast",
       "Neo Geo AES",
       "PlayStation 2",
-      "PlayStation 3",
       "Xbox"
     ]
   },
   "kingdom-hearts--2": {
     "fisica": [
-      "Nintendo Switch",
       "Nintendo Switch 2",
       "PlayStation 2",
       "PlayStation 3",
       "PlayStation 4",
-      "PlayStation 5",
-      "Xbox One",
-      "Xbox Series X|S"
+      "PlayStation 5"
     ]
   },
   "tony-hawk-s-underground": {
@@ -4668,9 +4808,7 @@
   },
   "live-a-live--1": {
     "fisica": [
-      "Nintendo Switch",
-      "PlayStation 4",
-      "PlayStation 5"
+      "Nintendo Switch"
     ]
   },
   "pillars-of-eternity-ii-deadfire": {
@@ -4681,23 +4819,22 @@
     ]
   },
   "rollercoaster-tycoon": {
+    "ptbr": "legenda",
     "fisica": [
       "Xbox"
-    ]
+    ],
+    "fisicaSemPtbr": true
   },
   "football-manager-2024": {
     "fisica": [
       "Nintendo Switch",
-      "PlayStation 5",
-      "Xbox One",
-      "Xbox Series X|S"
+      "PlayStation 5"
     ]
   },
   "battle-garegga": {
     "fisica": [
       "PlayStation 4",
-      "Sega Saturn",
-      "Xbox One"
+      "Sega Saturn"
     ]
   },
   "blaster-master-zero-iii": {
@@ -4723,16 +4860,19 @@
   "doom--2": {
     "ptbr": "dublagem",
     "fisica": [
-      "PlayStation 4",
       "Nintendo Switch",
+      "PlayStation 4",
       "Xbox One"
     ]
   },
   "sonic-racing-crossworlds": {
     "ptbr": "legenda",
     "fisica": [
-      "PlayStation 5",
       "Nintendo Switch",
+      "Nintendo Switch 2",
+      "PlayStation 4",
+      "PlayStation 5",
+      "Xbox One",
       "Xbox Series X|S"
     ]
   },
@@ -4749,7 +4889,9 @@
   "ikaruga": {
     "fisica": [
       "Dreamcast",
-      "Nintendo GameCube"
+      "Nintendo GameCube",
+      "Nintendo Switch",
+      "PlayStation 4"
     ]
   },
   "yakuza-5": {
@@ -4762,29 +4904,32 @@
   "ori-and-the-blind-forest": {
     "ptbr": "legenda",
     "fisica": [
-      "Nintendo Switch"
+      "Nintendo Switch",
+      "Xbox One"
     ]
   },
   "grand-theft-auto-vice-city": {
     "fisica": [
       "PlayStation 2",
-      "PlayStation 3",
-      "PlayStation 4",
       "Xbox"
     ]
+  },
+  "zoo-tycoon-2": {
+    "ptbr": "legenda"
   },
   "star-wars-jedi-survivor": {
     "ptbr": "dublagem",
     "fisica": [
       "PlayStation 5",
       "PlayStation 4",
-      "Xbox Series X|S"
+      "Xbox Series X|S",
+      "Xbox One"
     ]
   },
   "xenoblade-chronicles-x": {
     "fisica": [
-      "Nintendo Switch",
       "Nintendo Switch 2",
+      "Nintendo Switch",
       "Wii U"
     ]
   },
@@ -4799,17 +4944,18 @@
     ]
   },
   "assassins-creed-brotherhood": {
+    "ptbr": "legenda",
     "fisica": [
-      "Nintendo Switch",
-      "PlayStation 3",
       "PlayStation 4",
-      "Xbox 360",
-      "Xbox One"
+      "PlayStation 3",
+      "Xbox One",
+      "Xbox 360"
     ]
   },
   "resident-evil-village": {
     "ptbr": "dublagem",
     "fisica": [
+      "Nintendo Switch 2",
       "PlayStation 5",
       "PlayStation 4",
       "Xbox Series X|S",
@@ -4819,14 +4965,13 @@
   "umineko-no-naku-koro-ni-episode-1-legend-of-the-golden-witch--1": {
     "fisica": [
       "Nintendo Switch",
-      "PlayStation 3",
       "PlayStation 4",
+      "PlayStation 3",
       "PlayStation Portable"
     ]
   },
   "hatsune-miku-project-diva-2nd": {
     "fisica": [
-      "PlayStation 3",
       "PlayStation Portable"
     ]
   },
@@ -4845,16 +4990,16 @@
   "ragnarok-online": {
     "ptbr": "legenda"
   },
+  "homicipher": {
+    "fisica": [
+      "Nintendo Switch"
+    ]
+  },
   "resonance-a-plague-tale-legacy": {
     "ptbr": "legenda",
     "fisica": [
       "PlayStation 5",
       "Xbox Series X|S"
-    ]
-  },
-  "paranormasight-the-seven-mysteries-of-honjo": {
-    "fisica": [
-      "Nintendo Switch"
     ]
   },
   "jurassic-park-operation-genesis": {

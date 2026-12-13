@@ -16,9 +16,11 @@
     PlayStation: 'PS1 PSX', 'PlayStation 2': 'PS2', 'PlayStation 3': 'PS3', 'PlayStation 4': 'PS4',
     'PlayStation 5': 'PS5', 'PlayStation Portable': 'PSP', 'PlayStation Vita': 'PS Vita PSVita',
     'Nintendo 64': 'N64', 'Nintendo GameCube': 'GCN Game Cube', 'Game Boy Advance': 'GBA',
-    'Game Boy Color': 'GBC', 'Nintendo DS': 'NDS', 'Nintendo Entertainment System': 'NES',
+    'Game Boy Color': 'GBC', 'Nintendo DS': 'NDS', 'Nintendo 3DS': '3DS', 'New Nintendo 3DS': '3DS N3DS',
+    'Nintendo Switch': 'Switch NSW', 'Nintendo Switch 2': 'Switch 2 NSW2',
+    'Nintendo Entertainment System': 'NES',
     'Super Nintendo Entertainment System': 'SNES Super Nintendo', 'Super Famicom': 'SFC SNES',
-    'Sega Mega Drive/Genesis': 'Mega Drive Genesis', 'Xbox Series X|S': 'Xbox Series X Xbox Series S',
+    'Sega Mega Drive/Genesis': 'Mega Drive Genesis', 'Xbox Series X|S': 'Xbox Series X Xbox Series S XSX XSS',
   };
   const normalizar = texto => texto.normalize('NFD').replace(/\p{M}/gu, '').replace(/['’]/g, '').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
   const termos = texto => normalizar(texto).split(' ').filter(Boolean);
@@ -85,11 +87,13 @@
     return jogos.map(jogo => {
       const versoes = jogo.edicoes.length ? jogo.edicoes : [jogo];
       const juntar = chave => [...new Set(versoes.flatMap(v => v[chave] || []))].sort(alfabeto.compare);
-      const generos = juntar('generos'), plataformas = juntar('plataformas'), empresas = juntar('empresas');
       const fisica = juntar('fisica');
+      const generos = juntar('generos'), empresas = juntar('empresas');
+      const plataformas = [...new Set([...juntar('plataformas'), ...fisica])].sort(alfabeto.compare);
       const ptbr = versoes.some(v => v.ptbr === 'dublagem')
         ? 'dublagem'
         : (versoes.some(v => v.ptbr === 'legenda') ? 'legenda' : '');
+      const fisicaSemPtbr = versoes.some(v => Boolean(v.fisicaSemPtbr));
       const sugestaoBR = sugestaoFisicaBR(fisica);
       const nomes = versoes.flatMap(v => [v.titulo + ' ' + v.ano, ...(v.incluidas || []).map(e => e.titulo)]).map(normalizar);
       const anos = versoes.map(v => Number(v.ano)).filter(a => a > 0);
@@ -105,7 +109,7 @@
         ...plataformas.map(p => siglas[p] || ''), ...empresas, ...extrasTexto].join(' '));
       const principal = normalizar(jogo.titulo + ' ' + jogo.ano);
       const numeroEdicoes = versoes.reduce((s, v) => s + 1 + (v.incluidas?.length || 0), 0);
-      return { jogo, generos, plataformas, empresas, fisica, ptbr, sugestaoBR, anoInicial, anoFinal, numeroEdicoes, nomes,
+      return { jogo, generos, plataformas, empresas, fisica, fisicaSemPtbr, ptbr, sugestaoBR, anoInicial, anoFinal, numeroEdicoes, nomes,
         principal, outros, texto: nomes.join(' ') + ' ' + outros, estudios: normalizar(empresas.join(' ')) };
     });
   }
@@ -129,13 +133,14 @@
     const tem = (opcoes, valores) => !opcoes.length || opcoes.some(v => valores.includes(v));
     const resultados = catalogo.filter(item => {
       const { jogo, anoInicial } = item;
+      const platsAlvo = f.fisica === 'sim' ? item.fisica : item.plataformas;
       return (!f.q.trim() || (palavras.length && contem(item.texto, palavras))) &&
-        contem(item.estudios, estudio) && tem(f.genero, item.generos) && tem(f.plataforma, item.plataformas) &&
+        contem(item.estudios, estudio) && tem(f.genero, item.generos) && tem(f.plataforma, platsAlvo) &&
         (!f.de || (anoInicial !== null && anoInicial >= Number(f.de))) &&
         (!f.ate || (anoInicial !== null && anoInicial <= Number(f.ate))) &&
         jogo.votos >= Number(f.votos) && jogo.nota >= Number(f.nota) && jogo.conf * 100 >= Number(f.confianca) &&
         (!f.ptbr || (f.ptbr === 'legenda' && (item.ptbr === 'legenda' || item.ptbr === 'dublagem')) || (f.ptbr === 'dublagem' && item.ptbr === 'dublagem')) &&
-        (!f.fisica || (f.fisica === 'sim' && item.fisica.length > 0) || (f.fisica === 'nao' && item.fisica.length === 0)) &&
+        (!f.fisica || (f.fisica === 'sim' && item.fisica.length > 0 && (!f.ptbr || !item.fisicaSemPtbr)) || (f.fisica === 'nao' && item.fisica.length === 0)) &&
         (!f.top || jogo.colocacao <= Number(f.top)) &&
         (!f.tipo || (f.tipo === 'remake' && jogo.remake) || (f.tipo === 'edicoes' && item.numeroEdicoes > 1));
     });
@@ -150,7 +155,7 @@
   }
 
   function contagens(catalogo, f, dimensao) {
-    const campo = dimensao === 'genero' ? 'generos' : 'plataformas';
+    const campo = dimensao === 'genero' ? 'generos' : (f.fisica === 'sim' ? 'fisica' : 'plataformas');
     const mapa = new Map();
     const candidatos = selecionar(catalogo, { ...f, [dimensao]: [], ordem: 'nota' });
     for (const item of candidatos) {

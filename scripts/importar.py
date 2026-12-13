@@ -296,6 +296,8 @@ def importar(arquivo, top):
                 jogo["ptbr"] = extra["ptbr"]
             if extra.get("fisica"):
                 jogo["fisica"] = extra["fisica"]
+            if extra.get("fisicaSemPtbr"):
+                jogo["fisicaSemPtbr"] = True
     if limite and top is None:
         distintos = len({j.get("grupo", j["url"]) for j in recorte})
         if distintos < limite:

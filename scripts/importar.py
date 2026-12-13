@@ -282,11 +282,20 @@ def importar(arquivo, top):
         recorte = candidatos + adicionais
     else:
         recorte = jogos[:top if top is not None else 400]
+    metadados_br_path = PROJETO / "scripts" / "metadados_br.json"
+    metadados_br = json.loads(metadados_br_path.read_text(encoding="utf-8")) if metadados_br_path.exists() else {}
     for posicao, jogo in enumerate(recorte, 1):
         jogo["pos"] = posicao
         slug = URL_JOGO.fullmatch(jogo["url"])[1]
         if slug in por_slug:
             jogo["grupo"] = por_slug[slug]
+        chave = jogo.get("grupo", slug)
+        extra = metadados_br.get(chave) or metadados_br.get(slug)
+        if extra:
+            if extra.get("ptbr"):
+                jogo["ptbr"] = extra["ptbr"]
+            if extra.get("fisica"):
+                jogo["fisica"] = extra["fisica"]
     if limite and top is None:
         distintos = len({j.get("grupo", j["url"]) for j in recorte})
         if distintos < limite:

@@ -24,20 +24,88 @@
   const termos = texto => normalizar(texto).split(' ').filter(Boolean);
   const contem = (texto, palavras) => palavras.every(palavra => texto.includes(palavra));
 
+  const CONSOLES_BR = [
+    ['PlayStation 5', 'PlayStation', 'PS5'],
+    ['PlayStation 4', 'PlayStation', 'PS4'],
+    ['Nintendo Switch', 'Nintendo', 'Nintendo Switch'],
+    ['Nintendo Switch 2', 'Nintendo', 'Nintendo Switch 2'],
+    ['Xbox Series X|S', 'Xbox', 'Xbox Series X'],
+    ['Xbox One', 'Xbox', 'Xbox One'],
+    ['PlayStation 3', 'PlayStation', 'PS3'],
+    ['Xbox 360', 'Xbox', 'Xbox 360'],
+    ['PlayStation 2', 'PlayStation', 'PS2'],
+    ['Nintendo 3DS', 'Nintendo', 'Nintendo 3DS'],
+    ['New Nintendo 3DS', 'Nintendo', 'New Nintendo 3DS'],
+    ['Wii', 'Nintendo', 'Wii'],
+    ['Wii U', 'Nintendo', 'Wii U'],
+    ['Nintendo DS', 'Nintendo', 'Nintendo DS'],
+    ['PlayStation Vita', 'PlayStation', 'PS Vita'],
+    ['PlayStation Portable', 'PlayStation', 'PSP'],
+    ['Nintendo GameCube', 'Nintendo', 'GameCube'],
+    ['PlayStation', 'PlayStation', 'PS1'],
+    ['Xbox', 'Xbox', 'Xbox'],
+    ['Nintendo 64', 'Nintendo', 'Nintendo 64'],
+    ['Super Nintendo Entertainment System', 'Nintendo', 'SNES'],
+    ['Super Famicom', 'Nintendo', 'Super Famicom'],
+    ['Game Boy Advance', 'Nintendo', 'Game Boy Advance'],
+    ['Sega Mega Drive/Genesis', 'Sega', 'Mega Drive'],
+    ['Dreamcast', 'Sega', 'Dreamcast'],
+    ['Sega Saturn', 'Sega', 'Sega Saturn'],
+    ['Nintendo Entertainment System', 'Nintendo', 'NES'],
+    ['Game Boy Color', 'Nintendo', 'Game Boy Color'],
+    ['Game Boy', 'Nintendo', 'Game Boy'],
+    ['Sega Master System', 'Sega', 'Master System'],
+    ['TurboGrafx-16/PC Engine', 'NEC', 'PC Engine'],
+    ['Neo Geo AES', 'SNK', 'Neo Geo AES'],
+    ['Neo Geo CD', 'SNK', 'Neo Geo CD'],
+    ['PlayStation VR2', 'PlayStation', 'PS5 (PS VR2)'],
+    ['PlayStation VR', 'PlayStation', 'PS4 (PS VR)'],
+  ];
+
+  function sugestaoFisicaBR(fisica, plataformasFiltro = []) {
+    if (!fisica || !fisica.length) return null;
+    const disponiveis = new Set(fisica);
+    if (plataformasFiltro && plataformasFiltro.length) {
+      const preferidas = new Set(plataformasFiltro);
+      for (const [original, plataforma, consoleNome] of CONSOLES_BR) {
+        if (disponiveis.has(original) && preferidas.has(original)) {
+          return { plataforma, console: consoleNome, original };
+        }
+      }
+    }
+    for (const [original, plataforma, consoleNome] of CONSOLES_BR) {
+      if (disponiveis.has(original)) {
+        return { plataforma, console: consoleNome, original };
+      }
+    }
+    return { plataforma: fisica[0], console: fisica[0], original: fisica[0] };
+  }
+
   function indexar(jogos) {
     return jogos.map(jogo => {
       const versoes = jogo.edicoes.length ? jogo.edicoes : [jogo];
       const juntar = chave => [...new Set(versoes.flatMap(v => v[chave] || []))].sort(alfabeto.compare);
       const generos = juntar('generos'), plataformas = juntar('plataformas'), empresas = juntar('empresas');
+      const fisica = juntar('fisica');
+      const ptbr = versoes.some(v => v.ptbr === 'dublagem')
+        ? 'dublagem'
+        : (versoes.some(v => v.ptbr === 'legenda') ? 'legenda' : '');
+      const sugestaoBR = sugestaoFisicaBR(fisica);
       const nomes = versoes.flatMap(v => [v.titulo + ' ' + v.ano, ...(v.incluidas || []).map(e => e.titulo)]).map(normalizar);
       const anos = versoes.map(v => Number(v.ano)).filter(a => a > 0);
       const anoInicial = anos.length ? Math.min(...anos) : null;
       const anoFinal = anos.length ? Math.max(...anos) : null;
+      const extrasTexto = [
+        ptbr === 'dublagem' ? 'dublado dublagem legendado legenda ptbr pt-br portugues' : '',
+        ptbr === 'legenda' ? 'legendado legenda ptbr pt-br portugues' : '',
+        fisica.length ? 'midia fisica fisico disco cartucho' : '',
+        sugestaoBR ? sugestaoBR.plataforma + ' ' + sugestaoBR.console : '',
+      ];
       const outros = normalizar([...generos, ...generos.map(generoPt), ...plataformas,
-        ...plataformas.map(p => siglas[p] || ''), ...empresas].join(' '));
+        ...plataformas.map(p => siglas[p] || ''), ...empresas, ...extrasTexto].join(' '));
       const principal = normalizar(jogo.titulo + ' ' + jogo.ano);
       const numeroEdicoes = versoes.reduce((s, v) => s + 1 + (v.incluidas?.length || 0), 0);
-      return { jogo, generos, plataformas, empresas, anoInicial, anoFinal, numeroEdicoes, nomes,
+      return { jogo, generos, plataformas, empresas, fisica, ptbr, sugestaoBR, anoInicial, anoFinal, numeroEdicoes, nomes,
         principal, outros, texto: nomes.join(' ') + ' ' + outros, estudios: normalizar(empresas.join(' ')) };
     });
   }
@@ -66,6 +134,8 @@
         (!f.de || (anoInicial !== null && anoInicial >= Number(f.de))) &&
         (!f.ate || (anoInicial !== null && anoInicial <= Number(f.ate))) &&
         jogo.votos >= Number(f.votos) && jogo.nota >= Number(f.nota) && jogo.conf * 100 >= Number(f.confianca) &&
+        (!f.ptbr || (f.ptbr === 'legenda' && (item.ptbr === 'legenda' || item.ptbr === 'dublagem')) || (f.ptbr === 'dublagem' && item.ptbr === 'dublagem')) &&
+        (!f.fisica || (f.fisica === 'sim' && item.fisica.length > 0) || (f.fisica === 'nao' && item.fisica.length === 0)) &&
         (!f.top || jogo.colocacao <= Number(f.top)) &&
         (!f.tipo || (f.tipo === 'remake' && jogo.remake) || (f.tipo === 'edicoes' && item.numeroEdicoes > 1));
     });
@@ -89,7 +159,7 @@
     return mapa;
   }
 
-  const api = { indexar, selecionar, abrirEdicoes, generoPt, contagens };
+  const api = { indexar, selecionar, abrirEdicoes, generoPt, contagens, sugestaoFisicaBR };
   if (typeof module !== 'undefined') module.exports = api;
   else root.Catalogo = api;
 })(this);

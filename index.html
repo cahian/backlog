@@ -7,11 +7,11 @@
   <meta name="theme-color" content="#111716">
   <title>Top Backloggd · Ranking de jogos</title>
   <link rel="preconnect" href="https://images.igdb.com">
-  <link rel="stylesheet" href="style.css?v=9">
-  <script src="rank.js?v=9" defer></script>
-  <script src="catalogo.js?v=9" defer></script>
-  <script src="filtros.js?v=9" defer></script>
-  <script src="app.js?v=9" defer></script>
+  <link rel="stylesheet" href="style.css?v=10">
+  <script src="rank.js?v=10" defer></script>
+  <script src="catalogo.js?v=10" defer></script>
+  <script src="filtros.js?v=10" defer></script>
+  <script src="app.js?v=10" defer></script>
 </head>
 <body id="inicio">
   <a class="pular" href="#ranking">Pular para o ranking</a>
@@ -25,7 +25,7 @@
       <p>Somamos os votos das fichas independentes. Quando o Backloggd já inclui uma edição na ficha principal, usamos esse total uma única vez. Multiplicamos a nota de cada ficha pelos seus votos e dividimos a soma pelo total de votos do jogo. Uma pessoa pode avaliar mais de uma ficha. A ficha mais votada fornece o título e a capa.</p>
       <p>Ordenamos pela média com toda a precisão disponível e usamos a ordem alfabética em empates exatos. Exibimos a nota com duas casas decimais. Remakes que recriam o jogo têm ficha própria. Ports e remasterizações entram com o original. DLCs, mods, ferramentas e coletâneas de jogos distintos ficam de fora.</p>
       <p>A confiança mede o volume relativo de votos. Comparamos cada jogo com a mediana de até dez vizinhos acima e dez abaixo no Top 1.000. A posição ao lado da capa é sempre a classificação geral por nota, inclusive ao filtrar ou ordenar.</p>
-      <p>Gêneros, plataformas e empresas reúnem os dados das edições incluídas. O ano usado nos filtros e na ordenação é o da edição mais antiga encontrada para o jogo.</p>
+      <p>Gêneros, plataformas e empresas reúnem os dados das edições incluídas. O ano usado nos filtros e na ordenação é o da edição mais antiga encontrada para o jogo. Por padrão, o ranking abre filtrado para jogos com confiança mínima de 15%, ao menos legenda em PT-BR e mídia física, exibindo a plataforma e o console sugeridos para compra no Brasil.</p>
       <p id="cobertura"></p>
       <dl class="escala">
         <div><dt>0%</dt><dd>Zero votos</dd></div>
@@ -63,6 +63,8 @@
         <label>Nota mínima<input id="nota" type="number" min="0" max="5" step="any" placeholder="0 a 5"></label>
         <label>Votos mínimos<input id="votos" type="number" min="0" step="1" placeholder="Qualquer volume"></label>
         <label>Confiança mínima (%)<input id="confianca" type="number" min="0" max="100" step="any" placeholder="0 a 100"></label>
+        <label>Idioma PT-BR<select id="ptbr"><option value="">Qualquer idioma</option><option value="legenda">Legenda ou dublagem PT-BR</option><option value="dublagem">Dublagem PT-BR</option></select></label>
+        <label>Mídia física<select id="fisica"><option value="">Qualquer mídia</option><option value="sim">Com mídia física</option><option value="nao">Sem mídia física (digital)</option></select></label>
         <label>Tipo de ficha<select id="tipo"><option value="">Qualquer ficha</option><option value="edicoes">Edições reunidas</option><option value="remake">Remakes</option></select></label>
         <p class="dica">Dentro de gênero ou plataforma, basta uma opção corresponder. Os demais filtros se combinam.</p>
         <button id="ver-resultados" type="button">Ver resultados</button>
@@ -88,6 +90,7 @@
       <div class="descricao">
         <div class="ano"></div>
         <h2><a class="titulo"></a></h2>
+        <div class="selos" hidden></div>
         <details class="metadados" hidden><summary>Ficha técnica</summary><dl></dl></details>
       </div>
       <div class="amostra">

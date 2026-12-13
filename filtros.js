@@ -1,9 +1,11 @@
 const Filtros = (() => {
   const id = nome => document.getElementById(nome);
-  const simples = ['q', 'ordem', 'empresa', 'top', 'de', 'ate', 'nota', 'votos', 'confianca', 'tipo'];
+  const simples = ['q', 'ordem', 'empresa', 'top', 'de', 'ate', 'nota', 'votos', 'confianca', 'ptbr', 'fisica', 'tipo'];
   const multiplos = { genero: 'Gêneros', plataforma: 'Plataformas' };
   const controle = nome => id(nome === 'q' ? 'busca' : nome);
-  const inicial = nome => nome === 'ordem' ? 'nota' : '';
+  const padroes = { ordem: 'nota', confianca: '15', ptbr: 'legenda', fisica: 'sim' };
+  const inicial = nome => padroes[nome] || '';
+  const vazio = nome => nome === 'ordem' ? 'nota' : '';
   const selecionados = nome => [...id(nome).querySelectorAll('input:checked')].map(e => e.value);
 
   function faceta(nome, itens, rotulo) {
@@ -28,12 +30,13 @@ const Filtros = (() => {
     restaurar(new URLSearchParams(location.search));
   }
 
-  function restaurar(parametros) {
+  function restaurar(parametros, usarPadrao = true) {
     for (const nome of simples) {
       const campo = controle(nome);
-      const valor = parametros.get(nome) || inicial(nome);
+      const base = usarPadrao ? inicial(nome) : vazio(nome);
+      const valor = parametros.has(nome) ? parametros.get(nome) : base;
       campo.value = campo.maxLength > 0 ? valor.slice(0, campo.maxLength) : valor;
-      if (!campo.value) campo.value = inicial(nome);
+      if (nome === 'ordem' && !campo.value) campo.value = 'nota';
     }
     for (const nome of Object.keys(multiplos)) {
       const valores = new Set(parametros.getAll(nome));
@@ -41,9 +44,13 @@ const Filtros = (() => {
     }
   }
 
+  function limpar() {
+    restaurar(new URLSearchParams(), false);
+  }
+
   function ler() {
     const f = Object.fromEntries(simples.map(nome => [nome, controle(nome).value.trim()]));
-    let ativos = simples.filter(nome => nome !== 'ordem' && nome !== 'q' && f[nome] !== inicial(nome)).length;
+    let ativos = simples.filter(nome => nome !== 'ordem' && nome !== 'q' && f[nome] !== '').length;
     for (const [nome, titulo] of Object.entries(multiplos)) {
       f[nome] = selecionados(nome);
       ativos += f[nome].length;
@@ -83,7 +90,10 @@ const Filtros = (() => {
     }
     const textos = { empresa: f.empresa, de: 'A partir de ' + f.de, ate: 'Até ' + f.ate,
       nota: 'Nota ≥ ' + f.nota.replace('.', ','), votos: 'Votos ≥ ' + Number(f.votos).toLocaleString('pt-BR'),
-      confianca: 'Confiança ≥ ' + f.confianca.replace('.', ',') + '%', top: id('top').selectedOptions[0].textContent,
+      confianca: 'Confiança ≥ ' + f.confianca.replace('.', ',') + '%',
+      ptbr: id('ptbr').selectedOptions[0]?.textContent || '',
+      fisica: id('fisica').selectedOptions[0]?.textContent || '',
+      top: id('top').selectedOptions[0].textContent,
       tipo: id('tipo').selectedOptions[0].textContent };
     for (const [nome, texto] of Object.entries(textos)) {
       if (f[nome]) opcao(texto, () => { const campo = id(nome); campo.value = ''; return campo; });
@@ -115,5 +125,5 @@ const Filtros = (() => {
     }
     history.replaceState(null, '', url);
   }
-  return { montar, restaurar, ler, gravar, mensagemDeErro, mostrarAtivos, mostrarContagens };
+  return { montar, restaurar, limpar, ler, gravar, mensagemDeErro, mostrarAtivos, mostrarContagens };
 })();

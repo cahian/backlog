@@ -1,17 +1,19 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
 const { preparar } = require('./rank.js');
-const { indexar, selecionar, abrirEdicoes } = require('./catalogo.js');
+const { indexar, selecionar, abrirEdicoes, sugestaoFisicaBR } = require('./catalogo.js');
 
 const fichas = [
   { titulo: 'Pétala', ano: '2000', nota: 4.8, votos: 100, pos: 1, grupo: 'petala', generos: ['Adventure'],
-    empresas: ['Ateliê Azul'], plataformas: ['PC'], incluidas: [{ titulo: 'Pétala Deluxe' }] },
+    empresas: ['Ateliê Azul'], plataformas: ['PC'], incluidas: [{ titulo: 'Pétala Deluxe' }],
+    ptbr: 'legenda', fisica: ['Nintendo Switch', 'PlayStation 4'] },
   { titulo: 'Pétala HD', ano: '2015', nota: 4.4, votos: 50, pos: 2, grupo: 'petala', plataformas: ['Switch'] },
-  { titulo: 'Voo', ano: '2020', nota: 4.3, votos: 500, pos: 3, generos: ['RPG'], plataformas: ['Switch'], remake: true },
+  { titulo: 'Voo', ano: '2020', nota: 4.3, votos: 500, pos: 3, generos: ['RPG'], plataformas: ['Switch'], remake: true,
+    ptbr: 'dublagem', fisica: ['PlayStation 5', 'Nintendo Switch'] },
   { titulo: 'Roda', ano: '', nota: 4.1, votos: 20, pos: 4, generos: ['Racing'] },
 ];
 const padrao = { q: '', ordem: 'nota', genero: [], plataforma: [], empresa: '', de: '', ate: '',
-  votos: '', nota: '', confianca: '', tipo: '', top: '' };
+  votos: '', nota: '', confianca: '', ptbr: '', fisica: '', tipo: '', top: '' };
 const catalogo = indexar(preparar(fichas));
 const consultar = opcoes => selecionar(catalogo, { ...padrao, ...opcoes });
 
@@ -54,4 +56,18 @@ test('a contagem de uma faceta respeita os outros filtros e permite somar altern
   const f = { ...padrao, genero: ['Adventure'], plataforma: ['Switch'] };
   assert.deepEqual([...contagens(catalogo, f, 'genero')], [['Adventure', 1], ['RPG', 1]]);
   assert.deepEqual([...contagens(catalogo, f, 'plataforma')], [['PC', 1], ['Switch', 1]]);
+});
+
+test('filtra por PT-BR, mídia física e sugere plataforma e console no Brasil', () => {
+  assert.deepEqual(consultar({ ptbr: 'legenda' }).map(c => c.jogo.titulo), ['Pétala', 'Voo']);
+  assert.deepEqual(consultar({ ptbr: 'dublagem' }).map(c => c.jogo.titulo), ['Voo']);
+  assert.deepEqual(consultar({ fisica: 'sim' }).map(c => c.jogo.titulo), ['Pétala', 'Voo']);
+  assert.deepEqual(consultar({ fisica: 'nao' }).map(c => c.jogo.titulo), ['Roda']);
+  assert.deepEqual(sugestaoFisicaBR(['Nintendo Switch', 'PlayStation 5']), {
+    plataforma: 'PlayStation', console: 'PS5', original: 'PlayStation 5',
+  });
+  assert.deepEqual(sugestaoFisicaBR(['Nintendo Switch', 'PlayStation 5'], ['Nintendo Switch']), {
+    plataforma: 'Nintendo', console: 'Nintendo Switch', original: 'Nintendo Switch',
+  });
+  assert.equal(sugestaoFisicaBR([]), null);
 });

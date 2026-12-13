@@ -38,8 +38,8 @@ function mostrarEdicoes(detalhes, versoes, abrir) {
   detalhes.open = abrir;
 }
 
-function linha(ficha, abrir) {
-  const { jogo, generos, plataformas, empresas, anoInicial, anoFinal } = ficha;
+function linha(ficha, abrir, plataformasFiltro = []) {
+  const { jogo, generos, plataformas, empresas, fisica, ptbr, anoInicial, anoFinal } = ficha;
   const item = el('linha').content.cloneNode(true);
   item.querySelector('li').value = jogo.colocacao;
   item.querySelector('.posicao').textContent = jogo.colocacao;
@@ -59,12 +59,46 @@ function linha(ficha, abrir) {
   }
   const periodo = anoInicial === anoFinal ? anoInicial : anoInicial + '–' + anoFinal;
   item.querySelector('.ano').textContent = [periodo, jogo.remake ? 'Remake' : ''].filter(Boolean).join(' · ');
+
+  const sugestao = Catalogo.sugestaoFisicaBR(fisica, plataformasFiltro);
+  const selos = item.querySelector('.selos');
+  if (ptbr) {
+    const seloPt = document.createElement('span');
+    seloPt.className = 'selo selo-ptbr' + (ptbr === 'dublagem' ? ' selo-dublado' : '');
+    seloPt.textContent = ptbr === 'dublagem' ? 'Dublado PT-BR' : 'Legendado PT-BR';
+    selos.append(seloPt);
+  }
+  if (sugestao) {
+    const seloCompra = document.createElement('span');
+    seloCompra.className = 'selo selo-compra';
+    const rotulo = document.createElement('span');
+    rotulo.className = 'selo-rotulo';
+    rotulo.textContent = 'Mídia física BR:';
+    const plat = document.createElement('strong');
+    plat.textContent = sugestao.plataforma;
+    const seta = document.createElement('span');
+    seta.className = 'seta';
+    seta.setAttribute('aria-hidden', 'true');
+    seta.textContent = '→';
+    const cons = document.createElement('strong');
+    cons.className = 'selo-console';
+    cons.textContent = sugestao.console;
+    seloCompra.append(rotulo, ' ', plat, ' ', seta, ' ', cons);
+    selos.append(seloCompra);
+  }
+  selos.hidden = !selos.children.length;
+
   const tecnica = item.querySelector('.metadados');
   if (generos.length) tecnica.querySelector('summary').textContent = 'Ficha técnica · ' + generos.slice(0, 2).map(Catalogo.generoPt).join(', ');
   const dl = tecnica.querySelector('dl');
   const campos = [
-    ['Primeiro ano no recorte', anoInicial], ['Gêneros', generos.map(Catalogo.generoPt).join(', ')],
-    ['Plataformas', plataformas.join(', ')], ['Estúdios e empresas', empresas.join(', ')],
+    ['Primeiro ano no recorte', anoInicial],
+    ['Idioma PT-BR', ptbr === 'dublagem' ? 'Dublagem e legenda' : (ptbr === 'legenda' ? 'Legenda' : '')],
+    ['Sugestão mídia física (Brasil)', sugestao ? sugestao.plataforma + ' → ' + sugestao.console : ''],
+    ['Mídia física (consoles)', fisica.join(', ')],
+    ['Gêneros', generos.map(Catalogo.generoPt).join(', ')],
+    ['Plataformas', plataformas.join(', ')],
+    ['Estúdios e empresas', empresas.join(', ')],
   ];
   for (const [nome, valor] of campos) {
     if (!valor) continue;
@@ -88,7 +122,8 @@ function iniciar(dados) {
   const catalogo = Catalogo.indexar(jogos);
   el('total-principal').textContent = inteiro.format(jogos.length);
   const comDados = campo => inteiro.format(catalogo.filter(item => item[campo].length > 0).length);
-  el('cobertura').textContent = 'Há informação de gênero em ' + comDados('generos') + ' jogos, de plataforma em ' + comDados('plataformas') + ' e de estúdio ou empresa em ' + comDados('empresas') + '.';
+  const comPtbr = inteiro.format(catalogo.filter(item => item.ptbr).length);
+  el('cobertura').textContent = 'Há informação de gênero em ' + comDados('generos') + ' jogos, de plataforma em ' + comDados('plataformas') + ', de estúdio ou empresa em ' + comDados('empresas') + ', de PT-BR em ' + comPtbr + ' e de mídia física em ' + comDados('fisica') + '.';
   el('mes').textContent = dados.fonte.data || dados.fonte.mes;
   el('origem').href = dados.fonte.url;
   el('origem').textContent = dados.fonte.titulo;
@@ -102,13 +137,13 @@ function iniciar(dados) {
   }
 
   const lista = el('lista'), painel = el('painel'), alternar = el('alternar');
-  let resultados = [], exibidos = 0, consulta = '';
+  let resultados = [], exibidos = 0, consulta = '', plataformasAtivas = [];
   const lote = 50;
   Filtros.montar(catalogo);
 
   function anexar() {
     const proximo = resultados.slice(exibidos, exibidos + lote);
-    lista.append(...proximo.map(item => linha(item, Catalogo.abrirEdicoes(item, consulta))));
+    lista.append(...proximo.map(item => linha(item, Catalogo.abrirEdicoes(item, consulta), plataformasAtivas)));
     exibidos += proximo.length;
     el('mais').hidden = exibidos >= resultados.length;
   }
@@ -116,6 +151,7 @@ function iniciar(dados) {
   function atualizar(gravar = true) {
     const f = Filtros.ler();
     consulta = f.q;
+    plataformasAtivas = f.plataforma;
     const erro = Filtros.mensagemDeErro(f);
     resultados = erro ? [] : Catalogo.selecionar(catalogo, f);
     exibidos = 0;
@@ -150,7 +186,7 @@ function iniciar(dados) {
     if (evento.key === 'Escape' && !painel.hidden) fecharPainel();
   });
   el('limpar').addEventListener('click', () => {
-    Filtros.restaurar(new URLSearchParams());
+    Filtros.limpar();
     atualizar();
     el('busca').focus();
   });
@@ -169,7 +205,7 @@ function iniciar(dados) {
   atualizar(false);
 }
 
-fetch('data.json?v=9')
+fetch('data.json?v=10')
   .then(resposta => {
     if (!resposta.ok) throw new Error('HTTP ' + resposta.status);
     return resposta.json();

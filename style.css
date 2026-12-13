@@ -128,6 +128,9 @@ button:hover { border-color: var(--acento); }
 .selo-compra strong { color: var(--texto); font-weight: 620; }
 .selo-compra .selo-console { color: var(--acento); }
 .selo-compra .seta { color: var(--suave); }
+.selo-download { border-color: #7d6237; color: #e6c68a; }
+.selo-download .selo-console { color: #f2cf8d; }
+.selo-aviso { border-color: #635338; color: #d5be93; background: transparent; font-size: 0.72rem; }
 #alternar[aria-expanded="true"] { border-color: var(--acento); color: var(--acento); }
 @media (max-width: 640px) {
   .controles { display: grid; grid-template-columns: 1fr auto; gap: 0.4rem; }

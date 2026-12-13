@@ -38,8 +38,9 @@ function mostrarEdicoes(detalhes, versoes, abrir) {
   detalhes.open = abrir;
 }
 
-function linha(ficha, abrir, plataformasFiltro = [], ptbrAtivo = '') {
-  const { jogo, generos, plataformas, empresas, fisica, fisicaSemPtbr, ptbr, anoInicial, anoFinal } = ficha;
+function linha(ficha, abrir, contextoFiltro = {}) {
+  const { jogo, generos, plataformas, empresas, fisica, fisicaDownload, fisicaIncerta, fisicaSemPtbr, ptbr, anoInicial, anoFinal } = ficha;
+  const { plataformasAtivas = [], ptbrAtivo = '', fisicaAtiva = 'completa', acervoAtivo = '' } = contextoFiltro;
   const item = el('linha').content.cloneNode(true);
   item.querySelector('li').value = jogo.colocacao;
   item.querySelector('.posicao').textContent = jogo.colocacao;
@@ -60,7 +61,7 @@ function linha(ficha, abrir, plataformasFiltro = [], ptbrAtivo = '') {
   const periodo = anoInicial === anoFinal ? anoInicial : anoInicial + '–' + anoFinal;
   item.querySelector('.ano').textContent = [periodo, jogo.remake ? 'Remake' : ''].filter(Boolean).join(' · ');
 
-  const sugestao = Catalogo.sugestaoFisicaBR(fisica, plataformasFiltro);
+  const sugestao = Catalogo.sugestaoFisicaBR(fisica, plataformasAtivas, fisicaDownload, fisicaAtiva || 'qualquer', acervoAtivo, fisicaIncerta);
   const selos = item.querySelector('.selos');
   if (ptbr) {
     const seloPt = document.createElement('span');
@@ -68,12 +69,14 @@ function linha(ficha, abrir, plataformasFiltro = [], ptbrAtivo = '') {
     seloPt.textContent = ptbr === 'dublagem' ? 'Dublado PT-BR' : 'Legendado PT-BR';
     selos.append(seloPt);
   }
-  if (sugestao && (!fisicaSemPtbr || !ptbrAtivo)) {
+  if (sugestao && (!fisicaSemPtbr || !ptbrAtivo || sugestao.tipoMidia === 'download')) {
+    const ehDownload = sugestao.tipoMidia === 'download';
+    const formatoIncerto = sugestao.tipoMidia === 'incerta';
     const seloCompra = document.createElement('span');
-    seloCompra.className = 'selo selo-compra';
+    seloCompra.className = 'selo selo-compra' + (ehDownload ? ' selo-download' : '') + (formatoIncerto ? ' selo-aviso' : '');
     const rotulo = document.createElement('span');
     rotulo.className = 'selo-rotulo';
-    rotulo.textContent = 'Mídia física BR:';
+    rotulo.textContent = ehDownload ? 'Edição c/ download:' : (formatoIncerto ? 'Formato não confirmado:' : 'Mídia completa:');
     const plat = document.createElement('strong');
     plat.textContent = sugestao.plataforma;
     const seta = document.createElement('span');
@@ -83,23 +86,45 @@ function linha(ficha, abrir, plataformasFiltro = [], ptbrAtivo = '') {
     const cons = document.createElement('strong');
     cons.className = 'selo-console';
     cons.textContent = sugestao.console;
-    const outrosFisicos = fisica.filter(p => p !== sugestao.original);
-    if (outrosFisicos.length) {
-      seloCompra.title = 'Também com mídia física em: ' + outrosFisicos.join(', ');
-    }
+    const partesTip = [];
+    const outrosCompletos = fisica.filter(p => p !== sugestao.original);
+    if (outrosCompletos.length) partesTip.push('Jogo completo também em: ' + outrosCompletos.join(', '));
+    if (fisicaDownload.length) partesTip.push('Edição que exige download ou código em: ' + fisicaDownload.join(', '));
+    if (fisicaIncerta.length) partesTip.push('Formato físico não confirmado em: ' + fisicaIncerta.join(', '));
+    if (partesTip.length) seloCompra.title = partesTip.join(' · ');
     seloCompra.append(rotulo, ' ', plat, ' ', seta, ' ', cons);
     selos.append(seloCompra);
+
+    // Mostra quando Switch/Switch 2 só tem edição que exige download.
+    if (!ehDownload) {
+      const switchParcial = fisicaDownload.filter(p =>
+        (p === 'Nintendo Switch 2' || p === 'Nintendo Switch') && p !== sugestao.original
+      );
+      if (switchParcial.length) {
+        const aviso = document.createElement('span');
+        aviso.className = 'selo selo-aviso';
+        const nomes = switchParcial.map(p => p.replace('Nintendo ', '')).join('/');
+        aviso.textContent = nomes + ': exige download';
+        aviso.title = 'A edição de ' + switchParcial.join(' e ') + ' não contém o jogo base completo na mídia.';
+        selos.append(aviso);
+      }
+    }
   }
   selos.hidden = !selos.children.length;
 
   const tecnica = item.querySelector('.metadados');
   if (generos.length) tecnica.querySelector('summary').textContent = 'Ficha técnica · ' + generos.slice(0, 2).map(Catalogo.generoPt).join(', ');
   const dl = tecnica.querySelector('dl');
+  const descSugestao = sugestao
+    ? sugestao.plataforma + ' → ' + sugestao.console + (sugestao.tipoMidia === 'download' ? ' (exige download ou código)' : (sugestao.tipoMidia === 'incerta' ? ' (formato não confirmado)' : ' (jogo completo na mídia)'))
+    : '';
   const campos = [
     ['Primeiro ano no recorte', anoInicial],
-    ['Idioma PT-BR', ptbr === 'dublagem' ? 'Dublagem e legenda' : (ptbr === 'legenda' ? 'Legenda' : '')],
-    ['Sugestão mídia física (Brasil)', sugestao ? sugestao.plataforma + ' → ' + sugestao.console : ''],
-    ['Mídia física (consoles)', fisica.join(', ')],
+    ['Idioma PT-BR', ptbr === 'dublagem' ? 'Dublagem PT-BR' : (ptbr === 'legenda' ? 'Legenda PT-BR' : '')],
+    ['Sugestão mídia física (Brasil)', descSugestao],
+    ['Jogo completo na mídia', fisica.join(', ')],
+    ['Edição que exige download ou código', fisicaDownload.join(', ')],
+    ['Formato físico não confirmado', fisicaIncerta.join(', ')],
     ['Gêneros', generos.map(Catalogo.generoPt).join(', ')],
     ['Plataformas', plataformas.join(', ')],
     ['Estúdios e empresas', empresas.join(', ')],
@@ -127,7 +152,7 @@ function iniciar(dados) {
   el('total-principal').textContent = inteiro.format(jogos.length);
   const comDados = campo => inteiro.format(catalogo.filter(item => item[campo].length > 0).length);
   const comPtbr = inteiro.format(catalogo.filter(item => item.ptbr).length);
-  el('cobertura').textContent = 'Há informação de gênero em ' + comDados('generos') + ' jogos, de plataforma em ' + comDados('plataformas') + ', de estúdio ou empresa em ' + comDados('empresas') + ', de PT-BR em ' + comPtbr + ' e de mídia física em ' + comDados('fisica') + '.';
+  el('cobertura').textContent = 'Há informação de gênero em ' + comDados('generos') + ' jogos, de plataforma em ' + comDados('plataformas') + ', de estúdio ou empresa em ' + comDados('empresas') + ', de PT-BR em ' + comPtbr + ' e de mídia física completa em ' + comDados('fisica') + '.';
   el('mes').textContent = dados.fonte.data || dados.fonte.mes;
   el('origem').href = dados.fonte.url;
   el('origem').textContent = dados.fonte.titulo;
@@ -141,13 +166,13 @@ function iniciar(dados) {
   }
 
   const lista = el('lista'), painel = el('painel'), alternar = el('alternar');
-  let resultados = [], exibidos = 0, consulta = '', plataformasAtivas = [], ptbrAtivo = '';
+  let resultados = [], exibidos = 0, consulta = '', contextoFiltro = {};
   const lote = 50;
   Filtros.montar(catalogo);
 
   function anexar() {
     const proximo = resultados.slice(exibidos, exibidos + lote);
-    lista.append(...proximo.map(item => linha(item, Catalogo.abrirEdicoes(item, consulta), plataformasAtivas, ptbrAtivo)));
+    lista.append(...proximo.map(item => linha(item, Catalogo.abrirEdicoes(item, consulta), contextoFiltro)));
     exibidos += proximo.length;
     el('mais').hidden = exibidos >= resultados.length;
   }
@@ -155,8 +180,12 @@ function iniciar(dados) {
   function atualizar(gravar = true) {
     const f = Filtros.ler();
     consulta = f.q;
-    plataformasAtivas = f.plataforma;
-    ptbrAtivo = f.ptbr;
+    contextoFiltro = {
+      plataformasAtivas: f.plataforma,
+      ptbrAtivo: f.ptbr,
+      fisicaAtiva: f.fisica,
+      acervoAtivo: f.acervo,
+    };
     const erro = Filtros.mensagemDeErro(f);
     resultados = erro ? [] : Catalogo.selecionar(catalogo, f);
     exibidos = 0;
@@ -210,7 +239,7 @@ function iniciar(dados) {
   atualizar(false);
 }
 
-fetch('data.json?v=11')
+fetch('data.json?v=13')
   .then(resposta => {
     if (!resposta.ok) throw new Error('HTTP ' + resposta.status);
     return resposta.json();

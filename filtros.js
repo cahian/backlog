@@ -1,15 +1,21 @@
 const Filtros = (() => {
   const id = nome => document.getElementById(nome);
-  const simples = ['q', 'ordem', 'empresa', 'top', 'de', 'ate', 'nota', 'votos', 'confianca', 'ptbr', 'fisica', 'tipo'];
+  const simples = ['q', 'ordem', 'empresa', 'top', 'de', 'ate', 'nota', 'votos', 'confianca', 'ptbr', 'fisica', 'acervo', 'tipo'];
   const multiplos = { genero: 'Gêneros', plataforma: 'Plataformas' };
   const controle = nome => id(nome === 'q' ? 'busca' : nome);
-  const padroes = { ordem: 'nota', confianca: '15', ptbr: 'legenda', fisica: 'sim' };
+  const padroes = { ordem: 'nota', confianca: '5', ptbr: 'legenda', fisica: 'completa' };
   const inicial = nome => padroes[nome] || '';
   const vazio = nome => nome === 'ordem' ? 'nota' : '';
   const selecionados = nome => [...id(nome).querySelectorAll('input:checked')].map(e => e.value);
 
-  function faceta(nome, itens, rotulo) {
-    const opcoes = [...new Set(itens)].sort((a, b) => rotulo(a).localeCompare(rotulo(b), 'pt-BR'));
+  function faceta(nome, itens, rotulo, contagem = null) {
+    const opcoes = [...new Set(itens)].sort((a, b) => {
+      if (contagem) {
+        const diferenca = (contagem.get(b) || 0) - (contagem.get(a) || 0);
+        if (diferenca) return diferenca;
+      }
+      return rotulo(a).localeCompare(rotulo(b), 'pt-BR');
+    });
     for (const valor of opcoes) {
       const label = document.createElement('label');
       const campo = document.createElement('input');
@@ -24,7 +30,8 @@ const Filtros = (() => {
 
   function montar(catalogo) {
     faceta('genero', catalogo.flatMap(i => i.generos), Catalogo.generoPt);
-    faceta('plataforma', catalogo.flatMap(i => i.plataformas), p => p);
+    const contagemPlataformas = Catalogo.contarPlataformas(catalogo);
+    faceta('plataforma', catalogo.flatMap(i => i.plataformas), p => p, contagemPlataformas);
     const empresas = [...new Set(catalogo.flatMap(i => i.empresas))].sort((a, b) => a.localeCompare(b, 'pt-BR'));
     id('empresas').replaceChildren(...empresas.map(e => new Option(e, e)));
     restaurar(new URLSearchParams(location.search));
@@ -34,7 +41,8 @@ const Filtros = (() => {
     for (const nome of simples) {
       const campo = controle(nome);
       const base = usarPadrao ? inicial(nome) : vazio(nome);
-      const valor = parametros.has(nome) ? parametros.get(nome) : base;
+      let valor = parametros.has(nome) ? parametros.get(nome) : base;
+      if (nome === 'fisica' && valor === 'sim') valor = 'completa';
       campo.value = campo.maxLength > 0 ? valor.slice(0, campo.maxLength) : valor;
       if (nome === 'ordem' && !campo.value) campo.value = 'nota';
     }
@@ -91,13 +99,18 @@ const Filtros = (() => {
         opcao(campo.dataset.rotulo, () => { campo.checked = false; return campo; });
       }
     }
+    const rotuloSelect = nome => {
+      const opt = id(nome).selectedOptions[0];
+      return opt ? (opt.dataset.chip || opt.textContent) : '';
+    };
     const textos = { empresa: f.empresa, de: 'A partir de ' + f.de, ate: 'Até ' + f.ate,
       nota: 'Nota ≥ ' + f.nota.replace('.', ','), votos: 'Votos ≥ ' + Number(f.votos).toLocaleString('pt-BR'),
       confianca: 'Confiança ≥ ' + f.confianca.replace('.', ',') + '%',
-      ptbr: id('ptbr').selectedOptions[0]?.textContent || '',
-      fisica: id('fisica').selectedOptions[0]?.textContent || '',
-      top: id('top').selectedOptions[0].textContent,
-      tipo: id('tipo').selectedOptions[0].textContent };
+      ptbr: rotuloSelect('ptbr'),
+      fisica: rotuloSelect('fisica'),
+      acervo: rotuloSelect('acervo'),
+      top: rotuloSelect('top'),
+      tipo: rotuloSelect('tipo') };
     for (const [nome, texto] of Object.entries(textos)) {
       if (campoAtivo(f, nome)) opcao(texto, () => { const campo = id(nome); campo.value = ''; return campo; });
     }

@@ -151,7 +151,9 @@
         "PlayStation 2",
         "PlayStation 3",
         "PlayStation 4",
-        "PlayStation 5",
+        "PlayStation 5"
+      ],
+      "fisicaDownload": [
         "Nintendo Switch 2"
       ]
     },
@@ -423,7 +425,9 @@
         "PlayStation 2",
         "PlayStation 3",
         "PlayStation 4",
-        "PlayStation 5",
+        "PlayStation 5"
+      ],
+      "fisicaDownload": [
         "Nintendo Switch 2"
       ]
     },
@@ -715,7 +719,9 @@
         "PlayStation 2",
         "PlayStation 3",
         "PlayStation 4",
-        "PlayStation 5",
+        "PlayStation 5"
+      ],
+      "fisicaDownload": [
         "Nintendo Switch 2"
       ]
     },
@@ -787,7 +793,9 @@
         "PlayStation 4",
         "PlayStation 5",
         "Xbox One",
-        "Xbox Series X|S",
+        "Xbox Series X|S"
+      ],
+      "fisicaDownload": [
         "Nintendo Switch 2"
       ]
     },
@@ -1401,7 +1409,9 @@
         "PlayStation Portable",
         "PlayStation 4",
         "Nintendo Switch",
-        "PlayStation 5",
+        "PlayStation 5"
+      ],
+      "fisicaDownload": [
         "Nintendo Switch 2"
       ]
     },
@@ -2402,7 +2412,9 @@
         "PlayStation 2",
         "PlayStation 3",
         "PlayStation 4",
-        "PlayStation 5",
+        "PlayStation 5"
+      ],
+      "fisicaDownload": [
         "Nintendo Switch 2"
       ]
     },
@@ -2802,7 +2814,9 @@
       "fisica": [
         "PlayStation 4",
         "PlayStation 5",
-        "Nintendo Switch",
+        "Nintendo Switch"
+      ],
+      "fisicaDownload": [
         "Nintendo Switch 2"
       ]
     },
@@ -2836,6 +2850,9 @@
         "Xbox 360",
         "PlayStation 4",
         "Xbox One"
+      ],
+      "fisicaDownload": [
+        "Nintendo Switch"
       ]
     },
     {
@@ -3159,6 +3176,9 @@
         "Xbox 360",
         "PlayStation 4",
         "Xbox One"
+      ],
+      "fisicaDownload": [
+        "Nintendo Switch"
       ]
     },
     {
@@ -3386,6 +3406,9 @@
         "Xbox 360",
         "PlayStation 4",
         "Xbox One"
+      ],
+      "fisicaDownload": [
+        "Nintendo Switch"
       ]
     },
     {
@@ -3482,9 +3505,11 @@
       "fisica": [
         "PlayStation",
         "Nintendo Switch",
-        "Nintendo Switch 2",
         "PlayStation 5",
         "Xbox Series X|S"
+      ],
+      "fisicaDownload": [
+        "Nintendo Switch 2"
       ]
     },
     {
@@ -3656,7 +3681,9 @@
         "PlayStation 4",
         "Xbox One",
         "PlayStation 5",
-        "Xbox Series X|S",
+        "Xbox Series X|S"
+      ],
+      "fisicaDownload": [
         "Nintendo Switch 2"
       ]
     },
@@ -4376,7 +4403,9 @@
         "Xbox One",
         "PlayStation 4",
         "Nintendo Switch",
-        "PlayStation 5",
+        "PlayStation 5"
+      ],
+      "fisicaDownload": [
         "Nintendo Switch 2"
       ]
     },
@@ -4433,6 +4462,9 @@
         "Nintendo Switch",
         "PlayStation 4",
         "PlayStation 5"
+      ],
+      "fisicaDownload": [
+        "Nintendo Switch 2"
       ]
     },
     {
@@ -4519,6 +4551,9 @@
         "Nintendo Switch",
         "PlayStation 4",
         "PlayStation 5"
+      ],
+      "fisicaDownload": [
+        "Nintendo Switch 2"
       ]
     },
     {
@@ -4956,7 +4991,9 @@
       "ptbr": "dublagem",
       "fisica": [
         "PlayStation 5",
-        "Xbox Series X|S",
+        "Xbox Series X|S"
+      ],
+      "fisicaDownload": [
         "Nintendo Switch 2"
       ]
     },
@@ -4988,7 +5025,9 @@
         "Xbox One",
         "PlayStation 4",
         "Nintendo Switch",
-        "PlayStation 5",
+        "PlayStation 5"
+      ],
+      "fisicaDownload": [
         "Nintendo Switch 2"
       ]
     },
@@ -5075,7 +5114,9 @@
         "PlayStation 4",
         "PlayStation 5",
         "Xbox One",
-        "Xbox Series X|S",
+        "Xbox Series X|S"
+      ],
+      "fisicaDownload": [
         "Nintendo Switch 2"
       ]
     },
@@ -5135,7 +5176,9 @@
         "Xbox 360",
         "Wii U",
         "PlayStation 4",
-        "Xbox One",
+        "Xbox One"
+      ],
+      "fisicaDownload": [
         "Nintendo Switch"
       ]
     },
@@ -5222,6 +5265,9 @@
         "PlayStation 3",
         "PlayStation 4",
         "Xbox One"
+      ],
+      "fisicaDownload": [
+        "Nintendo Switch"
       ]
     },
     {
@@ -5422,6 +5468,9 @@
         "Xbox 360",
         "PlayStation 4",
         "Xbox One"
+      ],
+      "fisicaDownload": [
+        "Nintendo Switch"
       ]
     },
     {
@@ -5833,7 +5882,9 @@
         "Xbox One",
         "PlayStation 4",
         "Nintendo Switch",
-        "PlayStation 5",
+        "PlayStation 5"
+      ],
+      "fisicaDownload": [
         "Nintendo Switch 2"
       ]
     },
@@ -5951,7 +6002,9 @@
         "PlayStation 4",
         "Xbox One",
         "PlayStation 5",
-        "Xbox Series X|S",
+        "Xbox Series X|S"
+      ],
+      "fisicaDownload": [
         "Nintendo Switch 2"
       ]
     },
@@ -6230,7 +6283,9 @@
         "PlayStation 3",
         "PlayStation 5",
         "Xbox Series X|S",
-        "Nintendo Switch",
+        "Nintendo Switch"
+      ],
+      "fisicaDownload": [
         "Nintendo Switch 2"
       ]
     },
@@ -6364,7 +6419,9 @@
         "Xbox 360",
         "Wii U",
         "PlayStation 4",
-        "Xbox One",
+        "Xbox One"
+      ],
+      "fisicaDownload": [
         "Nintendo Switch"
       ]
     },
@@ -6451,7 +6508,7 @@
         "Nintendo"
       ],
       "pos": 216,
-      "fisica": [
+      "fisicaDownload": [
         "Nintendo Switch 2"
       ]
     },
@@ -6606,7 +6663,9 @@
       "pos": 222,
       "ptbr": "legenda",
       "fisica": [
-        "PlayStation 5",
+        "PlayStation 5"
+      ],
+      "fisicaDownload": [
         "Nintendo Switch 2"
       ]
     },
@@ -7297,6 +7356,9 @@
         "Nintendo Switch",
         "PlayStation 4",
         "PlayStation 5"
+      ],
+      "fisicaDownload": [
+        "Nintendo Switch 2"
       ]
     },
     {
@@ -7435,7 +7497,9 @@
       "fisica": [
         "PlayStation 4",
         "PlayStation 5",
-        "Xbox Series X|S",
+        "Xbox Series X|S"
+      ],
+      "fisicaDownload": [
         "Nintendo Switch 2"
       ]
     },
@@ -7752,6 +7816,9 @@
         "PlayStation 4",
         "Xbox One",
         "Nintendo Switch"
+      ],
+      "fisicaDownload": [
+        "Nintendo Switch 2"
       ]
     },
     {
@@ -7919,11 +7986,13 @@
       "ptbr": "legenda",
       "fisica": [
         "Nintendo Switch",
-        "Nintendo Switch 2",
         "PlayStation 4",
         "PlayStation 5",
         "Xbox One",
         "Xbox Series X|S"
+      ],
+      "fisicaDownload": [
+        "Nintendo Switch 2"
       ]
     },
     {
@@ -8113,6 +8182,9 @@
         "PlayStation 4",
         "Xbox One",
         "Nintendo Switch"
+      ],
+      "fisicaDownload": [
+        "Nintendo Switch 2"
       ]
     },
     {
@@ -8488,7 +8560,9 @@
         "Xbox One",
         "PlayStation 4",
         "Nintendo Switch",
-        "PlayStation 5",
+        "PlayStation 5"
+      ],
+      "fisicaDownload": [
         "Nintendo Switch 2"
       ]
     },
@@ -8523,7 +8597,9 @@
         "Xbox 360",
         "Wii U",
         "PlayStation 4",
-        "Xbox One",
+        "Xbox One"
+      ],
+      "fisicaDownload": [
         "Nintendo Switch"
       ]
     },
@@ -9473,7 +9549,9 @@
       "fisica": [
         "PlayStation 4",
         "Xbox One",
-        "PlayStation 5",
+        "PlayStation 5"
+      ],
+      "fisicaDownload": [
         "Nintendo Switch 2"
       ]
     },
@@ -9845,7 +9923,9 @@
         "PlayStation Portable",
         "PlayStation 4",
         "Nintendo Switch",
-        "PlayStation 5",
+        "PlayStation 5"
+      ],
+      "fisicaDownload": [
         "Nintendo Switch 2"
       ]
     },
@@ -10075,6 +10155,9 @@
         "PlayStation 4",
         "Nintendo Switch",
         "PlayStation 5"
+      ],
+      "fisicaDownload": [
+        "Nintendo Switch 2"
       ]
     },
     {
@@ -10541,7 +10624,9 @@
       "fisica": [
         "PlayStation 4",
         "Nintendo Switch",
-        "Xbox One",
+        "Xbox One"
+      ],
+      "fisicaDownload": [
         "Nintendo Switch 2"
       ]
     },
@@ -11393,6 +11478,9 @@
         "PlayStation 4",
         "Nintendo Switch",
         "PlayStation 5"
+      ],
+      "fisicaDownload": [
+        "Nintendo Switch 2"
       ]
     },
     {
@@ -12012,6 +12100,9 @@
         "PlayStation 4",
         "Nintendo Switch",
         "PlayStation 5"
+      ],
+      "fisicaDownload": [
+        "Nintendo Switch 2"
       ]
     },
     {
@@ -12120,7 +12211,9 @@
         "PlayStation 4",
         "Xbox One",
         "PlayStation 5",
-        "Xbox Series X|S",
+        "Xbox Series X|S"
+      ],
+      "fisicaDownload": [
         "Nintendo Switch 2"
       ]
     },
@@ -12626,7 +12719,9 @@
         "Xbox One",
         "PlayStation 4",
         "Nintendo Switch",
-        "PlayStation 5",
+        "PlayStation 5"
+      ],
+      "fisicaDownload": [
         "Nintendo Switch 2"
       ]
     },
@@ -12682,9 +12777,11 @@
       "fisica": [
         "PlayStation",
         "Nintendo Switch",
-        "Nintendo Switch 2",
         "PlayStation 5",
         "Xbox Series X|S"
+      ],
+      "fisicaDownload": [
+        "Nintendo Switch 2"
       ]
     },
     {
@@ -13519,6 +13616,9 @@
         "PlayStation 4",
         "Xbox One",
         "Nintendo Switch"
+      ],
+      "fisicaDownload": [
+        "Nintendo Switch 2"
       ]
     },
     {
@@ -13790,9 +13890,11 @@
       "pos": 483,
       "ptbr": "dublagem",
       "fisica": [
-        "Nintendo Switch 2",
         "PlayStation 5",
         "Xbox Series X|S"
+      ],
+      "fisicaDownload": [
+        "Nintendo Switch 2"
       ]
     },
     {
@@ -13846,8 +13948,10 @@
       ],
       "pos": 485,
       "fisica": [
-        "Nintendo Switch 2",
         "PlayStation 5"
+      ],
+      "fisicaDownload": [
+        "Nintendo Switch 2"
       ]
     },
     {
@@ -13880,10 +13984,12 @@
       "ptbr": "legenda",
       "fisica": [
         "Nintendo Switch",
-        "Nintendo Switch 2",
         "PlayStation 4",
         "Xbox One",
         "Xbox Series X|S"
+      ],
+      "fisicaDownload": [
+        "Nintendo Switch 2"
       ]
     },
     {
@@ -14431,8 +14537,7 @@
       ],
       "pos": 506,
       "ptbr": "legenda",
-      "fisica": [
-        "Nintendo Switch",
+      "fisicaIncerta": [
         "Nintendo Switch 2"
       ]
     },
@@ -14519,7 +14624,9 @@
         "PlayStation 4",
         "Xbox One",
         "PlayStation 5",
-        "Xbox Series X|S",
+        "Xbox Series X|S"
+      ],
+      "fisicaDownload": [
         "Nintendo Switch 2"
       ]
     },
@@ -14572,7 +14679,9 @@
         "Xbox One",
         "PlayStation 4",
         "Nintendo Switch",
-        "PlayStation 5",
+        "PlayStation 5"
+      ],
+      "fisicaDownload": [
         "Nintendo Switch 2"
       ]
     },
@@ -14899,7 +15008,9 @@
       "pos": 523,
       "ptbr": "legenda",
       "fisica": [
-        "PlayStation 5",
+        "PlayStation 5"
+      ],
+      "fisicaDownload": [
         "Nintendo Switch 2"
       ]
     },
@@ -15069,7 +15180,9 @@
         "Xbox One",
         "PlayStation 4",
         "Nintendo Switch",
-        "PlayStation 5",
+        "PlayStation 5"
+      ],
+      "fisicaDownload": [
         "Nintendo Switch 2"
       ]
     },
@@ -15267,6 +15380,9 @@
         "PlayStation 3",
         "PlayStation 4",
         "Xbox One"
+      ],
+      "fisicaDownload": [
+        "Nintendo Switch"
       ]
     },
     {
@@ -15327,6 +15443,9 @@
       "fisica": [
         "PlayStation 5",
         "Xbox Series X|S"
+      ],
+      "fisicaDownload": [
+        "Nintendo Switch 2"
       ]
     },
     {
@@ -15564,7 +15683,9 @@
       "pos": 546,
       "fisica": [
         "PlayStation 5",
-        "Nintendo Switch",
+        "Nintendo Switch"
+      ],
+      "fisicaDownload": [
         "Nintendo Switch 2"
       ]
     },
@@ -17829,7 +17950,9 @@
       "fisica": [
         "PlayStation 4",
         "Nintendo Switch",
-        "Xbox One",
+        "Xbox One"
+      ],
+      "fisicaDownload": [
         "Nintendo Switch 2"
       ]
     },
@@ -18006,6 +18129,9 @@
       "fisica": [
         "PlayStation 2",
         "PlayStation 3"
+      ],
+      "fisicaDownload": [
+        "PlayStation Vita"
       ]
     },
     {
@@ -18972,9 +19098,11 @@
       "pos": 671,
       "ptbr": "dublagem",
       "fisica": [
-        "Nintendo Switch 2",
         "PlayStation 5",
         "Xbox Series X|S"
+      ],
+      "fisicaDownload": [
+        "Nintendo Switch 2"
       ]
     },
     {
@@ -19831,7 +19959,9 @@
         "PlayStation 3",
         "PlayStation 5",
         "Xbox Series X|S",
-        "Nintendo Switch",
+        "Nintendo Switch"
+      ],
+      "fisicaDownload": [
         "Nintendo Switch 2"
       ]
     },
@@ -20092,9 +20222,11 @@
       "pos": 714,
       "fisica": [
         "Nintendo Switch",
-        "Nintendo Switch 2",
         "PlayStation 5",
         "Xbox Series X|S"
+      ],
+      "fisicaDownload": [
+        "Nintendo Switch 2"
       ]
     },
     {
@@ -20309,7 +20441,9 @@
       "ptbr": "dublagem",
       "fisica": [
         "PlayStation 4",
-        "Xbox One",
+        "Xbox One"
+      ],
+      "fisicaDownload": [
         "Nintendo Switch"
       ]
     },
@@ -20348,7 +20482,9 @@
       "fisica": [
         "PlayStation 4",
         "Xbox One",
-        "PlayStation 5",
+        "PlayStation 5"
+      ],
+      "fisicaDownload": [
         "Nintendo Switch 2"
       ]
     },
@@ -21235,11 +21371,13 @@
       "grupo": "resident-evil-village",
       "ptbr": "dublagem",
       "fisica": [
-        "Nintendo Switch 2",
         "PlayStation 5",
         "PlayStation 4",
         "Xbox Series X|S",
         "Xbox One"
+      ],
+      "fisicaDownload": [
+        "Nintendo Switch 2"
       ]
     },
     {
@@ -22333,9 +22471,11 @@
       "pos": 795,
       "fisica": [
         "Nintendo Switch",
-        "Nintendo Switch 2",
         "PlayStation 5",
         "Xbox Series X|S"
+      ],
+      "fisicaDownload": [
+        "Nintendo Switch 2"
       ]
     },
     {
@@ -22656,7 +22796,9 @@
         "PlayStation 4",
         "Xbox One",
         "Nintendo Switch",
-        "PlayStation 5",
+        "PlayStation 5"
+      ],
+      "fisicaDownload": [
         "Nintendo Switch 2"
       ]
     },
@@ -22764,8 +22906,7 @@
       "ptbr": "legenda",
       "fisica": [
         "PlayStation 4",
-        "PlayStation 5",
-        "Nintendo Switch 2"
+        "PlayStation 5"
       ]
     },
     {
@@ -22817,7 +22958,9 @@
         "PlayStation Portable",
         "PlayStation 4",
         "Nintendo Switch",
-        "PlayStation 5",
+        "PlayStation 5"
+      ],
+      "fisicaDownload": [
         "Nintendo Switch 2"
       ]
     },
@@ -23604,7 +23747,9 @@
       "fisica": [
         "PlayStation 5",
         "Xbox Series X|S",
-        "Nintendo Switch",
+        "Nintendo Switch"
+      ],
+      "fisicaDownload": [
         "Nintendo Switch 2"
       ]
     },
@@ -23633,7 +23778,9 @@
       "ptbr": "legenda",
       "fisica": [
         "PlayStation 5",
-        "Xbox Series X|S",
+        "Xbox Series X|S"
+      ],
+      "fisicaDownload": [
         "Nintendo Switch 2"
       ]
     },
@@ -24365,9 +24512,11 @@
       "pos": 872,
       "ptbr": "legenda",
       "fisica": [
-        "Nintendo Switch 2",
         "PlayStation 5",
         "Xbox Series X|S"
+      ],
+      "fisicaDownload": [
+        "Nintendo Switch 2"
       ]
     },
     {
@@ -25205,7 +25354,9 @@
         "PlayStation Portable",
         "PlayStation 4",
         "Nintendo Switch",
-        "PlayStation 5",
+        "PlayStation 5"
+      ],
+      "fisicaDownload": [
         "Nintendo Switch 2"
       ]
     },
@@ -25575,11 +25726,13 @@
       "pos": 915,
       "grupo": "kingdom-hearts--2",
       "fisica": [
-        "Nintendo Switch 2",
         "PlayStation 2",
         "PlayStation 3",
         "PlayStation 4",
         "PlayStation 5"
+      ],
+      "fisicaDownload": [
+        "Nintendo Switch 2"
       ]
     },
     {
@@ -26212,10 +26365,12 @@
       "pos": 938,
       "fisica": [
         "Nintendo Switch",
-        "Nintendo Switch 2",
         "PlayStation 4",
         "PlayStation 5",
         "Xbox Series X|S"
+      ],
+      "fisicaDownload": [
+        "Nintendo Switch 2"
       ]
     },
     {
@@ -26264,11 +26419,13 @@
       "pos": 940,
       "grupo": "kingdom-hearts--2",
       "fisica": [
-        "Nintendo Switch 2",
         "PlayStation 2",
         "PlayStation 3",
         "PlayStation 4",
         "PlayStation 5"
+      ],
+      "fisicaDownload": [
+        "Nintendo Switch 2"
       ]
     },
     {
@@ -27152,6 +27309,9 @@
       "fisica": [
         "PlayStation 2",
         "PlayStation 3"
+      ],
+      "fisicaDownload": [
+        "PlayStation Vita"
       ]
     },
     {
@@ -27416,6 +27576,9 @@
         "PlayStation 4",
         "Xbox One",
         "Nintendo Switch"
+      ],
+      "fisicaDownload": [
+        "Nintendo Switch 2"
       ]
     },
     {
@@ -28514,6 +28677,9 @@
         "PlayStation 3",
         "Xbox One",
         "Xbox 360"
+      ],
+      "fisicaDownload": [
+        "Nintendo Switch"
       ]
     },
     {
@@ -29141,7 +29307,9 @@
       "pos": 1045,
       "ptbr": "dublagem",
       "fisica": [
-        "Nintendo Switch 2",
+        "Nintendo Switch 2"
+      ],
+      "fisicaDownload": [
         "PlayStation 5",
         "Xbox Series X|S"
       ]
@@ -30466,9 +30634,11 @@
       "grupo": "ys-x-nordics",
       "fisica": [
         "Nintendo Switch",
-        "Nintendo Switch 2",
         "PlayStation 4",
         "PlayStation 5"
+      ],
+      "fisicaDownload": [
+        "Nintendo Switch 2"
       ]
     },
     {
@@ -32174,7 +32344,9 @@
         "PlayStation 4",
         "Xbox One",
         "Nintendo Switch",
-        "PlayStation 5",
+        "PlayStation 5"
+      ],
+      "fisicaDownload": [
         "Nintendo Switch 2"
       ]
     },
@@ -35572,6 +35744,9 @@
         "PlayStation 4",
         "Xbox One",
         "Nintendo Switch"
+      ],
+      "fisicaDownload": [
+        "Nintendo Switch 2"
       ]
     },
     {
@@ -36370,10 +36545,12 @@
       "pos": 1317,
       "ptbr": "dublagem",
       "fisica": [
-        "PlayStation 5",
         "PlayStation 4",
-        "Xbox Series X|S",
         "Xbox One"
+      ],
+      "fisicaDownload": [
+        "PlayStation 5",
+        "Xbox Series X|S"
       ]
     },
     {
@@ -36917,11 +37094,13 @@
       "grupo": "resident-evil-village",
       "ptbr": "dublagem",
       "fisica": [
-        "Nintendo Switch 2",
         "PlayStation 5",
         "PlayStation 4",
         "Xbox Series X|S",
         "Xbox One"
+      ],
+      "fisicaDownload": [
+        "Nintendo Switch 2"
       ]
     },
     {
@@ -38645,6 +38824,9 @@
         "PlayStation 3",
         "Xbox One",
         "Xbox 360"
+      ],
+      "fisicaDownload": [
+        "Nintendo Switch"
       ]
     },
     {
@@ -39455,6 +39637,9 @@
         "PlayStation 3",
         "PlayStation 4",
         "Xbox One"
+      ],
+      "fisicaDownload": [
+        "Nintendo Switch"
       ]
     },
     {
@@ -41003,11 +41188,13 @@
       "pos": 1506,
       "grupo": "kingdom-hearts--2",
       "fisica": [
-        "Nintendo Switch 2",
         "PlayStation 2",
         "PlayStation 3",
         "PlayStation 4",
         "PlayStation 5"
+      ],
+      "fisicaDownload": [
+        "Nintendo Switch 2"
       ]
     },
     {
@@ -41263,9 +41450,11 @@
       "grupo": "ys-x-nordics",
       "fisica": [
         "Nintendo Switch",
-        "Nintendo Switch 2",
         "PlayStation 4",
         "PlayStation 5"
+      ],
+      "fisicaDownload": [
+        "Nintendo Switch 2"
       ]
     },
     {
@@ -41838,7 +42027,9 @@
         "Xbox 360",
         "Wii U",
         "PlayStation 4",
-        "Xbox One",
+        "Xbox One"
+      ],
+      "fisicaDownload": [
         "Nintendo Switch"
       ]
     },
@@ -42434,6 +42625,9 @@
       "fisica": [
         "PlayStation 2",
         "PlayStation 3"
+      ],
+      "fisicaDownload": [
+        "PlayStation Vita"
       ]
     },
     {
@@ -45446,11 +45640,13 @@
       "pos": 1690,
       "grupo": "kingdom-hearts--2",
       "fisica": [
-        "Nintendo Switch 2",
         "PlayStation 2",
         "PlayStation 3",
         "PlayStation 4",
         "PlayStation 5"
+      ],
+      "fisicaDownload": [
+        "Nintendo Switch 2"
       ]
     },
     {

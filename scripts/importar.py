@@ -296,6 +296,10 @@ def importar(arquivo, top):
                 jogo["ptbr"] = extra["ptbr"]
             if extra.get("fisica"):
                 jogo["fisica"] = extra["fisica"]
+            if extra.get("fisicaDownload"):
+                jogo["fisicaDownload"] = extra["fisicaDownload"]
+            if extra.get("fisicaIncerta"):
+                jogo["fisicaIncerta"] = extra["fisicaIncerta"]
             if extra.get("fisicaSemPtbr"):
                 jogo["fisicaSemPtbr"] = True
     if limite and top is None:

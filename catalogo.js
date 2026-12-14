@@ -26,17 +26,10 @@
   const termos = texto => normalizar(texto).split(' ').filter(Boolean);
   const contem = (texto, palavras) => palavras.every(palavra => texto.includes(palavra));
 
-  // Ordem de prioridade para compra de mídia física no Brasil:
-  // 1) Nintendo Switch 2 e Switch (preferência portátil/híbrida + fácil de comprar no Brasil + consoles próprios)
-  // 2) PS3, PS2 e PS1 (consoles próprios com leitor de mídia física + mercado usado farto no Brasil)
-  // 3) Demais portáteis/consoles Nintendo
-  // 4) Demais consoles por facilidade de encontrar mídia física no Brasil (PS4 > PS5 > Xbox 360 > Xbox One/Series > outros)
-  const CONSOLES_BR = [
+  // Prioridade Nintendo: Switch 2 > Switch > portáteis e consoles clássicos Nintendo
+  const CONSOLES_NINTENDO_ORDEM = [
     ['Nintendo Switch 2', 'Nintendo', 'Nintendo Switch 2'],
     ['Nintendo Switch', 'Nintendo', 'Nintendo Switch'],
-    ['PlayStation 3', 'PlayStation', 'PS3'],
-    ['PlayStation 2', 'PlayStation', 'PS2'],
-    ['PlayStation', 'PlayStation', 'PS1'],
     ['Nintendo 3DS', 'Nintendo', 'Nintendo 3DS'],
     ['New Nintendo 3DS', 'Nintendo', 'New Nintendo 3DS'],
     ['Nintendo DS', 'Nintendo', 'Nintendo DS'],
@@ -50,88 +43,104 @@
     ['Nintendo Entertainment System', 'Nintendo', 'NES'],
     ['Game Boy Color', 'Nintendo', 'Game Boy Color'],
     ['Game Boy', 'Nintendo', 'Game Boy'],
-    ['PlayStation 4', 'PlayStation', 'PS4'],
-    ['PlayStation 5', 'PlayStation', 'PS5'],
-    ['Xbox 360', 'Xbox', 'Xbox 360'],
-    ['Xbox One', 'Xbox', 'Xbox One'],
-    ['Xbox Series X|S', 'Xbox', 'Xbox Series X'],
-    ['Xbox', 'Xbox', 'Xbox'],
-    ['PlayStation Vita', 'PlayStation', 'PS Vita'],
-    ['PlayStation Portable', 'PlayStation', 'PSP'],
-    ['Sega Mega Drive/Genesis', 'Sega', 'Mega Drive'],
-    ['Dreamcast', 'Sega', 'Dreamcast'],
-    ['Sega Saturn', 'Sega', 'Sega Saturn'],
-    ['Sega Master System', 'Sega', 'Master System'],
-    ['TurboGrafx-16/PC Engine', 'NEC', 'PC Engine'],
-    ['Neo Geo AES', 'SNK', 'Neo Geo AES'],
-    ['Neo Geo CD', 'SNK', 'Neo Geo CD'],
-    ['PlayStation VR2', 'PlayStation', 'PS5 (PS VR2)'],
-    ['PlayStation VR', 'PlayStation', 'PS4 (PS VR)'],
+    ['Family Computer', 'Nintendo', 'Famicom'],
+    ['64DD', 'Nintendo', 'Nintendo 64DD'],
+    ['Satellaview', 'Nintendo', 'Satellaview'],
   ];
 
-  const MEUS_CONSOLES_FISICOS = new Set([
-    'Nintendo Switch 2', 'Nintendo Switch', 'PlayStation 3', 'PlayStation 2',
-  ]);
+  const CONSOLES_NINTENDO = new Set(CONSOLES_NINTENDO_ORDEM.map(([original]) => original));
+  const PLATAFORMAS_PC = ['Windows PC', 'Mac', 'Linux', 'SteamVR'];
+  const PC_SET = new Set(PLATAFORMAS_PC);
 
-  const CONSOLES_NINTENDO = new Set(
-    CONSOLES_BR.filter(([, familia]) => familia === 'Nintendo').map(([original]) => original)
-  );
-
-  function escolherConsole(lista, plataformasFiltro = [], acervo = '') {
+  function escolherNintendo(lista, plataformasFiltro = []) {
     if (!lista || !lista.length) return null;
-    let candidatos = lista;
-    if (acervo === 'meus') candidatos = candidatos.filter(c => MEUS_CONSOLES_FISICOS.has(c));
-    else if (acervo === 'nintendo') candidatos = candidatos.filter(c => CONSOLES_NINTENDO.has(c));
-    if (!candidatos.length) return null;
-
-    const disponiveis = new Set(candidatos);
+    const disponiveis = new Set(lista.filter(c => CONSOLES_NINTENDO.has(c)));
+    if (!disponiveis.size) return null;
     if (plataformasFiltro && plataformasFiltro.length) {
       const preferidas = new Set(plataformasFiltro);
-      for (const [original, plataforma, consoleNome] of CONSOLES_BR) {
+      for (const [original, plataforma, consoleNome] of CONSOLES_NINTENDO_ORDEM) {
         if (disponiveis.has(original) && preferidas.has(original)) {
           return { plataforma, console: consoleNome, original };
         }
       }
     }
-    for (const [original, plataforma, consoleNome] of CONSOLES_BR) {
+    for (const [original, plataforma, consoleNome] of CONSOLES_NINTENDO_ORDEM) {
       if (disponiveis.has(original)) {
         return { plataforma, console: consoleNome, original };
       }
     }
-    return { plataforma: candidatos[0], console: candidatos[0], original: candidatos[0] };
+    return null;
   }
 
-  function sugestaoFisicaBR(fisicaCompleta, plataformasFiltro = [], fisicaDownload = [], modoFisica = 'completa', acervo = '', fisicaIncerta = []) {
-    const completa = Array.isArray(fisicaCompleta) ? fisicaCompleta : [];
-    const parcial = Array.isArray(fisicaDownload) ? fisicaDownload : [];
-    const incerta = Array.isArray(fisicaIncerta) ? fisicaIncerta : [];
-    if (modoFisica === 'download') {
-      const escolha = escolherConsole(parcial, plataformasFiltro, acervo);
-      return escolha ? { ...escolha, tipoMidia: 'download' } : null;
-    }
-    if (modoFisica === 'incerta') {
-      const escolha = escolherConsole(incerta, plataformasFiltro, acervo);
-      return escolha ? { ...escolha, tipoMidia: 'incerta' } : null;
-    }
-    if (plataformasFiltro && plataformasFiltro.length) {
-      const selecionadaCompleta = escolherConsole(completa.filter(p => plataformasFiltro.includes(p)), [], acervo);
-      if (selecionadaCompleta) return { ...selecionadaCompleta, tipoMidia: 'completa' };
-      if (modoFisica !== 'completa' && modoFisica !== 'sim') {
-        const selecionadaParcial = escolherConsole(parcial.filter(p => plataformasFiltro.includes(p)), [], acervo);
-        if (selecionadaParcial) return { ...selecionadaParcial, tipoMidia: 'download' };
-        const selecionadaIncerta = escolherConsole(incerta.filter(p => plataformasFiltro.includes(p)), [], acervo);
-        if (selecionadaIncerta) return { ...selecionadaIncerta, tipoMidia: 'incerta' };
+  // Sugestão focada em Nintendo primeiro (mídia física completa só Nintendo; se Key Card/digital, indica digital Nintendo),
+  // e se o jogo não existir em nenhum console da Nintendo, sugere PC (digital). Nunca sugere mídia física de PlayStation/Xbox.
+  function sugestaoOndeJogar(item, plataformasFiltro = [], modoFisica = '', acervo = '') {
+    const modo = modoFisica === 'sim' ? 'completa' : (modoFisica || '');
+    const fisNint = item.fisicaNintendo || [];
+    const downNint = item.downloadNintendo || [];
+    const incNint = item.incertaNintendo || [];
+    const todasNint = item.consolesNintendo || [];
+
+    if (todasNint.length && acervo !== 'pc') {
+      if (modo === 'download') {
+        const escolha = escolherNintendo(downNint, plataformasFiltro);
+        return escolha ? { ...escolha, formato: 'download', tipoMidia: 'download' } : null;
       }
+      if (modo === 'incerta') {
+        const escolha = escolherNintendo(incNint, plataformasFiltro);
+        return escolha ? { ...escolha, formato: 'incerta', tipoMidia: 'incerta' } : null;
+      }
+      if (modo === 'nao') {
+        const escolha = escolherNintendo(todasNint, plataformasFiltro);
+        return escolha ? { ...escolha, formato: 'digital', tipoMidia: 'digital' } : null;
+      }
+      // Se há mídia física completa em console Nintendo (e não é só mídia antiga sem PT-BR quando PT-BR está ativo)
+      const escolhaCompleta = escolherNintendo(fisNint, plataformasFiltro);
+      if (escolhaCompleta) {
+        return { ...escolhaCompleta, formato: 'fisica', tipoMidia: 'completa' };
+      }
+      if (modo === 'completa') return null;
+
+      if (downNint.length) {
+        const escolhaDown = escolherNintendo(downNint, plataformasFiltro);
+        if (escolhaDown) {
+          return { ...escolhaDown, formato: modo === 'qualquer' ? 'download' : 'digital', tipoMidia: 'download' };
+        }
+      }
+      if (incNint.length) {
+        const escolhaInc = escolherNintendo(incNint, plataformasFiltro);
+        if (escolhaInc) {
+          return { ...escolhaInc, formato: 'incerta', tipoMidia: 'incerta' };
+        }
+      }
+      if (modo === 'qualquer') return null;
+      const escolhaDig = escolherNintendo(todasNint, plataformasFiltro);
+      return escolhaDig ? { ...escolhaDig, formato: 'digital', tipoMidia: 'digital' } : null;
     }
-    const escolhaCompleta = escolherConsole(completa, plataformasFiltro, acervo);
-    if (escolhaCompleta) return { ...escolhaCompleta, tipoMidia: 'completa' };
-    if (modoFisica !== 'completa' && modoFisica !== 'sim') {
-      const escolhaParcial = escolherConsole(parcial, plataformasFiltro, acervo);
-      if (escolhaParcial) return { ...escolhaParcial, tipoMidia: 'download' };
-      const escolhaIncerta = escolherConsole(incerta, plataformasFiltro, acervo);
-      if (escolhaIncerta) return { ...escolhaIncerta, tipoMidia: 'incerta' };
+
+    // Não existe em nenhum console Nintendo -> sugere PC (sempre digital)
+    if (!todasNint.length && item.temPC && acervo !== 'nintendo' && (!modo || modo === 'nao')) {
+      const original = item.plataformas.find(p => PC_SET.has(p)) || 'Windows PC';
+      return { plataforma: 'PC', console: 'PC', original, formato: 'digital', tipoMidia: 'digital' };
     }
+
     return null;
+  }
+
+  // Compatibilidade com chamadas diretas para sugestão física (somente Nintendo)
+  function sugestaoFisicaBR(fisicaCompleta, plataformasFiltro = [], fisicaDownload = [], modoFisica = 'completa', acervo = '', fisicaIncerta = []) {
+    const completa = (Array.isArray(fisicaCompleta) ? fisicaCompleta : []).filter(c => CONSOLES_NINTENDO.has(c));
+    const parcial = (Array.isArray(fisicaDownload) ? fisicaDownload : []).filter(c => CONSOLES_NINTENDO.has(c));
+    const incerta = (Array.isArray(fisicaIncerta) ? fisicaIncerta : []).filter(c => CONSOLES_NINTENDO.has(c));
+    const item = {
+      fisicaNintendo: completa,
+      downloadNintendo: parcial,
+      incertaNintendo: incerta,
+      consolesNintendo: [...new Set([...completa, ...parcial, ...incerta])],
+      temPC: false,
+      plataformas: [],
+    };
+    return sugestaoOndeJogar(item, plataformasFiltro, modoFisica || 'completa', acervo);
   }
 
   function indexar(jogos) {
@@ -144,11 +153,22 @@
       const fisicaTodas = [...new Set([...fisica, ...fisicaDownload, ...fisicaIncerta])].sort(alfabeto.compare);
       const generos = juntar('generos'), empresas = juntar('empresas');
       const plataformas = [...new Set([...juntar('plataformas'), ...fisicaTodas])].sort(alfabeto.compare);
+      const consolesNintendo = plataformas.filter(c => CONSOLES_NINTENDO.has(c));
+      const fisicaNintendo = fisica.filter(c => CONSOLES_NINTENDO.has(c));
+      const downloadNintendo = fisicaDownload.filter(c => CONSOLES_NINTENDO.has(c));
+      const incertaNintendo = fisicaIncerta.filter(c => CONSOLES_NINTENDO.has(c));
+      const fisicaNintendoTodas = [...new Set([...fisicaNintendo, ...downloadNintendo, ...incertaNintendo])].sort(alfabeto.compare);
+      const temNintendo = consolesNintendo.length > 0;
+      const temPC = plataformas.some(p => PC_SET.has(p));
       const ptbr = versoes.some(v => v.ptbr === 'dublagem')
         ? 'dublagem'
         : (versoes.some(v => v.ptbr === 'legenda') ? 'legenda' : '');
       const fisicaSemPtbr = versoes.some(v => Boolean(v.fisicaSemPtbr));
-      const sugestaoBR = sugestaoFisicaBR(fisica, [], fisicaDownload, 'qualquer', '', fisicaIncerta);
+      const baseItem = {
+        plataformas, consolesNintendo, fisicaNintendo, downloadNintendo, incertaNintendo,
+        fisicaNintendoTodas, temNintendo, temPC,
+      };
+      const sugestaoBR = sugestaoOndeJogar(baseItem, [], '', 'nintendo_pc');
       const nomes = versoes.flatMap(v => [v.titulo + ' ' + v.ano, ...(v.incluidas || []).map(e => e.titulo)]).map(normalizar);
       const anos = versoes.map(v => Number(v.ano)).filter(a => a > 0);
       const anoInicial = anos.length ? Math.min(...anos) : null;
@@ -156,18 +176,22 @@
       const extrasTexto = [
         ptbr === 'dublagem' ? 'dublado dublagem legendado legenda ptbr pt-br portugues' : '',
         ptbr === 'legenda' ? 'legendado legenda ptbr pt-br portugues' : '',
-        fisica.length ? 'midia fisica completa fisico disco cartucho' : '',
-        fisicaDownload.length ? 'midia fisica key card game-key download codigo' : '',
-        fisicaIncerta.length ? 'midia fisica formato nao confirmado' : '',
+        fisicaNintendo.length ? 'midia fisica completa fisico cartucho nintendo' : '',
+        downloadNintendo.length ? 'midia fisica key card game-key download codigo nintendo' : '',
+        incertaNintendo.length ? 'midia fisica formato nao confirmado' : '',
         sugestaoBR ? sugestaoBR.plataforma + ' ' + sugestaoBR.console : '',
       ];
       const outros = normalizar([...generos, ...generos.map(generoPt), ...plataformas,
         ...plataformas.map(p => siglas[p] || ''), ...empresas, ...extrasTexto].join(' '));
       const principal = normalizar(jogo.titulo + ' ' + jogo.ano);
       const numeroEdicoes = versoes.reduce((s, v) => s + 1 + (v.incluidas?.length || 0), 0);
-      return { jogo, generos, plataformas, empresas, fisica, fisicaDownload, fisicaIncerta, fisicaTodas, fisicaSemPtbr, ptbr, sugestaoBR,
+      return {
+        jogo, generos, plataformas, empresas, fisica, fisicaDownload, fisicaIncerta, fisicaTodas,
+        consolesNintendo, fisicaNintendo, downloadNintendo, incertaNintendo, fisicaNintendoTodas,
+        temNintendo, temPC, fisicaSemPtbr, ptbr, sugestaoBR,
         anoInicial, anoFinal, numeroEdicoes, nomes, principal, outros,
-        texto: nomes.join(' ') + ' ' + outros, estudios: normalizar(empresas.join(' ')) };
+        texto: nomes.join(' ') + ' ' + outros, estudios: normalizar(empresas.join(' ')),
+      };
     });
   }
 
@@ -204,31 +228,35 @@
 
   function plataformasAlvo(item, modoFisica, acervo = '') {
     let base = item.plataformas;
-    if (modoFisica === 'completa' || modoFisica === 'sim') base = item.fisica;
-    else if (modoFisica === 'qualquer') base = item.fisicaTodas;
-    else if (modoFisica === 'download') base = item.fisicaDownload;
-    else if (modoFisica === 'incerta') base = item.fisicaIncerta;
-    else if (acervo) base = item.fisicaTodas;
-    if (acervo === 'meus') return base.filter(c => MEUS_CONSOLES_FISICOS.has(c));
+    if (modoFisica === 'completa' || modoFisica === 'sim') base = item.fisicaNintendo;
+    else if (modoFisica === 'qualquer') base = item.fisicaNintendoTodas;
+    else if (modoFisica === 'download') base = item.downloadNintendo;
+    else if (modoFisica === 'incerta') base = item.incertaNintendo;
+
     if (acervo === 'nintendo') return base.filter(c => CONSOLES_NINTENDO.has(c));
+    if (acervo === 'pc') return item.temNintendo ? [] : base.filter(c => PC_SET.has(c));
+    if (acervo === 'nintendo_pc') return base.filter(c => CONSOLES_NINTENDO.has(c) || PC_SET.has(c));
     return base;
   }
 
   function selecionar(catalogo, f) {
     const palavras = termos(f.q), estudio = termos(f.empresa);
     const modoFisica = f.fisica === 'sim' ? 'completa' : (f.fisica || '');
-    const acervo = f.acervo || '';
+    const acervo = f.acervo === 'meus' ? 'nintendo_pc' : (f.acervo || '');
     const tem = (opcoes, valores) => !opcoes.length || opcoes.some(v => valores.includes(v));
     const resultados = catalogo.filter(item => {
       const { jogo, anoInicial } = item;
       const platsAlvo = plataformasAlvo(item, modoFisica, acervo);
-      const passaAcervo = !acervo || platsAlvo.length > 0;
+      const passaAcervo = !acervo ||
+        (acervo === 'nintendo_pc' && (item.temNintendo || item.temPC)) ||
+        (acervo === 'nintendo' && item.temNintendo) ||
+        (acervo === 'pc' && !item.temNintendo && item.temPC);
       const passaFisica = !modoFisica ||
-        (modoFisica === 'completa' && item.fisica.length > 0 && (!f.ptbr || !item.fisicaSemPtbr)) ||
-        (modoFisica === 'qualquer' && item.fisicaTodas.length > 0 && (!f.ptbr || !item.fisicaSemPtbr || item.fisicaDownload.length > 0)) ||
-        (modoFisica === 'download' && item.fisicaDownload.length > 0) ||
-        (modoFisica === 'incerta' && item.fisicaIncerta.length > 0) ||
-        (modoFisica === 'nao' && item.fisicaTodas.length === 0);
+        (modoFisica === 'completa' && item.fisicaNintendo.length > 0 && (!f.ptbr || !item.fisicaSemPtbr)) ||
+        (modoFisica === 'qualquer' && item.fisicaNintendoTodas.length > 0 && (!f.ptbr || !item.fisicaSemPtbr || item.downloadNintendo.length > 0)) ||
+        (modoFisica === 'download' && item.downloadNintendo.length > 0) ||
+        (modoFisica === 'incerta' && item.incertaNintendo.length > 0) ||
+        (modoFisica === 'nao' && item.fisicaNintendoTodas.length === 0);
 
       return (!f.q.trim() || (palavras.length && contem(item.texto, palavras))) &&
         contem(item.estudios, estudio) && tem(f.genero, item.generos) && tem(f.plataforma, platsAlvo) &&
@@ -252,7 +280,7 @@
 
   function contagens(catalogo, f, dimensao) {
     const modoFisica = f.fisica === 'sim' ? 'completa' : (f.fisica || '');
-    const acervo = f.acervo || '';
+    const acervo = f.acervo === 'meus' ? 'nintendo_pc' : (f.acervo || '');
     const mapa = new Map();
     const candidatos = selecionar(catalogo, { ...f, [dimensao]: [], ordem: 'nota' });
     for (const item of candidatos) {
@@ -262,7 +290,10 @@
     return mapa;
   }
 
-  const api = { indexar, selecionar, abrirEdicoes, generoPt, contagens, sugestaoFisicaBR, contarPlataformas, plataformasPorTamanho };
+  const api = {
+    indexar, selecionar, abrirEdicoes, generoPt, contagens,
+    sugestaoOndeJogar, sugestaoFisicaBR, contarPlataformas, plataformasPorTamanho,
+  };
   if (typeof module !== 'undefined') module.exports = api;
   else root.Catalogo = api;
 })(this);

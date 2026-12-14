@@ -130,6 +130,8 @@ button:hover { border-color: var(--acento); }
 .selo-compra .seta { color: var(--suave); }
 .selo-download { border-color: #7d6237; color: #e6c68a; }
 .selo-download .selo-console { color: #f2cf8d; }
+.selo-digital .selo-console, .selo-pc strong { color: var(--agua); }
+.selo-pc { border-color: #3f5750; }
 .selo-aviso { border-color: #635338; color: #d5be93; background: transparent; font-size: 0.72rem; }
 #alternar[aria-expanded="true"] { border-color: var(--acento); color: var(--acento); }
 @media (max-width: 640px) {

@@ -3,7 +3,7 @@ const Filtros = (() => {
   const simples = ['q', 'ordem', 'empresa', 'top', 'de', 'ate', 'nota', 'votos', 'confianca', 'ptbr', 'fisica', 'acervo', 'tipo'];
   const multiplos = { genero: 'Gêneros', plataforma: 'Plataformas' };
   const controle = nome => id(nome === 'q' ? 'busca' : nome);
-  const padroes = { ordem: 'nota', confianca: '5', ptbr: 'legenda', fisica: 'completa' };
+  const padroes = { ordem: 'nota', confianca: '5', ptbr: 'legenda', acervo: 'nintendo_pc' };
   const inicial = nome => padroes[nome] || '';
   const vazio = nome => nome === 'ordem' ? 'nota' : '';
   const selecionados = nome => [...id(nome).querySelectorAll('input:checked')].map(e => e.value);
@@ -43,6 +43,7 @@ const Filtros = (() => {
       const base = usarPadrao ? inicial(nome) : vazio(nome);
       let valor = parametros.has(nome) ? parametros.get(nome) : base;
       if (nome === 'fisica' && valor === 'sim') valor = 'completa';
+      if (nome === 'acervo' && valor === 'meus') valor = 'nintendo_pc';
       campo.value = campo.maxLength > 0 ? valor.slice(0, campo.maxLength) : valor;
       if (nome === 'ordem' && !campo.value) campo.value = 'nota';
     }

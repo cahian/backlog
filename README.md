@@ -1,32 +1,34 @@
-# Top Backloggd
+# Top Backloggd · Nintendo
 
-Ranking independente com notas, votos e capas da comunidade. [Abrir o ranking](https://cahian.github.io/backlog/)
+[Abrir o ranking](https://cahian.github.io/backlog/) · [Minha Gamelist e Wishlist](https://cahian.github.io/gamelist/)
 
-## Dados e classificação
+O site mostra os **1.000 jogos Nintendo mais bem avaliados** no Backloggd. Mantém a métrica Top Rated: reúne as fichas da mesma obra, calcula a média ponderada pelas avaliações e ordena pela nota sem arredondar. Depois de filtrar os grupos com alguma plataforma Nintendo identificada, a página exibe os mil primeiros. Remakes substanciais seguem como jogos próprios; ports e remasterizações entram com o original.
 
-A coleta de 6 de dezembro de 2026 identificou 1.795 fichas distintas nas primeiras 30 páginas da lista pública Mais bem avaliados e consultou 109 fichas complementares de edições relacionadas. Reunimos as edições e ordenamos as médias ponderadas antes de selecionar os 1.000 jogos. A cobertura se limita às fichas identificadas no recorte. [Ranking da fonte](https://backloggd.com/games/lib/rating/)
+## Origem e recorte
 
-- Cada ficha independente contribui uma vez com a sua média e seu número de avaliações. O jogo unificado recebe a soma dos votos e a média ponderada, calculada antes do arredondamento. Uma edição cujos votos a fonte já inclui na ficha principal aparece identificada nos detalhes e pode ser encontrada pela busca. Uma pessoa pode avaliar mais de uma ficha independente.
-- Ports, remasters e edições expandidas entram com o original. Remakes substanciais e capítulos com conteúdo distinto têm fichas próprias. DLCs avulsos, mods, ferramentas, atualizações avulsas e coletâneas de jogos distintos ficam fora. [Equivalências revisadas](scripts/edicoes.json)
-- A classificação usa a nota ponderada e a ordem alfabética em empates exatos. A confiança mede o volume de votos relativo à mediana de até dez vizinhos de cada lado no Top 1.000. Cresce linearmente de 0% a 50% até a mediana e logaritmicamente até 100% na maior proporção observada. A busca e o tamanho da lista preservam as posições e os índices globais.
-- Gêneros, plataformas e estúdios ou empresas vêm das fichas das edições. O filtro de ano e a ordenação por lançamento usam o primeiro ano conhecido entre as edições incluídas. As capas são exibidas a partir do [IGDB](https://www.igdb.com/).
+A base global preserva as 1.795 fichas distintas coletadas nas primeiras 30 páginas de [Backloggd Top Rated](https://backloggd.com/games/lib/rating/) em 6 de dezembro de 2026 e 109 fichas complementares de edições relacionadas. Para ampliar a cobertura Nintendo, acrescentamos 1.200 posições da lista Top Rated filtrada por Nintendo Switch, consultada em 14 de dezembro de 2026. A união produz 2.256 fichas de origem e 1.190 grupos com plataforma Nintendo; a nota ponderada dessa união escolhe o Top 1.000 mostrado.
 
-## Explorar o Top 1.000
+Cada ficha independente contribui uma vez com sua nota e número de avaliações. O grupo recebe a soma dos votos e a média ponderada, calculada antes do arredondamento. Quando a fonte já inclui uma edição na ficha principal, ela aparece identificada nos detalhes e não é somada de novo. Uma pessoa pode ter avaliado mais de uma ficha.
 
-A busca aceita títulos, edições, anos, gêneros, empresas, idioma em português e nomes ou siglas de plataformas. Os filtros permitem combinar gênero, plataforma, empresa, intervalo de anos, nota, votos, confiança, idioma PT-BR (legenda ou dublagem), onde jogar (Nintendo ou PC, apenas Nintendo, apenas PC ou qualquer plataforma), mídia física na Nintendo (distinguindo jogo completo no cartucho/disco, Game-Key Cards, códigos na caixa e formatos não confirmados), tipo de ficha e posição geral. Por padrão, a página abre filtrando confiança mínima de 5%, ao menos legenda em PT-BR e jogos disponíveis na Nintendo ou no PC (sem remover os demais da base). A recomendação prioriza sempre a Nintendo — sugerindo mídia física apenas quando há edição completa na Nintendo — e cai para PC (digital) quando o jogo não está em nenhum console da Nintendo. Dentro de uma mesma lista de gêneros ou plataformas, qualquer opção marcada é suficiente. A lista de plataformas aparece ordenada do maior catálogo para o menor, e a contagem ao lado de cada opção considera os outros filtros ativos.
+Ports, remasters e edições expandidas entram com o original. Remakes substanciais e capítulos com conteúdo distinto têm fichas próprias. DLCs avulsos, mods, ferramentas, atualizações avulsas e coletâneas de jogos distintos ficam fora. [Equivalências revisadas](scripts/edicoes.json).
 
-## Classificação da mídia
+O ranking usa a nota ponderada e a ordem alfabética em empates exatos. A confiança compara votos com a mediana de até dez vizinhos de cada lado no Top 1.000. As posições de origem são mantidas nos dados; busca, filtros e ordenação não mudam a classificação geral.
 
-No Switch 2, Game-Key Card exige baixar o jogo completo e não conta como jogo completo no cartão, conforme a [Nintendo](https://en-americas-support.nintendo.com/app/answers/detail/a_id/68415/~/nintendo-switch-2-game-key-card-overview). Conferimos os formatos dos jogos nas listas de [Game-Key Cards confirmados](https://www.nintendolife.com/guides/every-nintendo-switch-2-game-key-card-release) e de [cartuchos com o jogo completo](https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart). Códigos na caixa, discos ou cartões que não permitem jogar o jogo base sem baixar conteúdo essencial entram no filtro “Edição que exige download ou código”. Patches opcionais e códigos de DLC não removem um jogo da categoria completa quando o jogo base está na mídia. Edições físicas anunciadas sem informação confiável sobre o conteúdo ficam na categoria de formato não confirmado. “Sem edição física confirmada” indica que as fontes consultadas não identificaram uma edição física para aquele jogo. Para discos de PlayStation e Xbox, usamos testes por plataforma e edição do [Does It Play?](https://www.doesitplay.org/methodology).
+## Console, mídia e compras
 
-A ordenação pode seguir a nota, o volume de votos, a confiança, o ano ou o título. A posição ao lado da capa mostra a classificação geral por nota em todas as visualizações. O endereço preserva a seleção. [Exemplo com aventuras de PlayStation 2 ordenadas por votos](https://cahian.github.io/backlog/?genero=Adventure&plataforma=PlayStation+2&ordem=votos)
+A recomendação prioriza a edição Nintendo mais atual identificada. Jogos de Switch 1 recebem recomendação para Switch 2 por retrocompatibilidade, com aviso para conferir cada título na [lista oficial de compatibilidade da Nintendo](https://www.nintendo.com/pt-br/gaming-systems/switch-2/transfer-guide/compatible-games/). A lista contém exceções e jogos parcialmente compatíveis.
 
-## Reproduzir o ranking
+O status físico distingue **cartucho/disco completo**, **mídia física que exige download**, **formato físico a confirmar** e **mídia física não confirmada**. Game-Key Cards não contêm o jogo completo e exigem download, segundo a [Nintendo](https://pt-americas-support.nintendo.com/app/answers/detail/a_id/69920/p/1095). Status desconhecido não é apresentado como digital. Os links abrem a categoria da [loja Nintendo](https://www.nintendo.com/pt-br/store/games/), buscas na Amazon e no Mercado Livre; preço e estoque dependem das lojas.
 
-O arquivo de origem contém as fichas da lista, fichas complementares e as edições que a fonte contabiliza junto ao jogo principal. O importador também aceita o CSV histórico. [Recorte utilizado](dados/recorte.json)
+A lista pública esconde grupos sem console Nintendo identificado. Os registros continuam em `data.json`; para incluí-los novamente, altere `apenasNintendo` para `false` em [rank.js](rank.js). A [Gamelist](https://cahian.github.io/gamelist/) usa o catálogo compartilhado para ligar jogos, consoles e status de mídia.
+
+## Gerar os dados
+
+O recorte global está em [dados/recorte.json](dados/recorte.json); o reforço Nintendo está em [dados/recorte-nintendo-switch.json](dados/recorte-nintendo-switch.json). Gere os dados do site e o catálogo compartilhado assim:
 
 ```sh
-python3 scripts/importar.py dados/recorte.json
-node --test
-python3 -B -m unittest discover -s scripts
+python3 scripts/importar.py dados/recorte.json --nintendo dados/recorte-nintendo-switch.json
+python3 scripts/exportar_nintendo.py
 ```
+
+`data.json` mantém todas as fichas de origem, inclusive as que a interface oculta. `nintendo-catalog.js` contém os grupos Nintendo e os metadados compartilhados com a Gamelist. O importador aceita também o CSV histórico.

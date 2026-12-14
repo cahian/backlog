@@ -209,13 +209,34 @@ def agrupar_edicoes(grupos, registros):
     return {slug: raiz(slug) for slug in representantes.keys() | representantes.values()}
 
 
-def ler_recorte(arquivo):
+def ler_recorte(arquivo, nintendo_arquivo=None):
     recorte = json.loads(arquivo.read_text(encoding="utf-8"))
-    registros = recorte["dados"]
+    dados = recorte["dados"]
     total = recorte["total"]
-    if total != len(registros):
-        raise ValueError(f"Recorte incompleto: {len(registros)} de {total} entradas")
-    registros = [*registros, *recorte.get("complementares", [])]
+    if total != len(dados):
+        raise ValueError(f"Recorte incompleto: {len(dados)} de {total} entradas")
+    registros = [*dados, *recorte.get("complementares", [])]
+    fonte_nintendo = None
+    if nintendo_arquivo:
+        fonte_nintendo = json.loads(nintendo_arquivo.read_text(encoding="utf-8"))
+        posicoes = {
+            slug_do_jogo(jogo["url"]): jogo["posicao"]
+            for jogo in fonte_nintendo.get("posicoes", [])
+        }
+        por_slug_origem = {slug_do_jogo(jogo["url"]): jogo for jogo in registros}
+        for slug, posicao in posicoes.items():
+            jogo = por_slug_origem.get(slug)
+            if not jogo:
+                continue
+            jogo["posNintendoFonte"] = posicao
+            jogo["plataformas"] = sorted(set(jogo.get("plataformas", [])) | {"Nintendo Switch"})
+        existentes = set(por_slug_origem)
+        for jogo in fonte_nintendo.get("dados", []):
+            slug = slug_do_jogo(jogo["url"])
+            if slug in existentes:
+                continue
+            registros.append(jogo)
+            existentes.add(slug)
     excluidas = fichas_excluidas(registros)
     jogos = []
     slugs = set()
@@ -241,6 +262,8 @@ def ler_recorte(arquivo):
             "url": urljoin(ORIGEM, registro["url"]),
             "capa": capa,
             "posFonte": i + 1 if i < total else None,
+            **({"posNintendoFonte": registro["posNintendoFonte"]} if registro.get("posNintendoFonte") else {}),
+            **({"backloggdId": registro["backloggdId"]} if registro.get("backloggdId") else {}),
             **{k: registro[k] for k in ("generos", "plataformas", "empresas") if registro.get(k)},
             **({"remake": True} if any(r["tipo"] == "A remake of" for r in registro["relations"]) else {}),
         })
@@ -253,13 +276,22 @@ def ler_recorte(arquivo):
         slugs.add(alias)
         if base:
             base.setdefault("incluidas", []).append({"titulo": edicao["titulo"], "url": urljoin(ORIGEM, edicao["url"])})
-    return jogos, registros, {"titulo": "Backloggd", "url": f"{ORIGEM}/games/lib/rating/", "data": recorte["data"]}, total, recorte.get("limite")
+    fonte = {"titulo": "Backloggd · Top Rated", "url": f"{ORIGEM}/games/lib/rating/", "data": recorte["data"]}
+    if fonte_nintendo:
+        fonte["reforcoNintendo"] = {
+            "titulo": fonte_nintendo.get("fonte", "Backloggd Top Rated filtrado por Nintendo Switch"),
+            "url": fonte_nintendo["url"],
+            "data": fonte_nintendo["data"],
+            "posicoesColetadas": fonte_nintendo.get("posicoesColetadas", len(fonte_nintendo.get("posicoes", []))),
+            "fichasDetalhadas": len(fonte_nintendo.get("dados", [])),
+        }
+    return jogos, registros, fonte, total, recorte.get("limite")
 
 
-def importar(arquivo, top):
+def importar(arquivo, top, nintendo_arquivo=None):
     grupos = json.loads((PROJETO / "scripts" / "edicoes.json").read_text(encoding="utf-8"))
     if arquivo.suffix == ".json":
-        jogos, registros, fonte, total, limite = ler_recorte(arquivo)
+        jogos, registros, fonte, total, limite = ler_recorte(arquivo, nintendo_arquivo)
     else:
         jogos = ler_jogos(arquivo)
         registros = []
@@ -270,16 +302,23 @@ def importar(arquivo, top):
 
     jogos.sort(key=lambda j: (-j["nota"], j["titulo"].casefold(), j["url"]))
     if registros:
-        candidatos = [j for j in jogos if j["posFonte"] is not None][:top]
+        if nintendo_arquivo and top is None:
+            # Conserva também as fichas fora do Top 1.000 para poder reexibi-las
+            # alterando o filtro programático da página.
+            recorte = jogos
+            candidatos = jogos
+        else:
+            candidatos = [j for j in jogos if j["posFonte"] is not None][:top]
         def familia(url):
             slug = slug_do_jogo(url)
             return por_slug.get(slug, slug)
 
-        familias = {familia(j["url"]) for j in candidatos}
-        if top is None:
-            familias.update(familia(j["edicaoDe"]) for j in registros[:total] if j.get("edicaoDe"))
-        adicionais = [j for j in jogos if j["posFonte"] is None and familia(j["url"]) in familias]
-        recorte = candidatos + adicionais
+        if not (nintendo_arquivo and top is None):
+            familias = {familia(j["url"]) for j in candidatos}
+            if top is None:
+                familias.update(familia(j["edicaoDe"]) for j in registros[:total] if j.get("edicaoDe"))
+            adicionais = [j for j in jogos if j["posFonte"] is None and familia(j["url"]) in familias]
+            recorte = candidatos + adicionais
     else:
         recorte = jogos[:top if top is not None else 400]
     metadados_br_path = PROJETO / "scripts" / "metadados_br.json"
@@ -318,12 +357,13 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("arquivo", type=Path)
     parser.add_argument("--top", type=int)
+    parser.add_argument("--nintendo", type=Path, help="Recorte complementar do Top Rated filtrado por Nintendo")
     parser.add_argument("--saida", type=Path, default=PROJETO / "data.json")
     args = parser.parse_args()
     if args.top is not None and args.top <= 0:
         parser.error("--top deve ser maior que zero")
     try:
-        dados = importar(args.arquivo, args.top)
+        dados = importar(args.arquivo, args.top, args.nintendo)
     except (OSError, ValueError) as erro:
         parser.exit(1, f"{erro}\n")
     args.saida.write_text(json.dumps(dados, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

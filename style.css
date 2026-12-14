@@ -21,6 +21,8 @@ a:hover, summary:hover { color: var(--acento); }
 header.wrap { padding-block: clamp(1.7rem, 4.4vw, 3.4rem) 1.4rem; }
 .fonte, .intro, .metodo, #cont, .creditos, .ano { color: var(--suave); }
 .fonte { margin: 0 0 0.45rem; font-size: 0.82rem; }
+.sites { margin: 0.45rem 0 0.8rem; font-size: 0.88rem; }
+.sites a { color: var(--agua); }
 h1 { margin: 0; color: var(--acento); font-size: clamp(2.7rem, 8vw, 4.65rem); line-height: 1.04; letter-spacing: -0.065em; }
 .intro { max-width: 60ch; margin: 0.8rem 0; }
 .metodo { max-width: 68ch; font-size: 0.88rem; }
@@ -133,6 +135,9 @@ button:hover { border-color: var(--acento); }
 .selo-digital .selo-console, .selo-pc strong { color: var(--agua); }
 .selo-pc { border-color: #3f5750; }
 .selo-aviso { border-color: #635338; color: #d5be93; background: transparent; font-size: 0.72rem; }
+.links-compra { display: flex; flex-wrap: wrap; gap: 0.35rem; margin: 0.3rem 0; }
+.selo-loja { color: var(--agua); text-decoration: none; }
+.selo-loja:hover { border-color: var(--acento); color: var(--acento); }
 #alternar[aria-expanded="true"] { border-color: var(--acento); color: var(--acento); }
 @media (max-width: 640px) {
   .controles { display: grid; grid-template-columns: 1fr auto; gap: 0.4rem; }

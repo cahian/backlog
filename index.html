@@ -3,29 +3,30 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Explore mil jogos do Backloggd por nota, gênero, plataforma, estúdio, ano e volume de votos.">
+  <meta name="description" content="Top 1.000 Backloggd de jogos disponíveis em consoles Nintendo, com formato físico e links de compra.">
   <meta name="theme-color" content="#111716">
-  <title>Top Backloggd · Ranking de jogos</title>
+  <title>Top Backloggd · Nintendo</title>
   <link rel="preconnect" href="https://images.igdb.com">
-  <link rel="stylesheet" href="style.css?v=15">
-  <script src="rank.js?v=15" defer></script>
-  <script src="catalogo.js?v=15" defer></script>
-  <script src="filtros.js?v=15" defer></script>
-  <script src="app.js?v=15" defer></script>
+  <link rel="stylesheet" href="style.css?v=16">
+  <script src="rank.js?v=16" defer></script>
+  <script src="catalogo.js?v=16" defer></script>
+  <script src="filtros.js?v=16" defer></script>
+  <script src="app.js?v=16" defer></script>
 </head>
 <body id="inicio">
   <a class="pular" href="#ranking">Pular para o ranking</a>
   <header class="wrap">
     <p class="fonte" id="fonte" hidden>Dados de <span id="mes"></span> · <a id="origem">Backloggd</a></p>
-    <h1>Top Backloggd</h1>
-    <p class="intro">Os <span id="total-principal">1.000</span> jogos mais bem avaliados do recorte. Cada edição contribui de acordo com o número de votos que recebeu.</p>
+    <nav class="sites" aria-label="Seus sites de jogos"><a href="https://cahian.github.io/gamelist/">Minha Wishlist e Backlog</a></nav>
+    <h1>Top Backloggd · Nintendo</h1>
+    <p class="intro">Os <span id="total-principal">1.000</span> jogos mais bem avaliados no Backloggd entre os que têm lançamento identificado em um console Nintendo. A edição mais atual disponível recebe prioridade, com formato físico e links de compra quando encontrados.</p>
     <details class="metodo">
       <summary>Como o ranking funciona</summary>
       <p id="escopo"></p>
       <p>Somamos os votos das fichas independentes. Quando o Backloggd já inclui uma edição na ficha principal, usamos esse total uma única vez. Multiplicamos a nota de cada ficha pelos seus votos e dividimos a soma pelo total de votos do jogo. Uma pessoa pode avaliar mais de uma ficha. A ficha mais votada fornece o título e a capa.</p>
       <p>Ordenamos pela média com toda a precisão disponível e usamos a ordem alfabética em empates exatos. Exibimos a nota com duas casas decimais. Remakes que recriam o jogo têm ficha própria. Ports e remasterizações entram com o original. DLCs, mods, ferramentas e coletâneas de jogos distintos ficam de fora.</p>
       <p>A confiança mede o volume relativo de votos. Comparamos cada jogo com a mediana de até dez vizinhos acima e dez abaixo no Top 1.000. A posição ao lado da capa é sempre a classificação geral por nota, inclusive ao filtrar ou ordenar.</p>
-      <p>Gêneros, plataformas e empresas reúnem os dados das edições incluídas. O ano usado nos filtros e na ordenação é o da edição mais antiga encontrada para o jogo. Por padrão, o ranking abre filtrado para jogos com confiança mínima de 5%, ao menos legenda em PT-BR e disponíveis na Nintendo ou no PC (sem remover os demais da base). A recomendação prioriza sempre a Nintendo — sugerindo mídia física apenas quando há cartucho ou disco completo na Nintendo (sem Game-Key Card ou download obrigatório) — e cai para PC (digital) quando o jogo não está em nenhum console da Nintendo.</p>
+      <p>Gêneros, plataformas e empresas reúnem os dados das edições incluídas. O ano usado nos filtros e na ordenação é o da edição mais antiga encontrada para o jogo. O catálogo público contém 1.000 jogos com plataforma Nintendo identificada. As fichas fora desse recorte continuam em <code>data.json</code>; altere <code>Rank.apenasNintendo</code> em <code>rank.js</code> para mostrá-las. Jogos de Nintendo Switch recebem prioridade para jogar no Switch 2 por retrocompatibilidade, mas a própria Nintendo recomenda confirmar cada título antes da compra. Cartucho completo, cartão de acesso/download, formato não confirmado e mídia não confirmada aparecem como estados separados. Os links de compra abrem buscas por título e plataforma; preço e estoque são definidos pela loja.</p>
       <p id="cobertura"></p>
       <dl class="escala">
         <div><dt>0%</dt><dd>Zero votos</dd></div>
@@ -64,10 +65,10 @@
         <label>Votos mínimos<input id="votos" type="number" min="0" step="1" placeholder="Qualquer volume"></label>
         <label>Confiança mínima (%)<input id="confianca" type="number" min="0" max="100" step="any" placeholder="0 a 100"></label>
         <label>Idioma PT-BR<select id="ptbr"><option value="">Qualquer idioma</option><option value="legenda">Legenda ou dublagem PT-BR</option><option value="dublagem">Dublagem PT-BR</option></select></label>
-        <label>Onde jogar<select id="acervo"><option value="">Qualquer plataforma</option><option value="nintendo_pc" data-chip="Nintendo ou PC">Nintendo ou PC</option><option value="nintendo" data-chip="Apenas Nintendo">Apenas Nintendo</option><option value="pc" data-chip="Só PC (sem Nintendo)">Apenas PC (fora da Nintendo)</option></select></label>
-        <label>Mídia física (Nintendo)<select id="fisica"><option value="">Qualquer mídia (física ou digital)</option><option value="completa" data-chip="Mídia física completa (Nintendo)">Mídia física completa (Nintendo)</option><option value="qualquer" data-chip="Qualquer mídia física (Nintendo)">Qualquer mídia física Nintendo (inclui download/código)</option><option value="download" data-chip="Nintendo c/ download ou Key Card">Nintendo c/ download ou Key Card</option><option value="incerta" data-chip="Formato Nintendo não confirmado">Formato físico Nintendo não confirmado</option><option value="nao" data-chip="Sem mídia física Nintendo">Sem mídia física na Nintendo (digital)</option></select></label>
+        <label>Onde jogar<select id="acervo"><option value="">Todos os consoles Nintendo</option><option value="nintendo" data-chip="Nintendo">Somente consoles Nintendo</option></select></label>
+        <label>Mídia física<select id="fisica"><option value="">Qualquer status</option><option value="completa" data-chip="Cartucho completo">Cartucho/disco completo</option><option value="qualquer" data-chip="Qualquer edição física">Qualquer edição física</option><option value="download" data-chip="Físico exige download">Cartão/código que exige download</option><option value="incerta" data-chip="Formato físico a confirmar">Formato físico a confirmar</option><option value="nao" data-chip="Mídia física não confirmada">Sem mídia física identificada</option></select></label>
         <label>Tipo de ficha<select id="tipo"><option value="">Qualquer ficha</option><option value="edicoes">Edições reunidas</option><option value="remake">Remakes</option></select></label>
-        <p class="dica">Dentro de gênero ou plataforma, basta uma opção corresponder. Os demais filtros se combinam.</p>
+        <p class="dica">Dentro de gênero ou plataforma, basta uma opção corresponder. Os demais filtros se combinam. “Sem mídia física identificada” quer dizer que as fontes ainda não confirmaram uma edição.</p>
         <button id="ver-resultados" type="button">Ver resultados</button>
       </section>
     </div>
@@ -92,6 +93,7 @@
         <div class="ano"></div>
         <h2><a class="titulo"></a></h2>
         <div class="selos" hidden></div>
+        <div class="links-compra" hidden></div>
         <details class="metadados" hidden><summary>Ficha técnica</summary><dl></dl></details>
       </div>
       <div class="amostra">

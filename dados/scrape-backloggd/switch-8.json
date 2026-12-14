@@ -1,0 +1,482 @@
+[
+  {
+    "index": 0,
+    "id": "186104",
+    "title": "Even if Tempest",
+    "url": "/games/even-if-tempest/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4p9j.jpg",
+    "score": 3.9
+  },
+  {
+    "index": 1,
+    "id": "144022",
+    "title": "Sifu",
+    "url": "/games/sifu/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4h5s.jpg",
+    "score": 3.89
+  },
+  {
+    "index": 2,
+    "id": "252768",
+    "title": "Angeline Era",
+    "url": "/games/angeline-era/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9x1s.jpg",
+    "score": 3.89
+  },
+  {
+    "index": 3,
+    "id": "299593",
+    "title": "Promise Mascot Agency",
+    "url": "/games/promise-mascot-agency/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8u8y.jpg",
+    "score": 3.89
+  },
+  {
+    "index": 4,
+    "id": "59858",
+    "title": "Lethal League Blaze",
+    "url": "/games/lethal-league-blaze/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2toi.jpg",
+    "score": 3.89
+  },
+  {
+    "index": 5,
+    "id": "152399",
+    "title": "Danganronpa: Trigger Happy Havoc - Anniversary Edition",
+    "url": "/games/danganronpa-trigger-happy-havoc-anniversary-edition/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3a20.jpg",
+    "score": 3.89
+  },
+  {
+    "index": 6,
+    "id": "278326",
+    "title": "Beyond Good & Evil: 20th Anniversary Edition",
+    "url": "/games/beyond-good-and-evil-20th-anniversary-edition/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8eda.jpg",
+    "score": 3.89
+  },
+  {
+    "index": 7,
+    "id": "121369",
+    "title": "Under Night In-Birth Exe:Late[cl-r]",
+    "url": "/games/under-night-in-birth-exe-late-cl-r/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co25f8.jpg",
+    "score": 3.89
+  },
+  {
+    "index": 8,
+    "id": "7342",
+    "title": "Inside",
+    "url": "/games/inside/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2fca.jpg",
+    "score": 3.89
+  },
+  {
+    "index": 9,
+    "id": "1516",
+    "title": "Pokémon LeafGreen Version",
+    "url": "/games/pokemon-leafgreen-version/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1zip.jpg",
+    "score": 3.89
+  },
+  {
+    "index": 10,
+    "id": "113107",
+    "title": "Sayonara Wild Hearts",
+    "url": "/games/sayonara-wild-hearts/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2gx1.jpg",
+    "score": 3.89
+  },
+  {
+    "index": 11,
+    "id": "158984",
+    "title": "Final Fantasy V",
+    "url": "/games/final-fantasy-v--2/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6pld.jpg",
+    "score": 3.88
+  },
+  {
+    "index": 12,
+    "id": "142909",
+    "title": "Bowser's Fury",
+    "url": "/games/bowsers-fury/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2pbe.jpg",
+    "score": 3.88
+  },
+  {
+    "index": 13,
+    "id": "23851",
+    "title": "Wandersong",
+    "url": "/games/wandersong/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1oey.jpg",
+    "score": 3.88
+  },
+  {
+    "index": 14,
+    "id": "216692",
+    "title": "Tenebris Somnia",
+    "url": "/games/tenebris-somnia/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codc2n.jpg",
+    "score": 3.88
+  },
+  {
+    "index": 15,
+    "id": "135451",
+    "title": "Crash Bandicoot: Warped",
+    "url": "/games/crash-bandicoot-warped--1/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob8xi.jpg",
+    "score": 3.88
+  },
+  {
+    "index": 16,
+    "id": "164867",
+    "title": "Dredge",
+    "url": "/games/dredge/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9kyk.jpg",
+    "score": 3.88
+  },
+  {
+    "index": 17,
+    "id": "253010",
+    "title": "Apollo Justice: Ace Attorney",
+    "url": "/games/apollo-justice-ace-attorney--1/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob7u9.jpg",
+    "score": 3.88
+  },
+  {
+    "index": 18,
+    "id": "324784",
+    "title": "And Roger",
+    "url": "/games/and-roger/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co94k9.jpg",
+    "score": 3.88
+  },
+  {
+    "index": 19,
+    "id": "4843",
+    "title": "Kingdom Come: Deliverance",
+    "url": "/games/kingdom-come-deliverance/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4aqi.jpg",
+    "score": 3.88
+  },
+  {
+    "index": 20,
+    "id": "50199",
+    "title": "Metro: Last Light Redux",
+    "url": "/games/metro-last-light-redux/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coar10.jpg",
+    "score": 3.88
+  },
+  {
+    "index": 21,
+    "id": "3097",
+    "title": "The Walking Dead: Season Two",
+    "url": "/games/the-walking-dead-season-two/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2k36.jpg",
+    "score": 3.88
+  },
+  {
+    "index": 22,
+    "id": "1262",
+    "title": "South Park: The Stick of Truth",
+    "url": "/games/south-park-the-stick-of-truth/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1v8x.jpg",
+    "score": 3.88
+  },
+  {
+    "index": 23,
+    "id": "26940",
+    "title": "The Banner Saga 3",
+    "url": "/games/the-banner-saga-3/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1rcv.jpg",
+    "score": 3.88
+  },
+  {
+    "index": 24,
+    "id": "120278",
+    "title": "Hatsune Miku: Project Diva Mega Mix",
+    "url": "/games/hatsune-miku-project-diva-mega-mix/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa4vr.jpg",
+    "score": 3.88
+  },
+  {
+    "index": 25,
+    "id": "358526",
+    "title": "Once Upon a Katamari",
+    "url": "/games/once-upon-a-katamari--1/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaxcx.jpg",
+    "score": 3.88
+  },
+  {
+    "index": 26,
+    "id": "71628",
+    "title": "The Messenger",
+    "url": "/games/the-messenger/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob1th.jpg",
+    "score": 3.88
+  },
+  {
+    "index": 27,
+    "id": "1814",
+    "title": "Dragon Quest III: The Seeds of Salvation",
+    "url": "/games/dragon-quest-iii-the-seeds-of-salvation/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1xaj.jpg",
+    "score": 3.88
+  },
+  {
+    "index": 28,
+    "id": "152267",
+    "title": "Tinykin",
+    "url": "/games/tinykin/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co554t.jpg",
+    "score": 3.88
+  },
+  {
+    "index": 29,
+    "id": "204627",
+    "title": "Cocoon",
+    "url": "/games/cocoon/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4v2z.jpg",
+    "score": 3.88
+  },
+  {
+    "index": 30,
+    "id": "59227",
+    "title": "Jimmy and the Pulsating Mass",
+    "url": "/games/jimmy-and-the-pulsating-mass/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocsy9.jpg",
+    "score": 3.88
+  },
+  {
+    "index": 31,
+    "id": "210515",
+    "title": "WitchSpring R",
+    "url": "/games/witchspring-r/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co62ot.jpg",
+    "score": 3.87
+  },
+  {
+    "index": 32,
+    "id": "308052",
+    "title": "Emio: The Smiling Man - Famicom Detective Club",
+    "url": "/games/emio-the-smiling-man-famicom-detective-club--1/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8ixy.jpg",
+    "score": 3.87
+  },
+  {
+    "index": 33,
+    "id": "263903",
+    "title": "Arco",
+    "url": "/games/arco/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8um5.jpg",
+    "score": 3.87
+  },
+  {
+    "index": 34,
+    "id": "1673",
+    "title": "DoDonPachi Saidaioujou",
+    "url": "/games/dodonpachi-saidaioujou/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2pxp.jpg",
+    "score": 3.87
+  },
+  {
+    "index": 35,
+    "id": "27867",
+    "title": "Unavowed",
+    "url": "/games/unavowed/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1qv2.jpg",
+    "score": 3.87
+  },
+  {
+    "index": 36,
+    "id": "252445",
+    "title": "Mullet Madjack",
+    "url": "/games/mullet-madjack/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6m1h.jpg",
+    "score": 3.87
+  },
+  {
+    "index": 37,
+    "id": "232700",
+    "title": "Ys Memoire: The Oath in Felghana",
+    "url": "/games/ys-memoire-the-oath-in-felghana/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobl5n.jpg",
+    "score": 3.87
+  },
+  {
+    "index": 38,
+    "id": "127816",
+    "title": "Paradise Killer",
+    "url": "/games/paradise-killer/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9910.jpg",
+    "score": 3.87
+  },
+  {
+    "index": 39,
+    "id": "14761",
+    "title": "Rain World",
+    "url": "/games/rain-world/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co24pm.jpg",
+    "score": 3.87
+  },
+  {
+    "index": 40,
+    "id": "27117",
+    "title": "Into the Breach",
+    "url": "/games/into-the-breach/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2gjp.jpg",
+    "score": 3.87
+  },
+  {
+    "index": 41,
+    "id": "119278",
+    "title": "Small Saga",
+    "url": "/games/small-saga/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5bph.jpg",
+    "score": 3.87
+  },
+  {
+    "index": 42,
+    "id": "320",
+    "title": "S.T.A.L.K.E.R.: Shadow of Chernobyl",
+    "url": "/games/s-t-a-l-k-e-r-shadow-of-chernobyl/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa4s4.jpg",
+    "score": 3.87
+  },
+  {
+    "index": 43,
+    "id": "211624",
+    "title": "Escape from Ever After",
+    "url": "/games/escape-from-ever-after/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc4qv.jpg",
+    "score": 3.87
+  },
+  {
+    "index": 44,
+    "id": "266692",
+    "title": "Stray Children",
+    "url": "/games/stray-children/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobndw.jpg",
+    "score": 3.87
+  },
+  {
+    "index": 45,
+    "id": "306143",
+    "title": "Donkey Kong Country Returns HD",
+    "url": "/games/donkey-kong-country-returns-hd/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob9sh.jpg",
+    "score": 3.87
+  },
+  {
+    "index": 46,
+    "id": "191404",
+    "title": "Chrono Cross: The Radical Dreamers Edition",
+    "url": "/games/chrono-cross-the-radical-dreamers-edition/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4mw1.jpg",
+    "score": 3.87
+  },
+  {
+    "index": 47,
+    "id": "161552",
+    "title": "Frog Detective 3: Corruption at Cowboy County",
+    "url": "/games/frog-detective-3-corruption-at-cowboy-county/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6p9m.jpg",
+    "score": 3.86
+  },
+  {
+    "index": 48,
+    "id": "152359",
+    "title": "Danganronpa: Decadence",
+    "url": "/games/danganronpa-decadence/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob82e.jpg",
+    "score": 3.86
+  },
+  {
+    "index": 49,
+    "id": "332273",
+    "title": "Monster Train 2",
+    "url": "/games/monster-train-2/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coab4k.jpg",
+    "score": 3.86
+  },
+  {
+    "index": 50,
+    "id": "20880",
+    "title": "Castle Crashers Remastered",
+    "url": "/games/castle-crashers-remastered/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co527d.jpg",
+    "score": 3.86
+  },
+  {
+    "index": 51,
+    "id": "94969",
+    "title": "Mark of the Ninja: Remastered",
+    "url": "/games/mark-of-the-ninja-remastered/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob89e.jpg",
+    "score": 3.86
+  },
+  {
+    "index": 52,
+    "id": "132083",
+    "title": "Everhood",
+    "url": "/games/everhood/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co47m2.jpg",
+    "score": 3.86
+  },
+  {
+    "index": 53,
+    "id": "113431",
+    "title": "Ys IX: Monstrum Nox",
+    "url": "/games/ys-ix-monstrum-nox/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2ate.jpg",
+    "score": 3.86
+  },
+  {
+    "index": 54,
+    "id": "180149",
+    "title": "Snufkin: Melody of Moominvalley",
+    "url": "/games/snufkin-melody-of-moominvalley/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8o05.jpg",
+    "score": 3.86
+  },
+  {
+    "index": 55,
+    "id": "152183",
+    "title": "Please Be Happy",
+    "url": "/games/please-be-happy/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8owm.jpg",
+    "score": 3.86
+  },
+  {
+    "index": 56,
+    "id": "87683",
+    "title": "Spyro Reignited Trilogy",
+    "url": "/games/spyro-reignited-trilogy/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobaat.jpg",
+    "score": 3.86
+  },
+  {
+    "index": 57,
+    "id": "107262",
+    "title": "Streets of Rage 4",
+    "url": "/games/streets-of-rage-4/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2dru.jpg",
+    "score": 3.86
+  },
+  {
+    "index": 58,
+    "id": "120551",
+    "title": "Digimon Story Cyber Sleuth: Complete Edition",
+    "url": "/games/digimon-story-cyber-sleuth-complete-edition/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coar93.jpg",
+    "score": 3.86
+  },
+  {
+    "index": 59,
+    "id": "27870",
+    "title": "We Know the Devil",
+    "url": "/games/we-know-the-devil/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3n2z.jpg",
+    "score": 3.86
+  }
+]

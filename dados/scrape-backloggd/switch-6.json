@@ -1,0 +1,482 @@
+[
+  {
+    "index": 0,
+    "id": "133227",
+    "title": "Patrick's Parabox",
+    "url": "/games/patricks-parabox/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2obc.jpg",
+    "score": 3.99
+  },
+  {
+    "index": 1,
+    "id": "228758",
+    "title": "Touhou Artificial Dream in Arcadia",
+    "url": "/games/touhou-artificial-dream-in-arcadia/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co75az.jpg",
+    "score": 3.99
+  },
+  {
+    "index": 2,
+    "id": "229176",
+    "title": "Ys X: Nordics",
+    "url": "/games/ys-x-nordics/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7s9q.jpg",
+    "score": 3.99
+  },
+  {
+    "index": 3,
+    "id": "306154",
+    "title": "Romancing SaGa 2: Revenge of the Seven",
+    "url": "/games/romancing-saga-2-revenge-of-the-seven/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8d8f.jpg",
+    "score": 3.99
+  },
+  {
+    "index": 4,
+    "id": "21062",
+    "title": "Sonic Mania",
+    "url": "/games/sonic-mania/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob1t0.jpg",
+    "score": 3.99
+  },
+  {
+    "index": 5,
+    "id": "2126",
+    "title": "Hotline Miami 2: Wrong Number",
+    "url": "/games/hotline-miami-2-wrong-number/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3wf6.jpg",
+    "score": 3.99
+  },
+  {
+    "index": 6,
+    "id": "318736",
+    "title": "Mini & Max",
+    "url": "/games/mini-and-max/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8zgb.jpg",
+    "score": 3.98
+  },
+  {
+    "index": 7,
+    "id": "125171",
+    "title": "Faith: The Unholy Trinity",
+    "url": "/games/faith-the-unholy-trinity/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5oyh.jpg",
+    "score": 3.98
+  },
+  {
+    "index": 8,
+    "id": "8682",
+    "title": "Grim Fandango Remastered",
+    "url": "/games/grim-fandango-remastered/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co27pj.jpg",
+    "score": 3.98
+  },
+  {
+    "index": 9,
+    "id": "229339",
+    "title": "Super Mario 3D World",
+    "url": "/games/super-mario-3d-world--1/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob8wh.jpg",
+    "score": 3.98
+  },
+  {
+    "index": 10,
+    "id": "18197",
+    "title": "Azure Striker Gunvolt 2",
+    "url": "/games/azure-striker-gunvolt-2/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1n1o.jpg",
+    "score": 3.98
+  },
+  {
+    "index": 11,
+    "id": "252476",
+    "title": "Prince of Persia: The Lost Crown",
+    "url": "/games/prince-of-persia-the-lost-crown/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6lli.jpg",
+    "score": 3.98
+  },
+  {
+    "index": 12,
+    "id": "117266",
+    "title": "Chicory: A Colorful Tale",
+    "url": "/games/chicory-a-colorful-tale/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coayhk.jpg",
+    "score": 3.98
+  },
+  {
+    "index": 13,
+    "id": "117271",
+    "title": "Chained Echoes",
+    "url": "/games/chained-echoes/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co544u.jpg",
+    "score": 3.98
+  },
+  {
+    "index": 14,
+    "id": "9694",
+    "title": "Danganronpa 2: Goodbye Despair",
+    "url": "/games/danganronpa-2-goodbye-despair/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2h6j.jpg",
+    "score": 3.98
+  },
+  {
+    "index": 15,
+    "id": "116851",
+    "title": "Smile For Me",
+    "url": "/games/smile-for-me/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co41or.jpg",
+    "score": 3.98
+  },
+  {
+    "index": 16,
+    "id": "51524",
+    "title": "The Walking Dead: The Final Season",
+    "url": "/games/the-walking-dead-the-final-season/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1v9y.jpg",
+    "score": 3.98
+  },
+  {
+    "index": 17,
+    "id": "315317",
+    "title": "Castlevania: Order of Ecclesia",
+    "url": "/games/castlevania-order-of-ecclesia--1/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob9ko.jpg",
+    "score": 3.98
+  },
+  {
+    "index": 18,
+    "id": "247082",
+    "title": "Great God Grove",
+    "url": "/games/great-god-grove/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8100.jpg",
+    "score": 3.97
+  },
+  {
+    "index": 19,
+    "id": "126008",
+    "title": "Labyrinth of Galleria: The Moon Society",
+    "url": "/games/labyrinth-of-galleria-the-moon-society/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co68ur.jpg",
+    "score": 3.97
+  },
+  {
+    "index": 20,
+    "id": "154784",
+    "title": "Blue Reflection: Second Light",
+    "url": "/games/blue-reflection-second-light/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3ww1.jpg",
+    "score": 3.97
+  },
+  {
+    "index": 21,
+    "id": "9254",
+    "title": "Subnautica",
+    "url": "/games/subnautica/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa938.jpg",
+    "score": 3.97
+  },
+  {
+    "index": 22,
+    "id": "315315",
+    "title": "Castlevania: Portrait of Ruin",
+    "url": "/games/castlevania-portrait-of-ruin--1/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod724.jpg",
+    "score": 3.97
+  },
+  {
+    "index": 23,
+    "id": "326638",
+    "title": "Off",
+    "url": "/games/off--1/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co99gb.jpg",
+    "score": 3.97
+  },
+  {
+    "index": 24,
+    "id": "8864",
+    "title": "Shadowrun: Dragonfall - Director's Cut",
+    "url": "/games/shadowrun-dragonfall-directors-cut/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co90ym.jpg",
+    "score": 3.97
+  },
+  {
+    "index": 25,
+    "id": "56433",
+    "title": "ESP Ra.De. Psi",
+    "url": "/games/esp-ra-dot-de-psi/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2ho8.jpg",
+    "score": 3.97
+  },
+  {
+    "index": 26,
+    "id": "28512",
+    "title": "Risk of Rain 2",
+    "url": "/games/risk-of-rain-2/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaavb.jpg",
+    "score": 3.97
+  },
+  {
+    "index": 27,
+    "id": "143623",
+    "title": "The Caligula Effect 2",
+    "url": "/games/the-caligula-effect-2/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4wid.jpg",
+    "score": 3.96
+  },
+  {
+    "index": 28,
+    "id": "334239",
+    "title": "Absolum",
+    "url": "/games/absolum/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coatin.jpg",
+    "score": 3.96
+  },
+  {
+    "index": 29,
+    "id": "165247",
+    "title": "Quake",
+    "url": "/games/quake--1/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9bga.jpg",
+    "score": 3.96
+  },
+  {
+    "index": 30,
+    "id": "2272",
+    "title": "No More Heroes",
+    "url": "/games/no-more-heroes/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobloo.jpg",
+    "score": 3.96
+  },
+  {
+    "index": 31,
+    "id": "4754",
+    "title": "Alien: Isolation",
+    "url": "/games/alien-isolation/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1vzu.jpg",
+    "score": 3.96
+  },
+  {
+    "index": 32,
+    "id": "33967",
+    "title": "Higurashi When They Cry Hou: Ch.1 Onikakushi",
+    "url": "/games/higurashi-when-they-cry-hou-ch-dot-1-onikakushi/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6fyo.jpg",
+    "score": 3.96
+  },
+  {
+    "index": 33,
+    "id": "8288",
+    "title": "The Banner Saga 2",
+    "url": "/games/the-banner-saga-2/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co27ai.jpg",
+    "score": 3.96
+  },
+  {
+    "index": 34,
+    "id": "236670",
+    "title": "Xenoblade Chronicles 3: Expansion Pass",
+    "url": "/games/xenoblade-chronicles-3-expansion-pass--1/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co65ab.jpg",
+    "score": 3.95
+  },
+  {
+    "index": 35,
+    "id": "7386",
+    "title": "The Talos Principle",
+    "url": "/games/the-talos-principle/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1rb5.jpg",
+    "score": 3.95
+  },
+  {
+    "index": 36,
+    "id": "229245",
+    "title": "Super Mario 64",
+    "url": "/games/super-mario-64--2/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5wv6.jpg",
+    "score": 3.95
+  },
+  {
+    "index": 37,
+    "id": "19455",
+    "title": "Final Fantasy XII: The Zodiac Age",
+    "url": "/games/final-fantasy-xii-the-zodiac-age/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2g6o.jpg",
+    "score": 3.95
+  },
+  {
+    "index": 38,
+    "id": "305074",
+    "title": "Squeakross: Home Squeak Home",
+    "url": "/games/squeakross-home-squeak-home/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8brg.jpg",
+    "score": 3.95
+  },
+  {
+    "index": 39,
+    "id": "250621",
+    "title": "Neva",
+    "url": "/games/neva/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8x5c.jpg",
+    "score": 3.94
+  },
+  {
+    "index": 40,
+    "id": "334968",
+    "title": "Tetris: The Grand Master 4 - Absolute Eye",
+    "url": "/games/tetris-the-grand-master-4-absolute-eye/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9ime.jpg",
+    "score": 3.94
+  },
+  {
+    "index": 41,
+    "id": "500",
+    "title": "Batman: Arkham Asylum",
+    "url": "/games/batman-arkham-asylum/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1voj.jpg",
+    "score": 3.94
+  },
+  {
+    "index": 42,
+    "id": "133887",
+    "title": "Tony Hawk's Pro Skater 1+2",
+    "url": "/games/tony-hawks-pro-skater-1-plus-2/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co25u7.jpg",
+    "score": 3.94
+  },
+  {
+    "index": 43,
+    "id": "25260",
+    "title": "Dusk",
+    "url": "/games/dusk/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4b39.jpg",
+    "score": 3.94
+  },
+  {
+    "index": 44,
+    "id": "106534",
+    "title": "Gravity Circuit",
+    "url": "/games/gravity-circuit/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co54xb.jpg",
+    "score": 3.94
+  },
+  {
+    "index": 45,
+    "id": "122748",
+    "title": "Atelier Ayesha: The Alchemist of Dusk DX",
+    "url": "/games/atelier-ayesha-the-alchemist-of-dusk-dx/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co210l.jpg",
+    "score": 3.94
+  },
+  {
+    "index": 46,
+    "id": "26766",
+    "title": "Xenoblade Chronicles 2",
+    "url": "/games/xenoblade-chronicles-2/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob8r2.jpg",
+    "score": 3.94
+  },
+  {
+    "index": 47,
+    "id": "145058",
+    "title": "Blaster Master Zero III",
+    "url": "/games/blaster-master-zero-iii/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob891.jpg",
+    "score": 3.94
+  },
+  {
+    "index": 48,
+    "id": "122749",
+    "title": "Atelier Escha & Logy: Alchemists of the Dusk Sky DX",
+    "url": "/games/atelier-escha-and-logy-alchemists-of-the-dusk-sky-dx/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1wdq.jpg",
+    "score": 3.94
+  },
+  {
+    "index": 49,
+    "id": "314431",
+    "title": "Wilmot Works It Out",
+    "url": "/games/wilmot-works-it-out/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8pqb.jpg",
+    "score": 3.94
+  },
+  {
+    "index": 50,
+    "id": "37034",
+    "title": "The Elder Scrolls V: Skyrim",
+    "url": "/games/the-elder-scrolls-v-skyrim--1/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1ybo.jpg",
+    "score": 3.94
+  },
+  {
+    "index": 51,
+    "id": "26951",
+    "title": "Pillars of Eternity II: Deadfire",
+    "url": "/games/pillars-of-eternity-ii-deadfire/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2wuo.jpg",
+    "score": 3.94
+  },
+  {
+    "index": 52,
+    "id": "94970",
+    "title": "Lumines Remastered",
+    "url": "/games/lumines-remastered/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co26qs.jpg",
+    "score": 3.94
+  },
+  {
+    "index": 53,
+    "id": "191407",
+    "title": "Live A Live",
+    "url": "/games/live-a-live--1/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob9qs.jpg",
+    "score": 3.94
+  },
+  {
+    "index": 54,
+    "id": "266382",
+    "title": "Football Manager 2024",
+    "url": "/games/football-manager-2024/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co73z1.jpg",
+    "score": 3.94
+  },
+  {
+    "index": 55,
+    "id": "228528",
+    "title": "Bayonetta Origins: Cereza and the Lost Demon",
+    "url": "/games/bayonetta-origins-cereza-and-the-lost-demon/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5vch.jpg",
+    "score": 3.94
+  },
+  {
+    "index": 56,
+    "id": "165206",
+    "title": "Doom",
+    "url": "/games/doom--4/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3m5h.jpg",
+    "score": 3.94
+  },
+  {
+    "index": 57,
+    "id": "8214",
+    "title": "Cave Story+",
+    "url": "/games/cave-story-plus--1/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2380.jpg",
+    "score": 3.94
+  },
+  {
+    "index": 58,
+    "id": "142803",
+    "title": "Diablo II: Resurrected",
+    "url": "/games/diablo-ii-resurrected/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3gbk.jpg",
+    "score": 3.93
+  },
+  {
+    "index": 59,
+    "id": "263910",
+    "title": "Higurashi no Naku Koro ni: Saikoroshi-hen",
+    "url": "/games/higurashi-no-naku-koro-ni-saikoroshi-hen/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co703q.jpg",
+    "score": 3.93
+  }
+]

@@ -1,0 +1,482 @@
+[
+  {
+    "index": 0,
+    "id": "360075",
+    "title": "Well Dweller",
+    "url": "/games/well-dweller/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa8qh.jpg",
+    "score": 4.04
+  },
+  {
+    "index": 1,
+    "id": "337026",
+    "title": "Story of Seasons: Grand Bazaar",
+    "url": "/games/story-of-seasons-grand-bazaar/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9l0h.jpg",
+    "score": 4.04
+  },
+  {
+    "index": 2,
+    "id": "113119",
+    "title": "The Stanley Parable: Ultra Deluxe",
+    "url": "/games/the-stanley-parable-ultra-deluxe/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4p71.jpg",
+    "score": 4.04
+  },
+  {
+    "index": 3,
+    "id": "254329",
+    "title": "Batman: Arkham Trilogy",
+    "url": "/games/batman-arkham-trilogy/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co92bj.jpg",
+    "score": 4.04
+  },
+  {
+    "index": 4,
+    "id": "144569",
+    "title": "Sanabi",
+    "url": "/games/sanabi/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co56gu.jpg",
+    "score": 4.04
+  },
+  {
+    "index": 5,
+    "id": "116753",
+    "title": "A Short Hike",
+    "url": "/games/a-short-hike/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6e83.jpg",
+    "score": 4.04
+  },
+  {
+    "index": 6,
+    "id": "41595",
+    "title": "BioShock Infinite: The Complete Edition",
+    "url": "/games/bioshock-infinite-the-complete-edition/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co50k0.jpg",
+    "score": 4.04
+  },
+  {
+    "index": 7,
+    "id": "313161",
+    "title": "Doom",
+    "url": "/games/doom--12/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8no8.jpg",
+    "score": 4.04
+  },
+  {
+    "index": 8,
+    "id": "135301",
+    "title": "Mad Rat Dead",
+    "url": "/games/mad-rat-dead/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2k1i.jpg",
+    "score": 4.03
+  },
+  {
+    "index": 9,
+    "id": "7444",
+    "title": "Shovel Knight",
+    "url": "/games/shovel-knight/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobaa7.jpg",
+    "score": 4.03
+  },
+  {
+    "index": 10,
+    "id": "254334",
+    "title": "Pikmin 1",
+    "url": "/games/pikmin-1/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coba9i.jpg",
+    "score": 4.03
+  },
+  {
+    "index": 11,
+    "id": "104971",
+    "title": "AI: The Somnium Files",
+    "url": "/games/ai-the-somnium-files/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobbvz.jpg",
+    "score": 4.03
+  },
+  {
+    "index": 12,
+    "id": "35282",
+    "title": "CrossCode",
+    "url": "/games/crosscode/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co28wy.jpg",
+    "score": 4.03
+  },
+  {
+    "index": 13,
+    "id": "41829",
+    "title": "The Legend of Zelda: Breath of the Wild - Expansion Pass",
+    "url": "/games/the-legend-of-zelda-breath-of-the-wild-expansion-pass/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa24j.jpg",
+    "score": 4.03
+  },
+  {
+    "index": 14,
+    "id": "10148",
+    "title": "Night in the Woods",
+    "url": "/games/night-in-the-woods/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4ovg.jpg",
+    "score": 4.03
+  },
+  {
+    "index": 15,
+    "id": "212758",
+    "title": "Kingdom Hearts Final Mix",
+    "url": "/games/kingdom-hearts-final-mix--1/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8m1o.jpg",
+    "score": 4.03
+  },
+  {
+    "index": 16,
+    "id": "358535",
+    "title": "Octopath Traveler 0",
+    "url": "/games/octopath-traveler-0/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa7is.jpg",
+    "score": 4.03
+  },
+  {
+    "index": 17,
+    "id": "152242",
+    "title": "A Plague Tale: Requiem",
+    "url": "/games/a-plague-tale-requiem/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5pwb.jpg",
+    "score": 4.03
+  },
+  {
+    "index": 18,
+    "id": "260087",
+    "title": "Under Night In-Birth II Sys:Celes",
+    "url": "/games/under-night-in-birth-ii-sys-celes/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6w3y.jpg",
+    "score": 4.03
+  },
+  {
+    "index": 19,
+    "id": "81143",
+    "title": "The World Ends with You: Final Remix",
+    "url": "/games/the-world-ends-with-you-final-remix/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1n68.jpg",
+    "score": 4.03
+  },
+  {
+    "index": 20,
+    "id": "76244",
+    "title": "The Great Ace Attorney: Adventures",
+    "url": "/games/the-great-ace-attorney-adventures--1/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob9st.jpg",
+    "score": 4.02
+  },
+  {
+    "index": 21,
+    "id": "104890",
+    "title": "Anodyne 2: Return to Dust",
+    "url": "/games/anodyne-2-return-to-dust/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa2ux.jpg",
+    "score": 4.02
+  },
+  {
+    "index": 22,
+    "id": "7605",
+    "title": "S.T.A.L.K.E.R.: Call of Pripyat",
+    "url": "/games/s-dot-t-a-dot-l-k-dot-e-r-dot-call-of-pripyat/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa4r9.jpg",
+    "score": 4.02
+  },
+  {
+    "index": 23,
+    "id": "140395",
+    "title": "Crimzon Clover: World EXplosion",
+    "url": "/games/crimzon-clover-world-explosion/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2t5y.jpg",
+    "score": 4.02
+  },
+  {
+    "index": 24,
+    "id": "147480",
+    "title": "Virche Evermore: ErroR:salvation",
+    "url": "/games/virche-evermore-error-salvation/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co81cq.jpg",
+    "score": 4.02
+  },
+  {
+    "index": 25,
+    "id": "1384",
+    "title": "Hotline Miami",
+    "url": "/games/hotline-miami/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1vqp.jpg",
+    "score": 4.02
+  },
+  {
+    "index": 26,
+    "id": "273522",
+    "title": "Crow Country",
+    "url": "/games/crow-country/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7ab9.jpg",
+    "score": 4.02
+  },
+  {
+    "index": 27,
+    "id": "206810",
+    "title": "Mega Man Battle Network Legacy Collection",
+    "url": "/games/mega-man-battle-network-legacy-collection/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6dr6.jpg",
+    "score": 4.02
+  },
+  {
+    "index": 28,
+    "id": "5025",
+    "title": "To the Moon",
+    "url": "/games/to-the-moon/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co25yv.jpg",
+    "score": 4.02
+  },
+  {
+    "index": 29,
+    "id": "152765",
+    "title": "Castlevania Advance Collection",
+    "url": "/games/castlevania-advance-collection/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob9xj.jpg",
+    "score": 4.02
+  },
+  {
+    "index": 30,
+    "id": "12634",
+    "title": "Collar x Malice",
+    "url": "/games/collar-x-malice/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co23mf.jpg",
+    "score": 4.02
+  },
+  {
+    "index": 31,
+    "id": "23733",
+    "title": "Tunic",
+    "url": "/games/tunic/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/td1t8kb33gyo8mvhl2pc.jpg",
+    "score": 4.02
+  },
+  {
+    "index": 32,
+    "id": "55198",
+    "title": "Kentucky Route Zero: TV Edition",
+    "url": "/games/kentucky-route-zero-tv-edition/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1xix.jpg",
+    "score": 4.01
+  },
+  {
+    "index": 33,
+    "id": "143612",
+    "title": "Neon White",
+    "url": "/games/neon-white/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2tgh.jpg",
+    "score": 4.01
+  },
+  {
+    "index": 34,
+    "id": "191761",
+    "title": "Minishoot' Adventures",
+    "url": "/games/minishoot-adventures/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7udo.jpg",
+    "score": 4.01
+  },
+  {
+    "index": 35,
+    "id": "11233",
+    "title": "What Remains of Edith Finch",
+    "url": "/games/what-remains-of-edith-finch/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1rbj.jpg",
+    "score": 4.01
+  },
+  {
+    "index": 36,
+    "id": "110039",
+    "title": "A Space for the Unbound",
+    "url": "/games/a-space-for-the-unbound/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co62kn.jpg",
+    "score": 4.01
+  },
+  {
+    "index": 37,
+    "id": "264410",
+    "title": "Mouthwashing",
+    "url": "/games/mouthwashing/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co70oi.jpg",
+    "score": 4.01
+  },
+  {
+    "index": 38,
+    "id": "121203",
+    "title": "Reverse Collapse: Code Name Bakery",
+    "url": "/games/reverse-collapse-code-name-bakery/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co60ty.jpg",
+    "score": 4.01
+  },
+  {
+    "index": 39,
+    "id": "147268",
+    "title": "Yuppie Psycho: Executive Edition",
+    "url": "/games/yuppie-psycho-executive-edition/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7gcm.jpg",
+    "score": 4.01
+  },
+  {
+    "index": 40,
+    "id": "126870",
+    "title": "The Drifter",
+    "url": "/games/the-drifter/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coabj2.jpg",
+    "score": 4.01
+  },
+  {
+    "index": 41,
+    "id": "279614",
+    "title": "The Rise of the Golden Idol",
+    "url": "/games/the-rise-of-the-golden-idol/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7h9f.jpg",
+    "score": 4.01
+  },
+  {
+    "index": 42,
+    "id": "26364",
+    "title": "The Binding of Isaac: Afterbirth+",
+    "url": "/games/the-binding-of-isaac-afterbirth-plus/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1to9.jpg",
+    "score": 4
+  },
+  {
+    "index": 43,
+    "id": "221823",
+    "title": "Assassin's Creed Brotherhood",
+    "url": "/games/assassins-creed-brotherhood--1/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5j8z.jpg",
+    "score": 4
+  },
+  {
+    "index": 44,
+    "id": "6705",
+    "title": "A Hat in Time",
+    "url": "/games/a-hat-in-time/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob1uc.jpg",
+    "score": 4
+  },
+  {
+    "index": 45,
+    "id": "11821",
+    "title": "Fran Bow",
+    "url": "/games/fran-bow/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8lrn.jpg",
+    "score": 4
+  },
+  {
+    "index": 46,
+    "id": "26564",
+    "title": "The Legend of Heroes: Trails of Cold Steel III",
+    "url": "/games/the-legend-of-heroes-trails-of-cold-steel-iii/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobb5w.jpg",
+    "score": 4
+  },
+  {
+    "index": 47,
+    "id": "318729",
+    "title": "Party House",
+    "url": "/games/party-house/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8xdm.jpg",
+    "score": 4
+  },
+  {
+    "index": 48,
+    "id": "51624",
+    "title": "Radiant Silvergun",
+    "url": "/games/radiant-silvergun--1/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7anl.jpg",
+    "score": 4
+  },
+  {
+    "index": 49,
+    "id": "153620",
+    "title": "Spark the Electric Jester 3",
+    "url": "/games/spark-the-electric-jester-3/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5ze8.jpg",
+    "score": 4
+  },
+  {
+    "index": 50,
+    "id": "19456",
+    "title": "Ori and the Blind Forest: Definitive Edition",
+    "url": "/games/ori-and-the-blind-forest-definitive-edition/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2s0m.jpg",
+    "score": 4
+  },
+  {
+    "index": 51,
+    "id": "191059",
+    "title": "Cyanotype Daydream: The Girl Who Dreamed the World",
+    "url": "/games/cyanotype-daydream-the-girl-who-dreamed-the-world/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocn0f.jpg",
+    "score": 3.99
+  },
+  {
+    "index": 52,
+    "id": "135913",
+    "title": "Shin Megami Tensei III: Nocturne - HD Remaster",
+    "url": "/games/shin-megami-tensei-iii-nocturne-hd-remaster/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa66z.jpg",
+    "score": 3.99
+  },
+  {
+    "index": 53,
+    "id": "96252",
+    "title": "Mega Man X: Legacy Collection",
+    "url": "/games/mega-man-x-legacy-collection/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2052.jpg",
+    "score": 3.99
+  },
+  {
+    "index": 54,
+    "id": "152271",
+    "title": "Citizen Sleeper",
+    "url": "/games/citizen-sleeper/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4zl5.jpg",
+    "score": 3.99
+  },
+  {
+    "index": 55,
+    "id": "1970",
+    "title": "Assassin's Creed IV Black Flag",
+    "url": "/games/assassins-creed-iv-black-flag/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4qfn.jpg",
+    "score": 3.99
+  },
+  {
+    "index": 56,
+    "id": "152048",
+    "title": "Garage: Bad Dream Adventure",
+    "url": "/games/garage-bad-dream-adventure--1/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9vq7.jpg",
+    "score": 3.99
+  },
+  {
+    "index": 57,
+    "id": "279337",
+    "title": "Bayonetta",
+    "url": "/games/bayonetta--2/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8ngp.jpg",
+    "score": 3.99
+  },
+  {
+    "index": 58,
+    "id": "17032",
+    "title": "Darkwood",
+    "url": "/games/darkwood/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co24nh.jpg",
+    "score": 3.99
+  },
+  {
+    "index": 59,
+    "id": "247578",
+    "title": "The Cosmic Wheel Sisterhood",
+    "url": "/games/the-cosmic-wheel-sisterhood/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6llx.jpg",
+    "score": 3.99
+  }
+]

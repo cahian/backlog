@@ -1,6 +1,8 @@
 (function (root) {
   const JANELA = 10;
   const alfabeto = new Intl.Collator('pt-BR');
+  // Altere para false para reexibir também as fichas fora do catálogo Nintendo.
+  const apenasNintendo = true;
 
   function mediana(votos) {
     const ordem = [...votos].sort((a, b) => a - b);
@@ -8,8 +10,8 @@
     return ordem.length % 2 ? ordem[meio] : (ordem[meio - 1] + ordem[meio]) / 2;
   }
 
-  function preparar(lista, limite) {
-    const ordenados = agrupar(lista)
+  function preparar(lista, limite, elegivel = null) {
+    const ordenados = agrupar(lista).filter(jogo => !elegivel || elegivel(jogo))
       .sort((a, b) => b.nota - a.nota || alfabeto.compare(a.titulo, b.titulo) || a.pos - b.pos)
       .slice(0, limite);
     const jogos = ordenados.map((jogo, i) => {
@@ -48,7 +50,7 @@
     });
   }
 
-  const api = { preparar };
+  const api = { preparar, apenasNintendo };
   if (typeof module !== 'undefined') module.exports = api;
   else root.Rank = api;
 })(this);

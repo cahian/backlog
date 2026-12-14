@@ -26,26 +26,31 @@
   const termos = texto => normalizar(texto).split(' ').filter(Boolean);
   const contem = (texto, palavras) => palavras.every(palavra => texto.includes(palavra));
 
-  // Prioridade Nintendo: Switch 2 > Switch > portáteis e consoles clássicos Nintendo
+  // Prioriza a edição Nintendo mais recente que foi identificada para o jogo.
   const CONSOLES_NINTENDO_ORDEM = [
     ['Nintendo Switch 2', 'Nintendo', 'Nintendo Switch 2'],
     ['Nintendo Switch', 'Nintendo', 'Nintendo Switch'],
-    ['Nintendo 3DS', 'Nintendo', 'Nintendo 3DS'],
     ['New Nintendo 3DS', 'Nintendo', 'New Nintendo 3DS'],
+    ['Nintendo 3DS', 'Nintendo', 'Nintendo 3DS'],
+    ['Nintendo DSi', 'Nintendo', 'Nintendo DSi'],
     ['Nintendo DS', 'Nintendo', 'Nintendo DS'],
-    ['Wii', 'Nintendo', 'Wii'],
     ['Wii U', 'Nintendo', 'Wii U'],
-    ['Game Boy Advance', 'Nintendo', 'Game Boy Advance'],
+    ['Wii', 'Nintendo', 'Wii'],
+    ['Pokemon Mini', 'Nintendo', 'Pokemon Mini'],
     ['Nintendo GameCube', 'Nintendo', 'GameCube'],
+    ['Game Boy Advance', 'Nintendo', 'Game Boy Advance'],
+    ['64DD', 'Nintendo', 'Nintendo 64DD'],
+    ['Game Boy Color', 'Nintendo', 'Game Boy Color'],
     ['Nintendo 64', 'Nintendo', 'Nintendo 64'],
+    ['Nintendo Virtual Boy', 'Nintendo', 'Virtual Boy'],
+    ['Satellaview', 'Nintendo', 'Satellaview'],
     ['Super Nintendo Entertainment System', 'Nintendo', 'SNES'],
     ['Super Famicom', 'Nintendo', 'Super Famicom'],
-    ['Nintendo Entertainment System', 'Nintendo', 'NES'],
-    ['Game Boy Color', 'Nintendo', 'Game Boy Color'],
     ['Game Boy', 'Nintendo', 'Game Boy'],
+    ['Family Computer Disk System', 'Nintendo', 'Famicom Disk System'],
+    ['Nintendo Entertainment System', 'Nintendo', 'NES'],
     ['Family Computer', 'Nintendo', 'Famicom'],
-    ['64DD', 'Nintendo', 'Nintendo 64DD'],
-    ['Satellaview', 'Nintendo', 'Satellaview'],
+    ['Game & Watch', 'Nintendo', 'Game & Watch'],
   ];
 
   const CONSOLES_NINTENDO = new Set(CONSOLES_NINTENDO_ORDEM.map(([original]) => original));
@@ -60,16 +65,28 @@
       const preferidas = new Set(plataformasFiltro);
       for (const [original, plataforma, consoleNome] of CONSOLES_NINTENDO_ORDEM) {
         if (disponiveis.has(original) && preferidas.has(original)) {
-          return { plataforma, console: consoleNome, original };
+          return escolhaNintendo(original, plataforma, consoleNome, disponiveis);
         }
       }
     }
     for (const [original, plataforma, consoleNome] of CONSOLES_NINTENDO_ORDEM) {
       if (disponiveis.has(original)) {
-        return { plataforma, console: consoleNome, original };
+        return escolhaNintendo(original, plataforma, consoleNome, disponiveis);
       }
     }
     return null;
+  }
+
+  function escolhaNintendo(original, plataforma, consoleNome, disponiveis) {
+    if (original === 'Nintendo Switch' && !disponiveis.has('Nintendo Switch 2')) {
+      return { plataforma, console: 'Nintendo Switch 2', original, retrocompativel: true };
+    }
+    return { plataforma, console: consoleNome, original, retrocompativel: false };
+  }
+
+  function temConsoleNintendo(jogo) {
+    const versoes = jogo.edicoes && jogo.edicoes.length ? jogo.edicoes : [jogo];
+    return versoes.some(versao => (versao.plataformas || []).some(plataforma => CONSOLES_NINTENDO.has(plataforma)));
   }
 
   // Sugestão focada em Nintendo primeiro (mídia física completa só Nintendo; se Key Card/digital, indica digital Nintendo),
@@ -82,40 +99,21 @@
     const todasNint = item.consolesNintendo || [];
 
     if (todasNint.length && acervo !== 'pc') {
-      if (modo === 'download') {
-        const escolha = escolherNintendo(downNint, plataformasFiltro);
-        return escolha ? { ...escolha, formato: 'download', tipoMidia: 'download' } : null;
-      }
-      if (modo === 'incerta') {
-        const escolha = escolherNintendo(incNint, plataformasFiltro);
-        return escolha ? { ...escolha, formato: 'incerta', tipoMidia: 'incerta' } : null;
-      }
-      if (modo === 'nao') {
-        const escolha = escolherNintendo(todasNint, plataformasFiltro);
-        return escolha ? { ...escolha, formato: 'digital', tipoMidia: 'digital' } : null;
-      }
-      // Se há mídia física completa em console Nintendo (e não é só mídia antiga sem PT-BR quando PT-BR está ativo)
-      const escolhaCompleta = escolherNintendo(fisNint, plataformasFiltro);
-      if (escolhaCompleta) {
-        return { ...escolhaCompleta, formato: 'fisica', tipoMidia: 'completa' };
-      }
-      if (modo === 'completa') return null;
-
-      if (downNint.length) {
-        const escolhaDown = escolherNintendo(downNint, plataformasFiltro);
-        if (escolhaDown) {
-          return { ...escolhaDown, formato: modo === 'qualquer' ? 'download' : 'digital', tipoMidia: 'download' };
-        }
-      }
-      if (incNint.length) {
-        const escolhaInc = escolherNintendo(incNint, plataformasFiltro);
-        if (escolhaInc) {
-          return { ...escolhaInc, formato: 'incerta', tipoMidia: 'incerta' };
-        }
-      }
-      if (modo === 'qualquer') return null;
-      const escolhaDig = escolherNintendo(todasNint, plataformasFiltro);
-      return escolhaDig ? { ...escolhaDig, formato: 'digital', tipoMidia: 'digital' } : null;
+      const disponiveis = modo === 'completa' ? fisNint
+        : modo === 'download' ? downNint
+          : modo === 'incerta' ? incNint
+            : todasNint;
+      const escolha = escolherNintendo(disponiveis, plataformasFiltro);
+      if (!escolha) return null;
+      const formato = modo === 'completa' ? 'fisica'
+        : modo === 'download' ? 'download'
+          : modo === 'incerta' ? 'incerta'
+            : fisNint.includes(escolha.original) ? 'fisica'
+              : downNint.includes(escolha.original) ? 'download'
+                : incNint.includes(escolha.original) ? 'incerta'
+                  : 'desconhecida';
+      if (modo === 'nao' && formato !== 'desconhecida') return null;
+      return { ...escolha, formato, tipoMidia: formato };
     }
 
     // Não existe em nenhum console Nintendo -> sugere PC (sempre digital)
@@ -292,7 +290,7 @@
 
   const api = {
     indexar, selecionar, abrirEdicoes, generoPt, contagens,
-    sugestaoOndeJogar, sugestaoFisicaBR, contarPlataformas, plataformasPorTamanho,
+    sugestaoOndeJogar, sugestaoFisicaBR, contarPlataformas, plataformasPorTamanho, temConsoleNintendo,
   };
   if (typeof module !== 'undefined') module.exports = api;
   else root.Catalogo = api;

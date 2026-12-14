@@ -1,0 +1,482 @@
+[
+  {
+    "index": 0,
+    "id": "76723",
+    "title": "Mega Man 11",
+    "url": "/games/mega-man-11/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1zyu.jpg",
+    "score": 3.69
+  },
+  {
+    "index": 1,
+    "id": "3732",
+    "title": "Pajama Sam 3: You Are What You Eat From Your Head to Your Feet",
+    "url": "/games/pajama-sam-3-you-are-what-you-eat-from-your-head-to-your-feet/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2ssr.jpg",
+    "score": 3.69
+  },
+  {
+    "index": 2,
+    "id": "318305",
+    "title": "Night Manor",
+    "url": "/games/night-manor/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8y70.jpg",
+    "score": 3.69
+  },
+  {
+    "index": 3,
+    "id": "128069",
+    "title": "Pokémon Mystery Dungeon: Rescue Team DX",
+    "url": "/games/pokemon-mystery-dungeon-rescue-team-dx/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobcnl.jpg",
+    "score": 3.69
+  },
+  {
+    "index": 4,
+    "id": "29842",
+    "title": "Spooky's Jump Scare Mansion: HD Renovation",
+    "url": "/games/spookys-jump-scare-mansion-hd-renovation/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1up6.jpg",
+    "score": 3.69
+  },
+  {
+    "index": 5,
+    "id": "217564",
+    "title": "Tales of Symphonia Remastered",
+    "url": "/games/tales-of-symphonia-remastered/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5ixr.jpg",
+    "score": 3.69
+  },
+  {
+    "index": 6,
+    "id": "122245",
+    "title": "Famicom Detective Club: The Girl Who Stands Behind",
+    "url": "/games/famicom-detective-club-the-girl-who-stands-behind/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co30dh.jpg",
+    "score": 3.69
+  },
+  {
+    "index": 7,
+    "id": "127255",
+    "title": "Yo-kai Watch 4++",
+    "url": "/games/yo-kai-watch-4-plus-plus/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6o1m.jpg",
+    "score": 3.69
+  },
+  {
+    "index": 8,
+    "id": "165816",
+    "title": "Monster Rancher 1 & 2 DX",
+    "url": "/games/monster-rancher-1-and-2-dx/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4a31.jpg",
+    "score": 3.69
+  },
+  {
+    "index": 9,
+    "id": "13621",
+    "title": "Manifold Garden",
+    "url": "/games/manifold-garden/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2ws9.jpg",
+    "score": 3.69
+  },
+  {
+    "index": 10,
+    "id": "189143",
+    "title": "Cattails: Wildwood Story",
+    "url": "/games/cattails-wildwood-story/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5ckw.jpg",
+    "score": 3.69
+  },
+  {
+    "index": 11,
+    "id": "224808",
+    "title": "Vividlope",
+    "url": "/games/vividlope/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5y94.jpg",
+    "score": 3.69
+  },
+  {
+    "index": 12,
+    "id": "203388",
+    "title": "Monument Valley II: Panoramic Edition",
+    "url": "/games/monument-valley-ii-panoramic-edition/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8p7s.jpg",
+    "score": 3.68
+  },
+  {
+    "index": 13,
+    "id": "344468",
+    "title": "Shuten Order",
+    "url": "/games/shuten-order/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob22y.jpg",
+    "score": 3.68
+  },
+  {
+    "index": 14,
+    "id": "141543",
+    "title": "Road 96",
+    "url": "/games/road-96/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co77x7.jpg",
+    "score": 3.68
+  },
+  {
+    "index": 15,
+    "id": "230580",
+    "title": "Revue Starlight El Dorado",
+    "url": "/games/revue-starlight-el-dorado/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8nrn.jpg",
+    "score": 3.68
+  },
+  {
+    "index": 16,
+    "id": "152196",
+    "title": "Loddlenaut",
+    "url": "/games/loddlenaut/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co398c.jpg",
+    "score": 3.68
+  },
+  {
+    "index": 17,
+    "id": "328114",
+    "title": "Lunar 2: Eternal Blue Complete",
+    "url": "/games/lunar-2-eternal-blue-complete--1/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co99yj.jpg",
+    "score": 3.68
+  },
+  {
+    "index": 18,
+    "id": "358537",
+    "title": "Village in the Shade",
+    "url": "/games/village-in-the-shade/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobtql.jpg",
+    "score": 3.68
+  },
+  {
+    "index": 19,
+    "id": "122236",
+    "title": "Assassin's Creed: The Rebel Collection",
+    "url": "/games/assassins-creed-the-rebel-collection/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1r59.jpg",
+    "score": 3.68
+  },
+  {
+    "index": 20,
+    "id": "234349",
+    "title": "Dokapon Kingdom: Connect",
+    "url": "/games/dokapon-kingdom-connect/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobbv0.jpg",
+    "score": 3.68
+  },
+  {
+    "index": 21,
+    "id": "241526",
+    "title": "9 R.I.P.",
+    "url": "/games/9-rip/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co83s1.jpg",
+    "score": 3.68
+  },
+  {
+    "index": 22,
+    "id": "139458",
+    "title": "Webbed",
+    "url": "/games/webbed/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2i5f.jpg",
+    "score": 3.68
+  },
+  {
+    "index": 23,
+    "id": "9620",
+    "title": "Megadimension Neptunia VII",
+    "url": "/games/megadimension-neptunia-vii/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2h5a.jpg",
+    "score": 3.68
+  },
+  {
+    "index": 24,
+    "id": "1593",
+    "title": "Pillars of Eternity",
+    "url": "/games/pillars-of-eternity/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8tzg.jpg",
+    "score": 3.68
+  },
+  {
+    "index": 25,
+    "id": "221824",
+    "title": "Assassin's Creed Revelations",
+    "url": "/games/assassins-creed-revelations--1/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5j90.jpg",
+    "score": 3.68
+  },
+  {
+    "index": 26,
+    "id": "318410",
+    "title": "Rail Heist",
+    "url": "/games/rail-heist/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8vs9.jpg",
+    "score": 3.68
+  },
+  {
+    "index": 27,
+    "id": "185788",
+    "title": "Picross S7",
+    "url": "/games/picross-s7/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4bzh.jpg",
+    "score": 3.68
+  },
+  {
+    "index": 28,
+    "id": "13062",
+    "title": "Labyrinth of Refrain: Coven of Dusk",
+    "url": "/games/labyrinth-of-refrain-coven-of-dusk/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4wg2.jpg",
+    "score": 3.68
+  },
+  {
+    "index": 29,
+    "id": "18222",
+    "title": "The Room Three",
+    "url": "/games/the-room-three/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2vh0.jpg",
+    "score": 3.68
+  },
+  {
+    "index": 30,
+    "id": "127879",
+    "title": "Final Fantasy VII & Final Fantasy VIII Remastered Twin Pack",
+    "url": "/games/final-fantasy-vii-and-final-fantasy-viii-remastered-twin-pack/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1vn2.jpg",
+    "score": 3.68
+  },
+  {
+    "index": 31,
+    "id": "36952",
+    "title": "Wolfenstein II: The New Colossus",
+    "url": "/games/wolfenstein-ii-the-new-colossus/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co21c5.jpg",
+    "score": 3.68
+  },
+  {
+    "index": 32,
+    "id": "6185",
+    "title": "Syberia II",
+    "url": "/games/syberia-ii/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3wjn.jpg",
+    "score": 3.68
+  },
+  {
+    "index": 33,
+    "id": "890",
+    "title": "Syberia",
+    "url": "/games/syberia/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co86zw.jpg",
+    "score": 3.68
+  },
+  {
+    "index": 34,
+    "id": "1990",
+    "title": "VVVVVV",
+    "url": "/games/vvvvvv/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4ieg.jpg",
+    "score": 3.68
+  },
+  {
+    "index": 35,
+    "id": "122386",
+    "title": "Infernax",
+    "url": "/games/infernax/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co46fb.jpg",
+    "score": 3.68
+  },
+  {
+    "index": 36,
+    "id": "266683",
+    "title": "Tomb Raider I•II•III Remastered",
+    "url": "/games/tomb-raider-i-star-ii-star-iii-remastered/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8xte.jpg",
+    "score": 3.68
+  },
+  {
+    "index": 37,
+    "id": "335488",
+    "title": "Chrono Cross",
+    "url": "/games/chrono-cross--1/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coatzy.jpg",
+    "score": 3.67
+  },
+  {
+    "index": 38,
+    "id": "15167",
+    "title": "SteamWorld Heist",
+    "url": "/games/steamworld-heist/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob1ue.jpg",
+    "score": 3.67
+  },
+  {
+    "index": 39,
+    "id": "262494",
+    "title": "Clannad",
+    "url": "/games/clannad--3/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6yvb.jpg",
+    "score": 3.67
+  },
+  {
+    "index": 40,
+    "id": "144724",
+    "title": "Sephonie",
+    "url": "/games/sephonie/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7v7e.jpg",
+    "score": 3.67
+  },
+  {
+    "index": 41,
+    "id": "204367",
+    "title": "Time Flies",
+    "url": "/games/time-flies/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4ulb.jpg",
+    "score": 3.67
+  },
+  {
+    "index": 42,
+    "id": "200544",
+    "title": "Back to the Dawn",
+    "url": "/games/back-to-the-dawn/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa4pz.jpg",
+    "score": 3.67
+  },
+  {
+    "index": 43,
+    "id": "106847",
+    "title": "Coffee Talk",
+    "url": "/games/coffee-talk/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co55rx.jpg",
+    "score": 3.67
+  },
+  {
+    "index": 44,
+    "id": "15705",
+    "title": "Digimon Story: Cyber Sleuth",
+    "url": "/games/digimon-story-cyber-sleuth/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2px6.jpg",
+    "score": 3.67
+  },
+  {
+    "index": 45,
+    "id": "328110",
+    "title": "Suikoden I HD Remaster: Gate Rune War",
+    "url": "/games/suikoden-i-hd-remaster-gate-rune-war/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co99yf.jpg",
+    "score": 3.67
+  },
+  {
+    "index": 46,
+    "id": "11179",
+    "title": "Skullgirls: 2nd Encore",
+    "url": "/games/skullgirls-2nd-encore/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co21fn.jpg",
+    "score": 3.67
+  },
+  {
+    "index": 47,
+    "id": "164994",
+    "title": "Volcano Princess",
+    "url": "/games/volcano-princess/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6f0e.jpg",
+    "score": 3.67
+  },
+  {
+    "index": 48,
+    "id": "111",
+    "title": "Amnesia: The Dark Descent",
+    "url": "/games/amnesia-the-dark-descent/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1qq5.jpg",
+    "score": 3.67
+  },
+  {
+    "index": 49,
+    "id": "36911",
+    "title": "Dragon Ball FighterZ",
+    "url": "/games/dragon-ball-fighterz/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1nih.jpg",
+    "score": 3.67
+  },
+  {
+    "index": 50,
+    "id": "111717",
+    "title": "One Step From Eden",
+    "url": "/games/one-step-from-eden/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co20k4.jpg",
+    "score": 3.67
+  },
+  {
+    "index": 51,
+    "id": "111330",
+    "title": "Atelier Lulua: The Scion of Arland",
+    "url": "/games/atelier-lulua-the-scion-of-arland/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaxoc.jpg",
+    "score": 3.67
+  },
+  {
+    "index": 52,
+    "id": "1722",
+    "title": "Mega Man 9",
+    "url": "/games/mega-man-9/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob9eg.jpg",
+    "score": 3.67
+  },
+  {
+    "index": 53,
+    "id": "3029",
+    "title": "Spelunky",
+    "url": "/games/spelunky/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co47m4.jpg",
+    "score": 3.67
+  },
+  {
+    "index": 54,
+    "id": "324083",
+    "title": "Legacy of Kain: Soul Reaver Remastered",
+    "url": "/games/legacy-of-kain-soul-reaver-remastered/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9g4c.jpg",
+    "score": 3.67
+  },
+  {
+    "index": 55,
+    "id": "85614",
+    "title": "Minecraft: Nintendo Switch Edition",
+    "url": "/games/minecraft-nintendo-switch-edition/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co92jh.jpg",
+    "score": 3.67
+  },
+  {
+    "index": 56,
+    "id": "233872",
+    "title": "Xenotilt: Hostile Pinball Action",
+    "url": "/games/xenotilt-hostile-pinball-action/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob7rt.jpg",
+    "score": 3.67
+  },
+  {
+    "index": 57,
+    "id": "10760",
+    "title": "Bloodstained: Ritual of the Night",
+    "url": "/games/bloodstained-ritual-of-the-night/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobc4a.jpg",
+    "score": 3.67
+  },
+  {
+    "index": 58,
+    "id": "216958",
+    "title": "The Operator",
+    "url": "/games/the-operator--1/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7xz6.jpg",
+    "score": 3.67
+  },
+  {
+    "index": 59,
+    "id": "1983",
+    "title": "Bastion",
+    "url": "/games/bastion/",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1qlj.jpg",
+    "score": 3.67
+  }
+]

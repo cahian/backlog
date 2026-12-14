@@ -20,8 +20,11 @@ function mostrarEdicoes(detalhes, versoes, abrir) {
   for (const versao of versoes) {
     const li = document.createElement('li');
     const dados = document.createElement('small');
-    const origem = versao.posFonte ? ' · nº ' + versao.posFonte + ' na coleta' : '';
-    dados.textContent = [versao.ano, 'nota ' + decimal.format(versao.nota), inteiro.format(versao.votos) + ' votos'].filter(Boolean).join(' · ') + origem;
+    const origens = [
+      versao.posFonte ? 'Top Rated geral nº ' + versao.posFonte : '',
+      versao.posNintendoFonte ? 'Top Rated Nintendo nº ' + versao.posNintendoFonte : '',
+    ].filter(Boolean);
+    dados.textContent = [versao.ano, 'nota ' + decimal.format(versao.nota), inteiro.format(versao.votos) + ' votos', ...origens].filter(Boolean).join(' · ');
     li.append(linkPara(versao), dados);
     if (versao.incluidas?.length) {
       const legenda = document.createElement('small');
@@ -76,17 +79,18 @@ function linha(ficha, abrir, contextoFiltro = {}) {
     const ehFisica = sugestao.formato === 'fisica';
     const ehDownload = sugestao.formato === 'download';
     const ehIncerta = sugestao.formato === 'incerta';
+    const ehDesconhecida = sugestao.formato === 'desconhecida';
     const ehPC = sugestao.plataforma === 'PC';
     const seloCompra = document.createElement('span');
     seloCompra.className = 'selo selo-compra'
       + (ehDownload ? ' selo-download' : '')
-      + (ehIncerta ? ' selo-aviso' : '')
+      + (ehIncerta || ehDesconhecida ? ' selo-aviso' : '')
       + (ehPC ? ' selo-pc' : (sugestao.formato === 'digital' ? ' selo-digital' : ''));
     const rotulo = document.createElement('span');
     rotulo.className = 'selo-rotulo';
     rotulo.textContent = ehFisica
-      ? 'Mídia física:'
-      : (ehDownload ? 'Edição c/ download:' : (ehIncerta ? 'Formato não confirmado:' : 'Digital:'));
+      ? 'Física completa:'
+      : (ehDownload ? 'Física c/ download:' : (ehIncerta ? 'Formato a confirmar:' : (ehDesconhecida ? 'Física não confirmada:' : 'Digital:')));
     const plat = document.createElement('strong');
     plat.textContent = sugestao.plataforma;
     const partesTip = [];
@@ -95,6 +99,9 @@ function linha(ficha, abrir, contextoFiltro = {}) {
     if (downloadNintendo.length) partesTip.push('Edição Nintendo que exige download/Key Card em: ' + downloadNintendo.join(', '));
     if (incertaNintendo.length) partesTip.push('Formato físico Nintendo não confirmado em: ' + incertaNintendo.join(', '));
     if (partesTip.length) seloCompra.title = partesTip.join(' · ');
+    if (sugestao.retrocompativel) {
+      seloCompra.title = [seloCompra.title, 'Versão Nintendo Switch executada por retrocompatibilidade no Switch 2; confirme o título na lista oficial de compatibilidade antes de comprar.'].filter(Boolean).join(' · ');
+    }
     if (ehPC) {
       seloCompra.append(rotulo, ' ', plat);
     } else {
@@ -135,17 +142,46 @@ function linha(ficha, abrir, contextoFiltro = {}) {
         : sugestao.plataforma + ' → ' + sugestao.console
           + (sugestao.formato === 'fisica'
               ? ' (mídia física completa)'
-              : (sugestao.formato === 'download'
-                  ? ' (exige download / Key Card)'
-                  : (sugestao.formato === 'incerta' ? ' (formato não confirmado)' : ' (digital)'))))
+          : (sugestao.formato === 'download'
+                  ? ' (exige download / cartão de acesso)'
+                  : (sugestao.formato === 'incerta' ? ' (formato não confirmado)' : (sugestao.formato === 'desconhecida' ? ' (mídia física não confirmada)' : ' (digital)'))))
     : '';
+  const consoleDaEdicao = sugestao?.retrocompativel ? sugestao.original : (sugestao?.console || 'Nintendo');
+  const queryFisica = encodeURIComponent(jogo.titulo + ' ' + consoleDaEdicao + ' jogo');
+  const linksCompra = item.querySelector('.links-compra');
+  if (sugestao) {
+    const categoria = sugestao.original === 'Nintendo Switch 2'
+      ? 'https://www.nintendo.com/pt-br/store/games/nintendo-switch-2-games/'
+      : sugestao.original === 'Nintendo Switch'
+        ? 'https://www.nintendo.com/pt-br/store/games/nintendo-switch-games/'
+        : 'https://www.nintendo.com/pt-br/store/games/';
+    const links = [
+      ['Loja Nintendo', categoria],
+      ['Amazon · física', 'https://www.amazon.com.br/s?k=' + queryFisica],
+      ['Mercado Livre · física', 'https://lista.mercadolivre.com.br/' + queryFisica],
+    ];
+    if (sugestao.retrocompativel) {
+      links.unshift(['Compatibilidade no Switch 2', 'https://www.nintendo.com/pt-br/gaming-systems/switch-2/transfer-guide/compatible-games/']);
+    }
+    for (const [texto, url] of links) {
+      const a = document.createElement('a');
+      a.className = 'selo selo-loja';
+      a.href = url;
+      a.target = '_blank';
+      a.rel = 'noopener noreferrer';
+      a.textContent = texto;
+      linksCompra.append(a);
+    }
+    linksCompra.hidden = false;
+  }
   const campos = [
     ['Primeiro ano no recorte', anoInicial],
     ['Idioma PT-BR', ptbr === 'dublagem' ? 'Dublagem PT-BR' : (ptbr === 'legenda' ? 'Legenda PT-BR' : '')],
     ['Sugestão onde jogar', descSugestao],
-    ['Mídia física completa (Nintendo)', fisicaNintendo.join(', ')],
-    ['Nintendo c/ download ou Key Card', downloadNintendo.join(', ')],
-    ['Formato físico Nintendo não confirmado', incertaNintendo.join(', ')],
+    ['Mídia física completa', fisicaNintendo.join(', ')],
+    ['Edição física que exige download', downloadNintendo.join(', ')],
+    ['Formato físico a confirmar', incertaNintendo.join(', ')],
+    ['Compatibilidade Switch 2', sugestao?.retrocompativel ? 'Versão Switch executada por retrocompatibilidade; confirme o título na lista oficial antes de comprar.' : ''],
     ['Gêneros', generos.map(Catalogo.generoPt).join(', ')],
     ['Plataformas', plataformas.join(', ')],
     ['Estúdios e empresas', empresas.join(', ')],
@@ -168,18 +204,18 @@ function linha(ficha, abrir, contextoFiltro = {}) {
 }
 
 function iniciar(dados) {
-  const jogos = Rank.preparar(dados.jogos, dados.limite);
+  const jogos = Rank.preparar(dados.jogos, dados.limite, Rank.apenasNintendo ? Catalogo.temConsoleNintendo : null);
   const catalogo = Catalogo.indexar(jogos);
   el('total-principal').textContent = inteiro.format(jogos.length);
   const comDados = campo => inteiro.format(catalogo.filter(item => item[campo].length > 0).length);
   const comPtbr = inteiro.format(catalogo.filter(item => item.ptbr).length);
   el('cobertura').textContent = 'Há informação de gênero em ' + comDados('generos') + ' jogos, de plataforma em ' + comDados('plataformas') + ', de estúdio ou empresa em ' + comDados('empresas') + ', de PT-BR em ' + comPtbr + ', de jogos na Nintendo em ' + comDados('consolesNintendo') + ' e de mídia física completa Nintendo em ' + comDados('fisicaNintendo') + '.';
-  el('mes').textContent = dados.fonte.data || dados.fonte.mes;
-  el('origem').href = dados.fonte.url;
+  const reforcoNintendo = dados.fonte.reforcoNintendo;
+  el('mes').textContent = [dados.fonte.data || dados.fonte.mes, reforcoNintendo?.data ? 'Nintendo: ' + reforcoNintendo.data : ''].filter(Boolean).join(' · ');
+  el('origem').href = reforcoNintendo?.url || dados.fonte.url;
   el('origem').textContent = dados.fonte.titulo;
   el('fonte').hidden = false;
-  const adicionais = dados.jogos.filter(j => j.posFonte === null).length;
-  el('escopo').textContent = 'Partimos das primeiras ' + inteiro.format(dados.totalFonte) + ' fichas distintas da lista Mais bem avaliados. Acrescentamos ' + adicionais + ' fichas vinculadas. Após reunir as edições, selecionamos os ' + inteiro.format(jogos.length) + ' jogos com maior nota ponderada.';
+  el('escopo').textContent = 'O ranking usa notas e votos do Backloggd Top Rated, reúne ports e remasterizações da mesma obra e mantém remakes como jogos próprios. Para preencher o Top 1.000 Nintendo, a coleta global é complementada pela lista Top Rated filtrada por Nintendo Switch (' + inteiro.format(reforcoNintendo?.posicoesColetadas || 0) + ' posições; ' + inteiro.format(reforcoNintendo?.fichasDetalhadas || 0) + ' fichas detalhadas). As posições de origem ficam nos dados. A lista pública mostra somente jogos com plataforma Nintendo identificada; altere Rank.apenasNintendo em rank.js para reexibir as demais fichas preservadas na base.';
   const maior = jogos.find(j => j.conf === 1);
   if (maior) {
     el('conf75').textContent = 'Cerca de ' + fator.format(Math.sqrt(maior.razao)) + ' vezes a mediana dos vizinhos';
@@ -260,7 +296,7 @@ function iniciar(dados) {
   atualizar(false);
 }
 
-fetch('data.json?v=15')
+fetch('data.json?v=16')
   .then(resposta => {
     if (!resposta.ok) throw new Error('HTTP ' + resposta.status);
     return resposta.json();

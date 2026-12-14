@@ -239,7 +239,7 @@ function iniciar(dados) {
   atualizar(false);
 }
 
-fetch('data.json?v=13')
+fetch('data.json?v=14')
   .then(resposta => {
     if (!resposta.ok) throw new Error('HTTP ' + resposta.status);
     return resposta.json();

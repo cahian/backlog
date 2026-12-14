@@ -121,10 +121,26 @@ const Filtros = (() => {
   function mostrarContagens(catalogo, f) {
     for (const nome of Object.keys(multiplos)) {
       const contagens = Catalogo.contagens(catalogo, f, nome);
-      for (const campo of id(nome).querySelectorAll('input')) {
+      const container = id(nome);
+      const labels = [...container.querySelectorAll('label')];
+      for (const label of labels) {
+        const campo = label.querySelector('input');
         const n = contagens.get(campo.value) || 0;
         campo.disabled = !campo.checked && !n;
-        campo.parentElement.querySelector('small').textContent = n.toLocaleString('pt-BR');
+        label.querySelector('small').textContent = n.toLocaleString('pt-BR');
+        label.dataset.contagem = String(n);
+      }
+      if (nome === 'plataforma') {
+        labels.sort((a, b) => {
+          const ca = a.querySelector('input').checked ? 1 : 0;
+          const cb = b.querySelector('input').checked ? 1 : 0;
+          if (ca !== cb) return cb - ca;
+          const na = Number(a.dataset.contagem || 0);
+          const nb = Number(b.dataset.contagem || 0);
+          if (na !== nb) return nb - na;
+          return a.querySelector('input').dataset.rotulo.localeCompare(b.querySelector('input').dataset.rotulo, 'pt-BR');
+        });
+        container.replaceChildren(...labels);
       }
     }
   }

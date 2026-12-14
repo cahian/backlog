@@ -33,10 +33,12 @@
       "Xbox 360",
       "PlayStation Vita",
       "Nintendo 3DS",
-      "Nintendo Switch",
       "PlayStation 4",
       "PlayStation 5",
       "Xbox Series X|S"
+    ],
+    "fisicaDownload": [
+      "Nintendo Switch"
     ]
   },
   "silent-hill-2": {
@@ -79,7 +81,7 @@
   },
   "grand-theft-auto-vi": {
     "ptbr": "legenda",
-    "fisica": [
+    "fisicaDownload": [
       "PlayStation 5",
       "Xbox Series X|S"
     ]
@@ -108,6 +110,9 @@
     "fisica": [
       "PlayStation 5",
       "Xbox Series X|S"
+    ],
+    "fisicaDownload": [
+      "Nintendo Switch 2"
     ]
   },
   "bloodborne-game-of-the-year-edition": {
@@ -155,20 +160,22 @@
       "PlayStation 3",
       "Xbox 360",
       "PlayStation Vita",
-      "Nintendo Switch",
       "PlayStation 4",
       "PlayStation 5",
       "Xbox Series X|S"
+    ],
+    "fisicaDownload": [
+      "Nintendo Switch"
     ]
   },
   "kingdom-hearts-ii-final-mix": {
     "fisica": [
       "PlayStation 2",
       "PlayStation 3",
-      "PlayStation 4",
-      "PlayStation 5"
+      "PlayStation 4"
     ],
     "fisicaDownload": [
+      "PlayStation 5",
       "Nintendo Switch 2"
     ]
   },
@@ -203,6 +210,9 @@
       "PlayStation 4",
       "PlayStation 5",
       "Xbox Series X|S"
+    ],
+    "fisicaDownload": [
+      "Nintendo Switch 2"
     ]
   },
   "astro-bot": {
@@ -301,7 +311,9 @@
   "alan-wake-ii-deluxe-edition": {
     "ptbr": "legenda",
     "fisica": [
-      "PlayStation 5",
+      "PlayStation 5"
+    ],
+    "fisicaDownload": [
       "Xbox Series X|S"
     ]
   },
@@ -317,6 +329,9 @@
       "PlayStation 3",
       "PlayStation 4",
       "Xbox One"
+    ],
+    "fisicaDownload": [
+      "Nintendo Switch 2"
     ]
   },
   "paper-mario-the-thousand-year-door": {
@@ -457,7 +472,9 @@
       "PlayStation 4",
       "PlayStation 5",
       "Nintendo Switch",
-      "Xbox One",
+      "Xbox One"
+    ],
+    "fisicaDownload": [
       "Xbox Series X|S"
     ]
   },
@@ -541,7 +558,8 @@
   },
   "xenoblade-chronicles-3": {
     "fisica": [
-      "Nintendo Switch"
+      "Nintendo Switch",
+      "Nintendo Switch 2"
     ]
   },
   "dark-souls-iii-the-fire-fades-edition": {
@@ -818,7 +836,9 @@
   "halo-3": {
     "ptbr": "dublagem",
     "fisica": [
-      "Xbox 360",
+      "Xbox 360"
+    ],
+    "fisicaDownload": [
       "Xbox One"
     ]
   },
@@ -899,7 +919,9 @@
     "fisica": [
       "PlayStation 4",
       "PlayStation 5",
-      "Xbox One",
+      "Xbox One"
+    ],
+    "fisicaDownload": [
       "Xbox Series X|S"
     ]
   },
@@ -969,15 +991,20 @@
       "Nintendo Switch",
       "PlayStation 4",
       "PlayStation 5",
-      "Xbox One",
-      "Xbox Series X|S"
+      "Xbox One"
     ],
     "fisicaDownload": [
-      "Nintendo Switch 2"
+      "Nintendo Switch 2",
+      "Xbox Series X|S"
     ]
   },
   "1000xresist": {
-    "ptbr": "legenda"
+    "ptbr": "legenda",
+    "fisica": [
+      "Nintendo Switch",
+      "Nintendo Switch 2",
+      "PlayStation 5"
+    ]
   },
   "grand-theft-auto-san-andreas": {
     "fisica": [
@@ -1010,6 +1037,9 @@
       "PlayStation 4",
       "PlayStation 5",
       "Xbox One"
+    ],
+    "fisicaDownload": [
+      "Nintendo Switch 2"
     ]
   },
   "donkey-kong-country-2-diddy-s-kong-quest": {
@@ -1127,7 +1157,9 @@
     "ptbr": "legenda",
     "fisica": [
       "PlayStation 4",
-      "PlayStation 5",
+      "PlayStation 5"
+    ],
+    "fisicaDownload": [
       "Xbox One",
       "Xbox Series X|S"
     ]
@@ -1246,7 +1278,9 @@
   "control-resonant--1": {
     "ptbr": "dublagem",
     "fisica": [
-      "PlayStation 5",
+      "PlayStation 5"
+    ],
+    "fisicaDownload": [
       "Xbox Series X|S"
     ]
   },
@@ -1417,6 +1451,9 @@
     "fisica": [
       "PlayStation 5",
       "PlayStation 4",
+      "Xbox Series X|S"
+    ],
+    "fisicaDownload": [
       "Nintendo Switch"
     ]
   },
@@ -1484,7 +1521,8 @@
   "pikmin-4": {
     "ptbr": "legenda",
     "fisica": [
-      "Nintendo Switch"
+      "Nintendo Switch",
+      "Nintendo Switch 2"
     ]
   },
   "psychonauts-2": {
@@ -1556,7 +1594,9 @@
     "ptbr": "dublagem",
     "fisica": [
       "PlayStation 4",
-      "Xbox One",
+      "Xbox One"
+    ],
+    "fisicaDownload": [
       "Nintendo Switch"
     ]
   },
@@ -1580,6 +1620,7 @@
       "Wii",
       "PlayStation 3",
       "PlayStation 4",
+      "Xbox One",
       "Nintendo Switch"
     ]
   },
@@ -1737,10 +1778,10 @@
   },
   "katamari-damacy": {
     "fisica": [
+      "PlayStation 2",
       "Nintendo Switch",
       "PlayStation 4",
-      "Xbox One",
-      "PlayStation 2"
+      "Xbox One"
     ]
   },
   "inazuma-eleven-go-chrono-stones-thunderflash": {
@@ -1757,7 +1798,9 @@
   "metal-gear-solid-delta-snake-eater": {
     "ptbr": "legenda",
     "fisica": [
-      "PlayStation 5",
+      "PlayStation 5"
+    ],
+    "fisicaDownload": [
       "Xbox Series X|S"
     ]
   },
@@ -1801,13 +1844,12 @@
   "it-takes-two": {
     "ptbr": "legenda",
     "fisica": [
-      "Nintendo Switch",
       "PlayStation 4",
       "Xbox One",
       "Xbox Series X|S"
     ],
     "fisicaDownload": [
-      "Nintendo Switch 2"
+      "Nintendo Switch"
     ]
   },
   "burnout-3-takedown": {
@@ -1915,7 +1957,9 @@
   "halo-2": {
     "ptbr": "legenda",
     "fisica": [
-      "Xbox",
+      "Xbox"
+    ],
+    "fisicaDownload": [
       "Xbox One"
     ]
   },
@@ -2057,10 +2101,7 @@
     ]
   },
   "ooo--1": {
-    "ptbr": "legenda",
-    "fisica": [
-      "Nintendo Switch"
-    ]
+    "ptbr": "legenda"
   },
   "portal": {
     "ptbr": "legenda",
@@ -2210,7 +2251,9 @@
     "ptbr": "legenda",
     "fisica": [
       "PlayStation 5",
-      "Xbox Series X|S"
+      "Xbox Series X|S",
+      "Nintendo Switch",
+      "Nintendo Switch 2"
     ]
   },
   "uncharted-2-among-thieves": {
@@ -2264,7 +2307,9 @@
       "PlayStation 3",
       "Xbox 360",
       "PlayStation 4",
-      "Xbox One",
+      "Xbox One"
+    ],
+    "fisicaDownload": [
       "Nintendo Switch"
     ]
   },
@@ -2372,10 +2417,10 @@
     "fisica": [
       "PlayStation 3",
       "PlayStation 5",
-      "Xbox Series X|S",
-      "Nintendo Switch"
+      "Xbox Series X|S"
     ],
     "fisicaDownload": [
+      "Nintendo Switch",
       "Nintendo Switch 2"
     ]
   },
@@ -2781,8 +2826,7 @@
       "Neo Geo AES",
       "Dreamcast",
       "PlayStation 2",
-      "PlayStation 4",
-      "PlayStation Vita"
+      "PlayStation 4"
     ]
   },
   "bully": {
@@ -2835,8 +2879,11 @@
     "fisica": [
       "PlayStation 4",
       "PlayStation 5",
-      "Xbox One",
-      "Xbox Series X|S"
+      "Xbox One"
+    ],
+    "fisicaDownload": [
+      "Xbox Series X|S",
+      "Nintendo Switch 2"
     ]
   },
   "kirby-and-the-forgotten-land": {
@@ -3039,6 +3086,9 @@
     "fisica": [
       "PlayStation 4",
       "PlayStation 5"
+    ],
+    "fisicaDownload": [
+      "Nintendo Switch 2"
     ]
   },
   "monkey-island-2-special-edition-lechuck-s-revenge": {
@@ -3064,7 +3114,8 @@
   },
   "007-first-light": {
     "ptbr": "legenda",
-    "fisica": [
+    "fisicaDownload": [
+      "Nintendo Switch 2",
       "PlayStation 5",
       "Xbox Series X|S"
     ]
@@ -3398,7 +3449,10 @@
     ]
   },
   "the-legend-of-zelda-breath-of-the-wild-expansion-pass": {
-    "ptbr": "legenda"
+    "ptbr": "legenda",
+    "fisica": [
+      "Nintendo Switch"
+    ]
   },
   "mario-kart-8": {
     "fisica": [
@@ -3465,7 +3519,9 @@
   "a-plague-tale-requiem": {
     "ptbr": "legenda",
     "fisica": [
-      "PlayStation 5",
+      "PlayStation 5"
+    ],
+    "fisicaDownload": [
       "Xbox Series X|S"
     ]
   },
@@ -3551,7 +3607,8 @@
   "blazblue-central-fiction": {
     "fisica": [
       "PlayStation 3",
-      "PlayStation 4"
+      "PlayStation 4",
+      "Nintendo Switch"
     ]
   },
   "spyro-2-ripto-s-rage": {
@@ -3745,7 +3802,8 @@
   "what-remains-of-edith-finch": {
     "ptbr": "legenda",
     "fisica": [
-      "PlayStation 4"
+      "PlayStation 4",
+      "Nintendo Switch"
     ]
   },
   "the-legend-of-zelda-the-minish-cap": {
@@ -3785,7 +3843,11 @@
     ]
   },
   "mouthwashing": {
-    "ptbr": "legenda"
+    "ptbr": "legenda",
+    "fisica": [
+      "Nintendo Switch",
+      "PlayStation 5"
+    ]
   },
   "chibi-robo": {
     "fisica": [
@@ -3877,7 +3939,11 @@
     ]
   },
   "mewgenics": {
-    "ptbr": "legenda"
+    "ptbr": "legenda",
+    "fisica": [
+      "Nintendo Switch 2",
+      "PlayStation 5"
+    ]
   },
   "blue-prince": {
     "fisica": [
@@ -4222,9 +4288,11 @@
   "the-walking-dead-the-final-season": {
     "ptbr": "dublagem",
     "fisica": [
-      "Nintendo Switch",
       "PlayStation 4",
       "Xbox One"
+    ],
+    "fisicaDownload": [
+      "Nintendo Switch"
     ]
   },
   "tomodachi-life": {
@@ -4330,6 +4398,9 @@
       "PlayStation 4",
       "PlayStation 5",
       "Xbox Series X|S"
+    ],
+    "fisicaDownload": [
+      "Nintendo Switch 2"
     ]
   },
   "soulcalibur": {
@@ -4383,7 +4454,7 @@
   },
   "assassins-creed-black-flag-resynced": {
     "ptbr": "dublagem",
-    "fisica": [
+    "fisicaDownload": [
       "PlayStation 5",
       "Xbox Series X|S"
     ]
@@ -4648,11 +4719,6 @@
       "PlayStation"
     ]
   },
-  "pyre": {
-    "fisica": [
-      "PlayStation 4"
-    ]
-  },
   "bayonetta": {
     "fisica": [
       "Nintendo Switch",
@@ -4766,7 +4832,7 @@
   },
   "forza-horizon-6": {
     "ptbr": "dublagem",
-    "fisica": [
+    "fisicaDownload": [
       "Xbox Series X|S"
     ]
   },
@@ -4846,8 +4912,7 @@
     "ptbr": "legenda",
     "fisica": [
       "Nintendo Switch",
-      "PlayStation 4",
-      "PlayStation 5"
+      "PlayStation 4"
     ]
   },
   "alien-soldier": {
@@ -4879,11 +4944,11 @@
     "fisica": [
       "PlayStation 2",
       "PlayStation 3",
-      "PlayStation 4",
-      "PlayStation 5"
+      "PlayStation 4"
     ],
     "fisicaDownload": [
-      "Nintendo Switch 2"
+      "Nintendo Switch 2",
+      "PlayStation 5"
     ]
   },
   "tony-hawk-s-underground": {
@@ -5049,11 +5114,11 @@
     "fisica": [
       "PlayStation 5",
       "PlayStation 4",
-      "Xbox Series X|S",
       "Xbox One"
     ],
     "fisicaDownload": [
-      "Nintendo Switch 2"
+      "Nintendo Switch 2",
+      "Xbox Series X|S"
     ]
   },
   "umineko-no-naku-koro-ni-episode-1-legend-of-the-golden-witch--1": {
@@ -5092,7 +5157,9 @@
   "resonance-a-plague-tale-legacy": {
     "ptbr": "legenda",
     "fisica": [
-      "PlayStation 5",
+      "PlayStation 5"
+    ],
+    "fisicaDownload": [
       "Xbox Series X|S"
     ]
   },

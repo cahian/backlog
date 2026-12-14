@@ -144,7 +144,7 @@ function linha(ficha, abrir, contextoFiltro = {}) {
               ? ' (mídia física completa)'
           : (sugestao.formato === 'download'
                   ? ' (exige download / cartão de acesso)'
-                  : (sugestao.formato === 'incerta' ? ' (formato não confirmado)' : (sugestao.formato === 'desconhecida' ? ' (mídia física não confirmada)' : ' (digital)'))))
+                  : (sugestao.formato === 'incerta' ? ' (formato não confirmado)' : (sugestao.formato === 'desconhecida' ? ' (mídia física não confirmada)' : ' (digital)')))))
     : '';
   const consoleDaEdicao = sugestao?.retrocompativel ? sugestao.original : (sugestao?.console || 'Nintendo');
   const queryFisica = encodeURIComponent(jogo.titulo + ' ' + consoleDaEdicao + ' jogo');
